@@ -1,26 +1,41 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { Facebook, Twitter, Instagram, MapPin, Phone, Mail, MessageCircle, Rocket, ShoppingBag, Theater, Crown, Church, Music, ShoppingCart, Calendar, Star } from "lucide-react"
+import { Facebook, Twitter, Instagram, MapPin, Phone, Mail, MessageCircle } from "lucide-react"
 import Logo from "@/components/logo"
 import FooterSeasonalBanners from "@/components/footer-seasonal-banners"
 import HalloweenFooterLink from "@/components/HalloweenFooterLink"
+import CookieSettingsLink from "@/components/analytics/CookieSettingsLink"
 import { companyInfo, contactInfo, socialLinks, footerData, copyrightInfo, WHATSAPP_WA } from "@/lib/data"
 
-// Icon mapping function
-function getIconComponent(iconName: string) {
-  const iconMap: { [key: string]: any } = {
-    Rocket,
-    ShoppingBag,
-    Theater,
-    Crown,
-    Church,
-    Music,
-    ShoppingCart,
-    Calendar
-  }
-  return iconMap[iconName] || MapPin
-}
+/** Footer "Popular pickups and drop-offs": grouped by what people go there for, with the street or landmark a driver would use. */
+const FEATURED_PLACE_GROUPS: { title: string; places: { name: string; href: string; where: string }[] }[] = [
+  {
+    title: "Days out",
+    places: [
+      { name: "National Space Centre", href: "/taxis-in/national-space-centre", where: "Exploration Drive" },
+      { name: "King Richard III Visitor Centre", href: "/taxis-in/king-richard-iii-visitor-centre", where: "Opposite the Cathedral" },
+      { name: "Leicester Cathedral", href: "/taxis-in/leicester-cathedral", where: "City centre" },
+      { name: "Jewry Wall Museum", href: "/taxis-in/jewry-wall-museum", where: "St Nicholas Circle" },
+      { name: "New Walk Museum", href: "/taxis-in/new-walk-museum", where: "New Walk" },
+    ],
+  },
+  {
+    title: "Shows and venues",
+    places: [
+      { name: "Curve", href: "/taxis-in/curve-theatre", where: "Rutland Street" },
+      { name: "De Montfort Hall", href: "/taxis-in/de-montfort-hall", where: "Granville Road" },
+      { name: "Athena", href: "/taxis-in/athena-city-rooms", where: "Queen Street" },
+    ],
+  },
+  {
+    title: "Shopping",
+    places: [
+      { name: "Highcross", href: "/taxis-in/highcross-leicester", where: "Off High Street" },
+      { name: "Haymarket Shopping Centre", href: "/taxis-in/haymarket-shopping-centre", where: "By the Clock Tower" },
+    ],
+  },
+]
 
 // Area section component - compact and professional
 function AreaSection({ 
@@ -40,7 +55,7 @@ function AreaSection({
           <li key={item.name} className="min-w-0">
             <Link 
               href={item.href} 
-              className="text-[#2E3C44] hover:text-[#06A0A6] text-xs sm:text-sm leading-relaxed block py-0.5"
+              className="text-[#2E3C44] hover:text-[#047C82] text-xs sm:text-sm leading-relaxed block py-1"
             >
               {item.name}
             </Link>
@@ -152,120 +167,39 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Priority Areas Section */}
+      {/* Featured places: plain grouped list (replaced the icon-card tiers, Nov 2026) */}
       <div className="border-t border-gray-200 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <div className="text-center mb-10">
-            <h3 className="text-2xl md:text-3xl font-bold text-gray-800 mb-4">Featured Destinations</h3>
-            <p className="text-gray-600 text-lg">Popular locations we serve across Leicester</p>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div className="flex flex-col gap-1 border-b border-gray-200 pb-4 mb-6 md:flex-row md:items-end md:justify-between">
+            <h3 className="text-xl md:text-2xl font-bold text-[#0F0D3E]">Popular pickups and drop-offs</h3>
+            <p className="text-sm text-gray-600">
+              Going somewhere else? Call{" "}
+              <a href={`tel:${contactInfo.phoneTel}`} className="font-medium text-[#047C82] hover:underline">
+                {contactInfo.phone}
+              </a>
+            </p>
           </div>
-          
-          <div className="space-y-8">
-            {/* Op Priority Areas */}
-            <div>
-              <div className="flex items-center mb-6">
-                <Star className="h-6 w-6 text-yellow-500 mr-3" />
-                <h4 className="text-xl font-bold text-gray-800">Top Destinations</h4>
-             </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {(footerData as any).priorityAreas?.opPriority?.map((area: any) => {
-                  const IconComponent = getIconComponent(area.icon)
-                  return (
-                    <Link key={area.name} href={area.href} className="group">
-                      <div className="bg-gradient-to-br from-[#06A0A6]/5 to-white border border-gray-200 rounded-xl p-6 halloween-card hover:shadow-lg hover:border-[#06A0A6]/30 transition-[transform,opacity] duration-300 hover:scale-105">
-                        <div className="flex items-start space-x-4">
-                          <div className="flex-shrink-0">
-                            <div className="w-12 h-12 bg-[#06A0A6]/10 rounded-lg flex items-center justify-center group-hover:bg-[#06A0A6]/20">
-                              <IconComponent className="h-6 w-6 text-[#06A0A6]" />
-                            </div>
-                          </div>
-                          <div className="flex-1">
-                            <h5 className="font-semibold text-gray-800 text-lg mb-2 group-hover:text-[#06A0A6]">
-                              {area.name}
-                            </h5>
-                            <p className="text-gray-600 text-sm leading-relaxed">
-                              {area.description}
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                    </Link>
-                  )
-                })}
+          <div className="grid gap-8 sm:grid-cols-3">
+            {FEATURED_PLACE_GROUPS.map((group) => (
+              <div key={group.title}>
+                <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-gray-500 mb-2">{group.title}</h4>
+                <ul className="divide-y divide-gray-100">
+                  {group.places.map((place) => (
+                    <li key={place.href}>
+                      <Link
+                        href={place.href}
+                        className="group flex items-baseline justify-between gap-4 py-2.5"
+                      >
+                        <span className="font-medium text-[#0F0D3E] group-hover:text-[#047C82] group-hover:underline underline-offset-2">
+                          {place.name}
+                        </span>
+                        <span className="text-xs text-gray-500 text-right">{place.where}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
-
-            {/* Medium Priority Areas */}
-            <div>
-              <div className="flex items-center mb-6">
-                <div className="h-6 w-6 bg-blue-500 rounded-full mr-3 flex items-center justify-center">
-                  <span className="text-white text-xs font-bold">2</span>
-                </div>
-                <h4 className="text-xl font-bold text-gray-800">Popular Attractions</h4>
-            </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {(footerData as any).priorityAreas?.mediumPriority?.map((area: any) => {
-                  const IconComponent = getIconComponent(area.icon)
-                  return (
-                    <Link key={area.name} href={area.href} className="group">
-                      <div className="bg-gradient-to-br from-blue-50 to-white border border-gray-200 rounded-xl p-6 halloween-card hover:shadow-lg hover:border-blue-300 transition-[transform,opacity] duration-300 hover:scale-105">
-                        <div className="flex items-start space-x-4">
-                          <div className="flex-shrink-0">
-                            <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center group-hover:bg-blue-200">
-                              <IconComponent className="h-6 w-6 text-blue-600" />
-                            </div>
-                          </div>
-                          <div className="flex-1">
-                            <h5 className="font-semibold text-gray-800 text-lg mb-2 group-hover:text-blue-600">
-                              {area.name}
-                            </h5>
-                            <p className="text-gray-600 text-sm leading-relaxed">
-                              {area.description}
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                    </Link>
-                  )
-                })}
-              </div>
-            </div>
-
-            {/* Optional Priority Areas */}
-            <div>
-              <div className="flex items-center mb-6">
-                <div className="h-6 w-6 bg-gray-500 rounded-full mr-3 flex items-center justify-center">
-                  <span className="text-white text-xs font-bold">3</span>
-                </div>
-                <h4 className="text-xl font-bold text-gray-800">Additional Locations</h4>
-             </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                {(footerData as any).priorityAreas?.optionalPriority?.map((area: any) => {
-                  const IconComponent = getIconComponent(area.icon)
-                  return (
-                    <Link key={area.name} href={area.href} className="group">
-                      <div className="bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 halloween-card hover:shadow-lg hover:border-gray-300 transition-[transform,opacity] duration-300 hover:scale-105">
-                        <div className="flex items-start space-x-4">
-                          <div className="flex-shrink-0">
-                            <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center group-hover:bg-gray-200">
-                              <IconComponent className="h-6 w-6 text-gray-600" />
-                            </div>
-                          </div>
-                          <div className="flex-1">
-                            <h5 className="font-semibold text-gray-800 text-lg mb-2 group-hover:text-gray-600">
-                              {area.name}
-                            </h5>
-                            <p className="text-gray-600 text-sm leading-relaxed">
-                              {area.description}
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                    </Link>
-                  )
-                })}
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </div>
@@ -288,7 +222,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Aylestone Taxis on Facebook"
-                  className="w-9 h-9 rounded-full border border-gray-300 text-gray-500 flex items-center justify-center hover:border-[#06A0A6] hover:bg-[#06A0A6] hover:text-white transition-colors"
+                  className="w-9 h-9 rounded-full border border-gray-300 text-gray-500 flex items-center justify-center hover:border-[#047C82] hover:bg-[#047C82] hover:text-white transition-colors"
                 >
                   <Facebook className="h-4 w-4" />
                 </a>
@@ -297,7 +231,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Aylestone Taxis on Instagram"
-                  className="w-9 h-9 rounded-full border border-gray-300 text-gray-500 flex items-center justify-center hover:border-[#06A0A6] hover:bg-[#06A0A6] hover:text-white transition-colors"
+                  className="w-9 h-9 rounded-full border border-gray-300 text-gray-500 flex items-center justify-center hover:border-[#047C82] hover:bg-[#047C82] hover:text-white transition-colors"
                 >
                   <Instagram className="h-4 w-4" />
                 </a>
@@ -312,7 +246,7 @@ export default function Footer() {
                   <li key={link.name}>
                     <Link
                       href={link.href}
-                      className="text-sm text-gray-600 hover:text-[#06A0A6] transition-colors"
+                      className="text-sm inline-block py-1 text-gray-600 hover:text-[#047C82] transition-colors"
                     >
                       {link.name}
                     </Link>
@@ -326,7 +260,7 @@ export default function Footer() {
               <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-gray-500 mb-5">Get in Touch</h3>
               <ul className="space-y-3.5 text-sm">
                 <li className="flex items-start gap-3">
-                  <MapPin className="h-4 w-4 text-[#06A0A6] mt-0.5 flex-shrink-0" aria-hidden />
+                  <MapPin className="h-4 w-4 text-[#047C82] mt-0.5 flex-shrink-0" aria-hidden />
                   <address className="not-italic text-gray-600 leading-relaxed">
                     {contactInfo.address.street}
                     <br />
@@ -334,30 +268,30 @@ export default function Footer() {
                   </address>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Phone className="h-4 w-4 text-[#06A0A6] flex-shrink-0" aria-hidden />
+                  <Phone className="h-4 w-4 text-[#047C82] flex-shrink-0" aria-hidden />
                   <a
                     href={`tel:${contactInfo.phone.replace(/\s+/g, "")}`}
-                    className="text-gray-600 hover:text-[#06A0A6] transition-colors"
+                    className="inline-block py-1 text-gray-600 hover:text-[#047C82] transition-colors"
                   >
                     {contactInfo.phone}
                   </a>
                 </li>
                 <li className="flex items-center gap-3">
-                  <MessageCircle className="h-4 w-4 text-[#06A0A6] flex-shrink-0" aria-hidden />
+                  <MessageCircle className="h-4 w-4 text-[#047C82] flex-shrink-0" aria-hidden />
                   <a
                     href={`https://wa.me/${WHATSAPP_WA}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-gray-600 hover:text-[#06A0A6] transition-colors"
+                    className="inline-block py-1 text-gray-600 hover:text-[#047C82] transition-colors"
                   >
                     {contactInfo.whatsappDisplay}
                   </a>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Mail className="h-4 w-4 text-[#06A0A6] flex-shrink-0" aria-hidden />
+                  <Mail className="h-4 w-4 text-[#047C82] flex-shrink-0" aria-hidden />
                   <a
                     href={`mailto:${contactInfo.email}`}
-                    className="text-gray-600 hover:text-[#06A0A6] transition-colors break-all"
+                    className="inline-block py-1 text-gray-600 hover:text-[#047C82] transition-colors break-all"
                   >
                     {contactInfo.email}
                   </a>
@@ -365,7 +299,7 @@ export default function Footer() {
               </ul>
               <p className="mt-5 text-xs text-gray-500">Booking line open 24 hours, 7 days a week.</p>
               <Link href="/contact" className="inline-block mt-5">
-                <Button className="bg-[#0F0D3E] hover:bg-[#06A0A6] text-white rounded-lg font-semibold px-6 transition-smooth focus-ring">
+                <Button className="bg-[#0F0D3E] hover:bg-[#047C82] text-white rounded-lg font-semibold px-6 transition-smooth focus-ring">
                   Contact Us
                 </Button>
               </Link>
@@ -381,7 +315,7 @@ export default function Footer() {
                 <li key={service.name}>
                   <Link
                     href={service.href}
-                    className="text-sm text-gray-600 hover:text-[#06A0A6] transition-colors"
+                    className="text-sm inline-block py-1 text-gray-600 hover:text-[#047C82] transition-colors"
                   >
                     {service.name}
                   </Link>
@@ -399,7 +333,7 @@ export default function Footer() {
               <p>
                 Aylestone Taxis acts as a booking and dispatch service introducing passengers to licensed independent drivers who provide the transport service.
               </p>
-              <p>Aylestone Taxis is a trading name of Aylestone Taxis.</p>
+              <p>Aylestone Taxis is a trading name of {companyInfo.legalName}.</p>
               <p>
                 <span className="font-semibold">Operator:</span> Aylestone Taxis<br />
                 753A Aylestone Road, Leicester LE2 8TG
@@ -413,11 +347,12 @@ export default function Footer() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="text-gray-600 hover:text-gray-800"
+                  className="inline-block py-1 text-gray-600 hover:text-gray-800"
                 >
                   {link.name}
                 </Link>
               ))}
+              <CookieSettingsLink className="inline-block py-1 text-gray-600 hover:text-gray-800" />
             </div>
           </div>
         </div>

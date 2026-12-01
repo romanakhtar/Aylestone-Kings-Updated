@@ -171,10 +171,10 @@ export default function AirportTaxiLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero */}
-        <section className="py-20 bg-gradient-to-br from-[#0F0D3E]/5 via-white to-[#06A0A6]/10">
+        <section className="py-20 bg-gradient-to-br from-[#0F0D3E]/5 via-white to-[#047C82]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-4xl">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/15 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/15 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Fixed fares · Licensed drivers · 24/7
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -190,14 +190,14 @@ export default function AirportTaxiLeicesterPage() {
                   href={contactInfo.booking.online}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-3 bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] shadow-lg"
+                  className="inline-flex items-center justify-center gap-3 bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] shadow-lg"
                 >
                   <Plane className="h-5 w-5" aria-hidden />
                   Book Airport Taxi
                 </a>
                 <a
                   href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
-                  className="inline-flex items-center justify-center gap-3 border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity]"
+                  className="inline-flex items-center justify-center gap-3 border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity]"
                 >
                   <Phone className="h-5 w-5" aria-hidden />
                   {contactInfo.phone}
@@ -224,14 +224,14 @@ export default function AirportTaxiLeicesterPage() {
                 Public transport can work for solo travellers with light luggage, but most airport journeys involve
                 suitcases, child seats, or early departures when rail services are sparse. A private taxi collects you
                 from your door in{" "}
-                <Link href="/taxis-in/leicester-city-centre" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/taxis-in/leicester-city-centre" className="text-[#047C82] font-semibold hover:underline">
                   Leicester city centre
                 </Link>
                 , Aylestone, Oadby, or anywhere in Leicestershire — no changes at Birmingham New Street, no DART transfer
                 at Luton (see our{" "}
                 <Link
                   href="/blog/taxi-leicester-to-luton-airport-fixed-price-no-surge"
-                  className="text-[#06A0A6] font-semibold hover:underline"
+                  className="text-[#047C82] font-semibold hover:underline"
                 >
                   Leicester to Luton Airport taxi guide
                 </Link>
@@ -242,19 +242,19 @@ export default function AirportTaxiLeicesterPage() {
                 We operate as a <strong>24 hour airport taxi Leicester</strong> service, so dawn Ryanair waves and
                 late-night returns are covered the same as midday runs. For flight monitoring, return pickups, and
                 step-by-step booking guidance,{" "}
-                <Link href="/airport-transfers-leicester" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/airport-transfers-leicester" className="text-[#047C82] font-semibold hover:underline">
                   see full details on flight monitoring and booking
                 </Link>{" "}
                 on our airport transfers page — this hub focuses on choosing the right airport and understanding typical
                 costs. Business travellers can also arrange invoiced airport runs through our{" "}
                 <Link
                   href="/corporate-taxi-account-leicester"
-                  className="text-[#06A0A6] font-semibold hover:underline"
+                  className="text-[#047C82] font-semibold hover:underline"
                 >
                   corporate taxi account
                 </Link>
                 , and you can return to the{" "}
-                <Link href="/" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/" className="text-[#047C82] font-semibold hover:underline">
                   Aylestone Taxis homepage
                 </Link>{" "}
                 for local rides and wider services.
@@ -298,13 +298,13 @@ export default function AirportTaxiLeicesterPage() {
                       className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}
                     >
                       <td className="px-4 py-3 font-medium text-[#0F0D3E]">
-                        <Link href={row.href} className="text-[#06A0A6] hover:underline underline-offset-2">
+                        <Link href={row.href} className="text-[#047C82] hover:underline underline-offset-2">
                           {row.airport}
                         </Link>
                       </td>
                       <td className="px-4 py-3 text-[#2E3C44]">{row.distance}</td>
                       <td className="px-4 py-3 text-[#2E3C44]">{row.time}</td>
-                      <td className="px-4 py-3 font-semibold text-[#06A0A6]">{row.fare}</td>
+                      <td className="px-4 py-3 font-semibold text-[#047C82]">{row.fare}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -328,14 +328,14 @@ export default function AirportTaxiLeicesterPage() {
                 <Link
                   key={airport.href}
                   href={airport.href}
-                  className="group rounded-xl border border-gray-200 p-6 hover:border-[#06A0A6] hover:shadow-md transition-[box-shadow,border-color]"
+                  className="group rounded-xl border border-gray-200 p-6 hover:border-[#047C82] hover:shadow-md transition-[box-shadow,border-color]"
                 >
-                  <Plane className="h-8 w-8 text-[#06A0A6] mb-3" aria-hidden />
-                  <h3 className="text-lg font-semibold text-[#0F0D3E] group-hover:text-[#06A0A6] mb-2">
+                  <Plane className="h-8 w-8 text-[#047C82] mb-3" aria-hidden />
+                  <h3 className="text-lg font-semibold text-[#0F0D3E] group-hover:text-[#047C82] mb-2">
                     {airport.name}
                   </h3>
                   <p className="text-[#2E3C44] text-sm leading-relaxed">{airport.description}</p>
-                  <span className="inline-flex items-center gap-1 mt-4 text-[#06A0A6] text-sm font-semibold">
+                  <span className="inline-flex items-center gap-1 mt-4 text-[#047C82] text-sm font-semibold">
                     View pricing
                     <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" aria-hidden />
                   </span>
@@ -366,7 +366,7 @@ export default function AirportTaxiLeicesterPage() {
               <p>
                 Compare guide prices on each airport page above, then book a fixed fare online or call{" "}
                 {contactInfo.phone}. Need help choosing between airports or planning a return? Our{" "}
-                <Link href="/airport-transfers-leicester" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/airport-transfers-leicester" className="text-[#03666B] font-semibold hover:underline">
                   airport transfers Leicester
                 </Link>{" "}
                 guide covers flight monitoring, luggage, and booking in more depth.
@@ -374,15 +374,15 @@ export default function AirportTaxiLeicesterPage() {
             </div>
             <ul className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
               <li className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm">
-                <Shield className="h-6 w-6 text-[#06A0A6] shrink-0" aria-hidden />
+                <Shield className="h-6 w-6 text-[#03666B] shrink-0" aria-hidden />
                 <span className="text-sm text-[#2E3C44]">DBS-checked, Leicester City Council licensed drivers</span>
               </li>
               <li className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm">
-                <Clock className="h-6 w-6 text-[#06A0A6] shrink-0" aria-hidden />
+                <Clock className="h-6 w-6 text-[#03666B] shrink-0" aria-hidden />
                 <span className="text-sm text-[#2E3C44]">24/7 dispatch — early departures and late returns</span>
               </li>
               <li className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm">
-                <MapPin className="h-6 w-6 text-[#06A0A6] shrink-0" aria-hidden />
+                <MapPin className="h-6 w-6 text-[#03666B] shrink-0" aria-hidden />
                 <span className="text-sm text-[#2E3C44]">Door-to-door from Leicester &amp; Leicestershire</span>
               </li>
             </ul>
@@ -397,7 +397,7 @@ export default function AirportTaxiLeicesterPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Book your airport taxi from Leicester</h2>
             <p className="text-lg text-white/90 mb-8">
@@ -409,7 +409,7 @@ export default function AirportTaxiLeicesterPage() {
                 href={contactInfo.booking.online}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4]"
+                className="inline-flex items-center justify-center gap-2 bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4]"
               >
                 Book Online
                 <ArrowRight className="h-5 w-5" aria-hidden />

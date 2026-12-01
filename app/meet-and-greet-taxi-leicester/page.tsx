@@ -59,10 +59,10 @@ export default function MeetAndGreetTaxiLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Meet and Greet Taxi Leicester
               </div>
               <h1 className="text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -85,7 +85,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <Calendar className="h-6 w-6" />
                     Pre-Book Meet &amp; Greet Taxi
                   </button>
@@ -94,7 +94,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
                   href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
+                  <button className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
                     <Phone className="h-6 w-6" />
                     Call {contactInfo.phone} to Book
                   </button>
@@ -157,7 +157,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
               {/* EMA */}
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
                 <div className="flex items-center gap-3 mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                  <MapPin className="h-6 w-6 text-[#03666B]" />
                   <h3 className="text-2xl font-bold text-[#0F0D3E]">
                     East Midlands Airport (EMA) Meet &amp; Greet
                   </h3>
@@ -186,7 +186,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
               {/* BHX */}
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
                 <div className="flex items-center gap-3 mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                  <MapPin className="h-6 w-6 text-[#03666B]" />
                   <h3 className="text-2xl font-bold text-[#0F0D3E]">
                     Birmingham Airport (BHX) Meet &amp; Greet
                   </h3>
@@ -231,8 +231,8 @@ export default function MeetAndGreetTaxiLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Luggage className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Luggage className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Help with Suitcases &amp; Bags
@@ -248,8 +248,8 @@ export default function MeetAndGreetTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Users className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Users className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Perfect for Families, Guests &amp; Business Travellers
@@ -302,7 +302,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
                   driver arrival where possible. If your plans change, simply{" "}
                   <a
                     href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
-                    className="text-[#06A0A6] font-semibold hover:underline"
+                    className="text-[#03666B] font-semibold hover:underline"
                   >
                     call {contactInfo.phone}
                   </a>{" "}
@@ -324,8 +324,8 @@ export default function MeetAndGreetTaxiLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Licensed, Professional Drivers
@@ -338,8 +338,8 @@ export default function MeetAndGreetTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <MapPin className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   EMA, BHX &amp; Beyond
@@ -353,8 +353,8 @@ export default function MeetAndGreetTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Phone className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Phone className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Simple Booking &amp; Clear Communication
@@ -363,7 +363,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
                   Book online or{" "}
                   <a
                     href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
-                    className="text-[#06A0A6] font-semibold hover:underline"
+                    className="text-[#047C82] font-semibold hover:underline"
                   >
                     call {contactInfo.phone}
                   </a>{" "}
@@ -433,7 +433,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">
               Book Your Meet and Greet Taxi Leicester
@@ -451,7 +451,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
                   Pre-Book Meet &amp; Greet Online
                   <Calendar className="h-5 w-5" />
                 </button>
@@ -460,7 +460,7 @@ export default function MeetAndGreetTaxiLeicesterPage() {
                 href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
                   <Phone className="h-5 w-5" />
                   Call {contactInfo.phone}
                 </button>

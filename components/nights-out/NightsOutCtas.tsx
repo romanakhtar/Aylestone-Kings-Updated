@@ -25,14 +25,14 @@ export default function NightsOutCtas({
   return (
     <div className={`flex flex-col sm:flex-row gap-4 ${className}`.trim()}>
       <a href={contactInfo.booking.online} onClick={onBookNowClick} className="w-full sm:w-auto">
-        <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+        <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
           <Globe className="h-6 w-6" aria-hidden />
           Book Online
         </button>
       </a>
 
       <a href={phoneHref} onClick={onPhoneClick} className="w-full sm:w-auto">
-        <button className="w-full sm:w-auto bg-[#0F0D3E] hover:bg-[#06A0A6] text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+        <button className="w-full sm:w-auto bg-[#0F0D3E] hover:bg-[#047C82] text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
           <Phone className="h-6 w-6" aria-hidden />
           Call {contactInfo.phone}
         </button>
@@ -45,7 +45,7 @@ export default function NightsOutCtas({
         rel="noopener noreferrer"
         className="w-full sm:w-auto"
       >
-        <button className="w-full sm:w-auto bg-[#25D366] hover:bg-[#128C7E] text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+        <button className="w-full sm:w-auto bg-[#0A7D3E] hover:bg-[#086632] text-white px-8 py-4 rounded-xl font-semibold transition-colors shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
           <MessageCircle className="h-6 w-6" aria-hidden />
           WhatsApp Us
         </button>

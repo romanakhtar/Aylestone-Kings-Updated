@@ -10,7 +10,7 @@ import type { MouseEvent } from 'react'
 declare global {
   interface Window {
     gtag?: (
-      command: 'config' | 'set' | 'event' | 'js',
+      command: 'config' | 'set' | 'event' | 'js' | 'consent',
       targetId: string | Date,
       config?: Record<string, unknown>
     ) => void

@@ -203,7 +203,7 @@ export default function PricingPage() {
 
 
             {/* Pricing Table & Vehicle Fleet Section */}
-      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#047C82]/10 to-transparent">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
@@ -425,7 +425,7 @@ export default function PricingPage() {
       </section>
 
       {/* FAQs Section */}
-      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#047C82]/10 to-transparent">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
@@ -606,7 +606,7 @@ export default function PricingPage() {
 
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+      <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             Ready to Experience Affordable Luxury?
@@ -616,13 +616,13 @@ export default function PricingPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
               <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto bg-white text-[#06A0A6] px-4 py-2 sm:px-8 sm:py-4 rounded-lg font-semibold hover:bg-[E4E4E4] flex items-center justify-center gap-2 sm:gap-3 text-sm sm:text-base">
+                <button className="w-full sm:w-auto bg-white text-[#047C82] px-4 py-2 sm:px-8 sm:py-4 rounded-lg font-semibold hover:bg-[E4E4E4] flex items-center justify-center gap-2 sm:gap-3 text-sm sm:text-base">
                   Book Online
                   <ArrowRight className="h-3 w-3 sm:h-5 sm:w-5" />
                 </button>
               </a>
               <a href="/contact" className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto border-2 border-white text-white px-4 py-2 sm:px-8 sm:py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 text-sm sm:text-base">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-4 py-2 sm:px-8 sm:py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 text-sm sm:text-base">
                   Contact Us
                 </button>
               </a>

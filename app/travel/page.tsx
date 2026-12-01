@@ -31,7 +31,7 @@ export default function OurTeamPage() {
       />
 
       {/* Hero Section */}
-      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#047C82]/10 to-transparent">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Travel With Us in Comfort & Style
@@ -48,7 +48,7 @@ export default function OurTeamPage() {
         <div className="max-w-7xl mx-auto container-padding">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-1 lg:order-1 fade-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Train Station
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -59,7 +59,7 @@ export default function OurTeamPage() {
               </p>  
               <div className="mt-12">
                 <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="inline-block">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                 Book Your Ride Now
                 <ArrowRight className="h-5 w-5" />
                 </button>
@@ -95,7 +95,7 @@ export default function OurTeamPage() {
               />
             </div>
             <div className="order-1 lg:order-2 fade-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 De Montfort University
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -109,17 +109,17 @@ export default function OurTeamPage() {
               {/* Stats Grid */}
               <div className="grid grid-cols-2 gap-6">
                 <div className="text-center p-6 bg-white rounded-xl shadow-professional hover-lift">
-                  <div className="text-3xl font-bold text-[#06A0A6] mb-2">{GOOGLE_RATING.value}★</div>
+                  <div className="text-3xl font-bold text-[#047C82] mb-2">{GOOGLE_RATING.value}★</div>
                   <div className="text-[#2E3C44] font-medium">Google rating ({GOOGLE_RATING.count} reviews)</div>
                 </div>
                 <div className="text-center p-6 bg-white rounded-xl shadow-professional hover-lift">
-                  <div className="text-3xl font-bold text-[#06A0A6] mb-2">{siteData.company.yearsExperience}</div>
+                  <div className="text-3xl font-bold text-[#047C82] mb-2">{siteData.company.yearsExperience}</div>
                   <div className="text-[#2E3C44] font-medium">Years serving Leicester</div>
                 </div>
               </div>
               <div className="mt-12">
                 <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="inline-block">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                 Book Now
                 <ArrowRight className="h-5 w-5" />
                 </button>
@@ -136,7 +136,7 @@ export default function OurTeamPage() {
         <div className="max-w-7xl mx-auto container-padding">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-1 lg:order-1 fade-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Shopping
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -147,7 +147,7 @@ export default function OurTeamPage() {
               </p>  
               <div className="mt-12">
                 <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="inline-block">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                 Book Now
                 <ArrowRight className="h-5 w-5" />
                 </button>
@@ -183,7 +183,7 @@ export default function OurTeamPage() {
               />
             </div>
             <div className="order-1 lg:order-2 fade-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 King Power Stadium
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -194,7 +194,7 @@ export default function OurTeamPage() {
               </p>
               <div className="mt-12">
                 <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="inline-block">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                 Book Your Ride Now
                 <ArrowRight className="h-5 w-5" />
                 </button>
@@ -210,7 +210,7 @@ export default function OurTeamPage() {
         <div className="max-w-7xl mx-auto container-padding">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-1 lg:order-1 fade-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Airport
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -221,13 +221,13 @@ export default function OurTeamPage() {
               </p>   
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
               <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                   Book Now
                   <ArrowRight className="h-3 w-3 sm:h-5 sm:w-5" />
                 </button>
               </a>
               <a href="/pricing" className="w-full sm:w-auto">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                   View Pricing
                 </button>
               </a>
@@ -248,7 +248,7 @@ export default function OurTeamPage() {
       </section>
 
       {/* Our Values */}
-      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+      <section className="py-20 bg-gray-50 bg-gradient-to-r from-[#047C82]/10 to-transparent">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Drives Us</h2>

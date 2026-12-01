@@ -28,10 +28,10 @@ export function ProfessionalButton({
   const baseClasses = 'font-semibold transition-smooth focus-ring rounded-lg'
   
   const variantClasses = {
-    primary: 'bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#06A0A6] text-white shadow-professional hover:shadow-professional-lg',
-    secondary: 'bg-[#E4E4E4] hover:bg-[#06A0A6] text-[#0F0D3E] hover:text-white shadow-professional hover:shadow-professional-lg',
-    outline: 'border-2 border-[#06A0A6] text-[#06A0A6] hover:bg-[#06A0A6] hover:text-white shadow-professional hover:shadow-professional-lg',
-    ghost: 'text-[#06A0A6] hover:bg-[#06A0A6]/10 shadow-professional hover:shadow-professional-lg'
+    primary: 'bg-gradient-to-r from-[#047C82] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#047C82] text-white shadow-professional hover:shadow-professional-lg',
+    secondary: 'bg-[#E4E4E4] hover:bg-[#047C82] text-[#0F0D3E] hover:text-white shadow-professional hover:shadow-professional-lg',
+    outline: 'border-2 border-[#047C82] text-[#047C82] hover:bg-[#047C82] hover:text-white shadow-professional hover:shadow-professional-lg',
+    ghost: 'text-[#047C82] hover:bg-[#047C82]/10 shadow-professional hover:shadow-professional-lg'
   }
 
   const sizeClasses = {

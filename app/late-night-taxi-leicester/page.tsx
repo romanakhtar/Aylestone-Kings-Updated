@@ -110,10 +110,10 @@ export default function LateNightTaxiLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero — WhatsApp & phone above the fold */}
-        <section className="py-16 md:py-20 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-16 md:py-20 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Late Night Taxi Leicester
               </div>
               <h1 className="text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-8 leading-tight">
@@ -127,7 +127,7 @@ export default function LateNightTaxiLeicesterPage() {
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto bg-[#25D366] hover:bg-[#128C7E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#0A7D3E] hover:bg-[#086632] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <MessageCircle className="h-6 w-6" />
                     WhatsApp {WHATSAPP_DISPLAY}
                   </button>
@@ -136,7 +136,7 @@ export default function LateNightTaxiLeicesterPage() {
                   href={`tel:${LATE_NIGHT_PHONE.replace(/\s/g, "")}`}
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <Phone className="h-6 w-6" />
                     Call {LATE_NIGHT_PHONE}
                   </button>
@@ -174,8 +174,8 @@ export default function LateNightTaxiLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <PoundSterling className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <PoundSterling className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">No Surge vs Uber</h3>
                 <p className="text-[#2E3C44]">
@@ -187,8 +187,8 @@ export default function LateNightTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Check className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Check className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Fixed Price Confirmed</h3>
                 <p className="text-[#2E3C44]">
@@ -200,8 +200,8 @@ export default function LateNightTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Licensed &amp; DBS-Checked</h3>
                 <p className="text-[#2E3C44]">
@@ -214,7 +214,7 @@ export default function LateNightTaxiLeicesterPage() {
 
             <p className="text-lg text-[#2E3C44] max-w-4xl mx-auto mt-12 text-center leading-relaxed">
               Looking for affordable fixed fares beyond nightlife? See our{" "}
-              <Link href="/cheap-taxi-leicester" className="text-[#06A0A6] hover:underline font-medium">
+              <Link href="/cheap-taxi-leicester" className="text-[#047C82] hover:underline font-medium">
                 cheap taxi Leicester
               </Link>{" "}
               page for transparent pricing on local journeys across the city.
@@ -255,7 +255,7 @@ export default function LateNightTaxiLeicesterPage() {
                 Flying home after a late arrival? Our{" "}
                 <Link
                   href="/airport-transfers-leicester"
-                  className="text-[#06A0A6] hover:underline font-medium"
+                  className="text-[#03666B] hover:underline font-medium"
                 >
                   airport transfers Leicester
                 </Link>{" "}
@@ -285,10 +285,10 @@ export default function LateNightTaxiLeicesterPage() {
                   key={href}
                   className="flex items-start gap-4 bg-white p-6 rounded-xl shadow-md border border-gray-100"
                 >
-                  <MapPin className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <MapPin className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
-                      <Link href={href} className="text-[#06A0A6] hover:underline">
+                      <Link href={href} className="text-[#047C82] hover:underline">
                         {name}
                       </Link>
                     </h3>
@@ -306,7 +306,7 @@ export default function LateNightTaxiLeicesterPage() {
               Heading out rather than home? See which venues we collect from in our{" "}
               <Link
                 href="/leicester-city-centre-nights-out-taxi"
-                className="text-[#06A0A6] underline underline-offset-2 hover:text-[#0F0D3E]"
+                className="text-[#047C82] underline underline-offset-2 hover:text-[#0F0D3E]"
               >
                 guide to club and night out taxis in Leicester
               </Link>
@@ -330,8 +330,8 @@ export default function LateNightTaxiLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Calendar className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Calendar className="h-6 w-6 text-[#03666B]" />
                 </div>
                 <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4">Pre-Book Your Return</h3>
                 <p className="text-[#2E3C44] text-lg leading-relaxed mb-4">
@@ -345,15 +345,15 @@ export default function LateNightTaxiLeicesterPage() {
                   href={contactInfo.booking.online}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-[#06A0A6] font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 text-[#03666B] font-semibold hover:underline"
                 >
                   Book online now
                 </a>
               </div>
 
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#25D366]/20 rounded-xl flex items-center justify-center mb-4">
-                  <MessageCircle className="h-6 w-6 text-[#25D366]" />
+                <div className="w-12 h-12 bg-[#0A7D3E]/20 rounded-xl flex items-center justify-center mb-4">
+                  <MessageCircle className="h-6 w-6 text-[#0A7D3E]" />
                 </div>
                 <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4">WhatsApp On the Night</h3>
                 <p className="text-[#2E3C44] text-lg leading-relaxed mb-4">
@@ -367,7 +367,7 @@ export default function LateNightTaxiLeicesterPage() {
                   href={WHATSAPP_HREF}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-[#25D366] font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 text-[#0A7D3E] font-semibold hover:underline"
                 >
                   Message on WhatsApp
                 </a>
@@ -394,7 +394,7 @@ export default function LateNightTaxiLeicesterPage() {
               ].map(({ icon: Icon, label, detail }) => (
                 <div key={label} className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
                   <div className="flex items-start gap-3">
-                    <Icon className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                    <Icon className="h-6 w-6 text-[#03666B] flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">{label}</h3>
                       <p className="text-[#2E3C44]">{detail}</p>
@@ -426,7 +426,7 @@ export default function LateNightTaxiLeicesterPage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">
               Book Your Late Night Taxi Leicester
@@ -437,13 +437,13 @@ export default function LateNightTaxiLeicesterPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
               <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto bg-[#25D366] hover:bg-[#128C7E] text-white px-8 py-4 rounded-lg font-semibold flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto bg-[#0A7D3E] hover:bg-[#086632] text-white px-8 py-4 rounded-lg font-semibold flex items-center justify-center gap-3">
                   <MessageCircle className="h-5 w-5" />
                   WhatsApp {WHATSAPP_DISPLAY}
                 </button>
               </a>
               <a href={`tel:${LATE_NIGHT_PHONE.replace(/\s/g, "")}`} className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
                   <Phone className="h-5 w-5" />
                   Call {LATE_NIGHT_PHONE}
                 </button>

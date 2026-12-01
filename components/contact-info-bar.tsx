@@ -6,7 +6,7 @@ import { onPhoneClick, onWhatsAppClick } from "@/lib/analytics"
 
 export default function ContactInfoBar() {
   return (
-    <div className="bg-gradient-to-r from-[#06A0A6] via-[#0F0D3E] to-[#06A0A6] text-white py-0.5 px-4 sm:px-6 lg:px-8 fixed top-0 left-0 right-0 z-[60]">
+    <div className="bg-gradient-to-r from-[#047C82] via-[#0F0D3E] to-[#047C82] text-white py-0.5 px-4 sm:px-6 lg:px-8 fixed top-0 left-0 right-0 z-[60]">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-row justify-center sm:justify-between items-center text-xs sm:text-sm">
           {/* Contact Information */}
@@ -15,7 +15,7 @@ export default function ContactInfoBar() {
             <a
               href={`tel:${contactInfo.phoneTel}`}
               onClick={onPhoneClick}
-              className="flex items-center gap-2 hover:text-[#E4E4E4] transition-smooth group"
+              className="flex items-center gap-2 py-1 -my-1 hover:text-[#E4E4E4] transition-smooth group"
             >
               <PhoneCall className="h-3 w-3 sm:h-4 sm:w-4 group-hover:scale-110 transition-transform duration-200" />
               <span className="text-xs sm:text-sm">{contactInfo.phone}</span>
@@ -27,7 +27,7 @@ export default function ContactInfoBar() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={onWhatsAppClick}
-              className="flex items-center gap-2 hover:text-[#E4E4E4] transition-smooth group"
+              className="flex items-center gap-2 py-1 -my-1 hover:text-[#E4E4E4] transition-smooth group"
             >
               <svg 
                 className="h-3 w-3 sm:h-4 sm:w-4 group-hover:scale-110 transition-smooth" 
@@ -42,7 +42,7 @@ export default function ContactInfoBar() {
             {/* Email */}
             <a
               href={`mailto:${contactInfo.email}`}
-              className="flex items-center gap-2 hover:text-[#E4E4E4] transition-smooth group"
+              className="flex items-center gap-2 py-1 -my-1 hover:text-[#E4E4E4] transition-smooth group"
             >
               <Mail className="h-3 w-3 sm:h-4 sm:w-4 group-hover:scale-110 transition-smooth" />
               <span className="text-xs sm:text-sm hidden sm:inline">{contactInfo.email}</span>

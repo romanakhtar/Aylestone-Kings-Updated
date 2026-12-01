@@ -57,28 +57,28 @@ export default function AirportRelatedLinks({
         <div className="flex flex-wrap justify-center gap-3 mb-10">
           <Link
             href="/airport-taxi-leicester"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#06A0A6] hover:text-[#06A0A6] shadow-sm"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#047C82] hover:text-[#047C82] shadow-sm"
           >
             Every airport we cover from Leicester
             <ArrowRight className="h-4 w-4 shrink-0" />
           </Link>
           <Link
             href="/airport-transfers-leicester"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#06A0A6] hover:text-[#06A0A6] shadow-sm"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#047C82] hover:text-[#047C82] shadow-sm"
           >
             Leicester airport transfer guide
             <ArrowRight className="h-4 w-4 shrink-0" />
           </Link>
           <Link
             href="/pricing"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#06A0A6] hover:text-[#06A0A6] shadow-sm"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#047C82] hover:text-[#047C82] shadow-sm"
           >
             All airport taxi prices
             <ArrowRight className="h-4 w-4 shrink-0" />
           </Link>
           <Link
             href="/"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#06A0A6] hover:text-[#06A0A6] shadow-sm"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-gray-200 text-[#0F0D3E] text-sm font-medium hover:border-[#047C82] hover:text-[#047C82] shadow-sm"
           >
             Aylestone Taxis homepage
             <ArrowRight className="h-4 w-4 shrink-0" />
@@ -87,7 +87,7 @@ export default function AirportRelatedLinks({
 
         <div className="rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
           <h3 className="text-lg font-semibold text-[#0F0D3E] mb-4 flex items-center gap-2">
-            <MapPin className="h-5 w-5 text-[#06A0A6]" aria-hidden />
+            <MapPin className="h-5 w-5 text-[#047C82]" aria-hidden />
             Pickup areas for {airportName}
           </h3>
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -95,7 +95,7 @@ export default function AirportRelatedLinks({
               <li key={area.href}>
                 <Link
                   href={area.href}
-                  className="flex items-center gap-2 text-[#06A0A6] hover:text-[#0F0D3E] font-medium text-sm sm:text-base hover:underline underline-offset-2"
+                  className="flex items-center gap-2 text-[#047C82] hover:text-[#0F0D3E] font-medium text-sm sm:text-base hover:underline underline-offset-2"
                 >
                   <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden />
                   Taxi from {area.label} to {airportName}

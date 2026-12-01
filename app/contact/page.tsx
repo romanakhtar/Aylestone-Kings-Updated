@@ -54,7 +54,7 @@ export default function ContactPage() {
  </p>
  <Button
  onClick={() => window.location.reload()}
- className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-3"
+ className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-3"
  >
  Send Another Message
  </Button>
@@ -68,7 +68,7 @@ export default function ContactPage() {
  return (
  <div className="min-h-screen bg-white">
  {/* Hero Section */}
- <section className="relative py-32 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#06A0A6]/20 overflow-hidden">
+ <section className="relative py-32 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#047C82]/20 overflow-hidden">
  <div className="absolute inset-0 z-0">
  <Image
    src="/taxi-bridge-background.jpg"
@@ -78,17 +78,17 @@ export default function ContactPage() {
    className="object-cover opacity-20"
    priority
  />
- <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#06A0A6]/30"></div>
+ <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#047C82]/30"></div>
  </div>
  
  {/* Decorative Elements */}
- <div className="absolute top-0 left-0 w-32 h-32 bg-[#06A0A6]/20 rounded-full blur-3xl"></div>
+ <div className="absolute top-0 left-0 w-32 h-32 bg-[#047C82]/20 rounded-full blur-3xl"></div>
  <div className="absolute bottom-0 right-0 w-40 h-40 bg-[#EF5B6A]/20 rounded-full blur-3xl"></div>
  
  <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
  <div className="text-center">
  <div className="inline-flex items-center px-5 py-2.5 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-full text-xs font-semibold uppercase tracking-wider mb-8 shadow-xl">
-   <MessageCircle className="h-3.5 w-3.5 text-[#06A0A6] mr-2.5" />
+   <MessageCircle className="h-3.5 w-3.5 text-[#047C82] mr-2.5" />
    Get In Touch
  </div>
  <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-[1.1] tracking-tight">
@@ -108,7 +108,7 @@ export default function ContactPage() {
 </section>
 
  {/* Prominent Contact Information Section */}
- <section className="py-16 bg-gradient-to-br from-[#06A0A6]/5 via-white to-[#0F0D3E]/5">
+ <section className="py-16 bg-gradient-to-br from-[#047C82]/5 via-white to-[#0F0D3E]/5">
  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
  <div className="text-center mb-12">
  <h2 className="text-3xl md:text-4xl font-bold text-[#0F0D3E] mb-4">
@@ -123,16 +123,16 @@ export default function ContactPage() {
  {/* Phone Card */}
  <a
  href={`tel:${contactInfo.phoneTel}`}
- className="group bg-white p-6 rounded-2xl shadow-lg border-2 border-transparent hover:border-[#06A0A6] transition-[transform,opacity] duration-300 hover:shadow-xl transform hover:-translate-y-1"
+ className="group bg-white p-6 rounded-2xl shadow-lg border-2 border-transparent hover:border-[#047C82] transition-[transform,opacity] duration-300 hover:shadow-xl transform hover:-translate-y-1"
  onClick={onPhoneClick}
  >
- <div className="w-16 h-16 bg-[#06A0A6]/10 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:bg-[#06A0A6]/20">
-   <Phone className="h-8 w-8 text-[#06A0A6] group-hover:scale-110 transition-transform" />
+ <div className="w-16 h-16 bg-[#047C82]/10 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:bg-[#047C82]/20">
+   <Phone className="h-8 w-8 text-[#047C82] group-hover:scale-110 transition-transform" />
  </div>
  <h3 className="text-lg font-bold text-[#0F0D3E] mb-2 text-center">
    Phone
  </h3>
- <p className="text-xl font-semibold text-[#06A0A6] text-center mb-1 group-hover:text-[#0F0D3E]">
+ <p className="text-xl font-semibold text-[#047C82] text-center mb-1 group-hover:text-[#0F0D3E]">
    {contactInfo.phone}
  </p>
  <p className="text-sm text-gray-500 text-center">
@@ -146,7 +146,7 @@ export default function ContactPage() {
  target="_blank"
  rel="noopener noreferrer"
  onClick={onWhatsAppClick}
- className="group bg-white p-6 rounded-2xl shadow-lg border-2 border-transparent hover:border-[#06A0A6] transition-[transform,opacity] duration-300 hover:shadow-xl transform hover:-translate-y-1"
+ className="group bg-white p-6 rounded-2xl shadow-lg border-2 border-transparent hover:border-[#047C82] transition-[transform,opacity] duration-300 hover:shadow-xl transform hover:-translate-y-1"
  >
  <div className="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200">
    <MessageCircle className="h-8 w-8 text-green-600 group-hover:scale-110 transition-transform" />
@@ -165,7 +165,7 @@ export default function ContactPage() {
  {/* Email Card */}
  <a
  href={`mailto:${contactInfo.email}`}
- className="group bg-white p-6 rounded-2xl shadow-lg border-2 border-transparent hover:border-[#06A0A6] transition-[transform,opacity] duration-300 hover:shadow-xl transform hover:-translate-y-1"
+ className="group bg-white p-6 rounded-2xl shadow-lg border-2 border-transparent hover:border-[#047C82] transition-[transform,opacity] duration-300 hover:shadow-xl transform hover:-translate-y-1"
  >
  <div className="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:bg-blue-200">
    <Mail className="h-8 w-8 text-blue-600 group-hover:scale-110 transition-transform" />
@@ -200,7 +200,7 @@ export default function ContactPage() {
  </div>
 
  {/* Online Booking Card - Full Width */}
- <div className="bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] p-8 rounded-2xl shadow-xl text-center">
+ <div className="bg-gradient-to-r from-[#047C82] to-[#0F0D3E] p-8 rounded-2xl shadow-xl text-center">
  <div className="flex items-center justify-center mb-4">
    <div className="w-16 h-16 bg-white/20 rounded-xl flex items-center justify-center">
      <Globe className="h-8 w-8 text-white" />
@@ -215,7 +215,7 @@ export default function ContactPage() {
    target="_blank"
    rel="noopener noreferrer"
    onClick={onBookNowClick}
-   className="inline-block bg-white text-[#06A0A6] font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 shadow-lg"
+   className="inline-block bg-white text-[#047C82] font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 shadow-lg"
  >
    Book Now →
  </a>
@@ -370,7 +370,7 @@ export default function ContactPage() {
  <Button
  type="submit"
  disabled={state.submitting}
- className="w-full bg-[#06A0A6] hover:bg-[#0F0D3E] text-white py-3 disabled:opacity-50 disabled:cursor-not-allowed"
+ className="w-full bg-[#047C82] hover:bg-[#0F0D3E] text-white py-3 disabled:opacity-50 disabled:cursor-not-allowed"
  >
  {state.submitting ? "Sending Message..." : "Send Message"}
  </Button>
@@ -391,8 +391,8 @@ export default function ContactPage() {
  </h2>
  <div className="space-y-6">
  <div className="flex items-start space-x-4">
- <div className="bg-[#06A0A6]/10 p-3 rounded-lg flex-shrink-0">
- <Clock className="h-6 w-6 text-[#06A0A6]" />
+ <div className="bg-[#047C82]/10 p-3 rounded-lg flex-shrink-0">
+ <Clock className="h-6 w-6 text-[#047C82]" />
  </div>
  <div>
  <h3 className="text-lg font-semibold text-[#0F0D3E] mb-2">
@@ -413,7 +413,7 @@ export default function ContactPage() {
  </section>
 
  {/* Additional Trust Section */}
- <section className="py-16 bg-gray-50 bg-gradient-to-r from-[#06A0A6]/10 to-transparent border-y border-gray-100">
+ <section className="py-16 bg-gray-50 bg-gradient-to-r from-[#047C82]/10 to-transparent border-y border-gray-100">
  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
  <div className="text-center mb-12">
  <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">

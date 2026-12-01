@@ -44,7 +44,7 @@ export const siteData = {
   // Company Information
   company: {
     name: "Aylestone Taxis",
-    /** Registered company name (Companies House 07881172) — schema `legalName` only; the public name stays `name`. */
+    /** Registered company name (Companies House 07881172) — used for schema `legalName` and the footer "trading name of" line; the public name stays `name`. */
     legalName: "Aylestone Taxi Ltd",
     tagline: "",
     region: "Leicester and Leicestershire",
@@ -67,7 +67,7 @@ export const siteData = {
     services: ["Local taxis", "Airport transfers", "Courier services", "Corporate accounts"],
     sameAs: [
       "https://www.facebook.com/aylestone.taxis/",
-      "https://www.instagram.com/aylestone_kings",
+      "https://www.instagram.com/aylestone_taxis/",
       // add the Google Business Profile URL
     ],
   },
@@ -690,7 +690,7 @@ export const siteData = {
   socialMedia: {
     facebook: "https://www.facebook.com/aylestone.taxis/",
     instagram:
-      "https://www.instagram.com/aylestone_kings?igsh=MTJqYW1rZ3RyODd0cA==",
+      "https://www.instagram.com/aylestone_taxis/",
   },
 
   // Footer Content
@@ -767,7 +767,6 @@ export const siteData = {
 
     legal: [
       { name: "Privacy Policy", href: "/Privacy-policy.pdf" },
-      { name: "Terms of Service", href: "/Privacy-policy.pdf" },
     ],
     areaGroups: [
       {
@@ -1324,7 +1323,7 @@ export const socialLinks = {
 export const navigationItems = siteData.navigation;
 export const footerData = siteData.footer;
 export const colorScheme = {
-  primary: "#06A0A6",
+  primary: "#047C82",
   secondary: "#0F0D3E",
   accent: "#EF5B6A",
   text: {

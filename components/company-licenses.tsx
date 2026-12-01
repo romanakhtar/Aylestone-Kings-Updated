@@ -10,7 +10,7 @@ export function CompanyLicenses({ className = "" }: CompanyLicensesProps) {
     <div className={`space-y-4 mb-8 ${className}`}>
       {siteData.company.licenses.map((license, index) => (
         <div key={index} className="flex items-center gap-3">
-          <Check className="h-5 w-5 text-[#06A0A6]" />
+          <Check className="h-5 w-5 text-[#047C82]" />
           <span className="text-[#2E3C44]">{license}</span>
         </div>
       ))}

@@ -95,9 +95,9 @@ export default function TaxiLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero: number first */}
-        <section className="py-20 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-20 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               Answered 24 hours a day
             </div>
             <h1 className="text-4xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -105,7 +105,7 @@ export default function TaxiLeicesterPage() {
             </h1>
             <a
               href={`tel:${PHONE_TEL}`}
-              className="inline-flex items-center gap-3 text-4xl md:text-5xl font-bold text-[#06A0A6] hover:text-[#0F0D3E] transition-colors mb-6"
+              className="inline-flex items-center gap-3 text-4xl md:text-5xl font-bold text-[#047C82] hover:text-[#0F0D3E] transition-colors mb-6"
             >
               <Phone className="h-9 w-9" aria-hidden />
               {PHONE_DISPLAY}
@@ -117,7 +117,7 @@ export default function TaxiLeicesterPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a
                 href={`tel:${PHONE_TEL}`}
-                className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold shadow-lg flex items-center justify-center gap-3 text-lg transition-colors"
+                className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold shadow-lg flex items-center justify-center gap-3 text-lg transition-colors"
               >
                 <Phone className="h-6 w-6" aria-hidden />
                 Call {PHONE_DISPLAY}
@@ -126,7 +126,7 @@ export default function TaxiLeicesterPage() {
                 href={WHATSAPP_HREF}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto bg-[#25D366] hover:bg-[#1da851] text-white px-8 py-4 rounded-xl font-semibold shadow-lg flex items-center justify-center gap-3 text-lg transition-colors"
+                className="w-full sm:w-auto bg-[#0A7D3E] hover:bg-[#1da851] text-white px-8 py-4 rounded-xl font-semibold shadow-lg flex items-center justify-center gap-3 text-lg transition-colors"
               >
                 <MessageCircle className="h-6 w-6" aria-hidden />
                 WhatsApp {WHATSAPP_DISPLAY}
@@ -135,7 +135,7 @@ export default function TaxiLeicesterPage() {
                 href={contactInfo.booking.online}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] hover:bg-[#06A0A6] hover:text-white px-8 py-4 rounded-xl font-semibold flex items-center justify-center gap-3 text-lg transition-colors"
+                className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] hover:bg-[#047C82] hover:text-white px-8 py-4 rounded-xl font-semibold flex items-center justify-center gap-3 text-lg transition-colors"
               >
                 <Calendar className="h-6 w-6" aria-hidden />
                 Book online
@@ -156,16 +156,16 @@ export default function TaxiLeicesterPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {bookingRoutes.map((route) => (
                 <div key={route.title} className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 flex flex-col">
-                  <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                    <route.icon className="h-6 w-6 text-[#06A0A6]" aria-hidden />
+                  <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                    <route.icon className="h-6 w-6 text-[#047C82]" aria-hidden />
                   </div>
                   <h3 className="text-xl font-bold text-[#0F0D3E]">{route.title}</h3>
-                  <p className="text-[#06A0A6] font-semibold mb-3">{route.detail}</p>
+                  <p className="text-[#047C82] font-semibold mb-3">{route.detail}</p>
                   <p className="text-[#2E3C44] mb-6 flex-1">{route.body}</p>
                   <a
                     href={route.href}
                     {...(route.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="inline-flex items-center gap-2 font-semibold text-[#06A0A6] hover:text-[#0F0D3E]"
+                    className="inline-flex items-center gap-2 font-semibold text-[#047C82] hover:text-[#0F0D3E]"
                   >
                     {route.cta}
                     <ArrowRight className="h-4 w-4" aria-hidden />
@@ -176,7 +176,7 @@ export default function TaxiLeicesterPage() {
 
             {/* App */}
             <div className="mt-10 bg-[#E4E4E4] rounded-2xl p-8 flex flex-col md:flex-row items-center gap-6">
-              <Smartphone className="h-10 w-10 text-[#06A0A6] flex-shrink-0" aria-hidden />
+              <Smartphone className="h-10 w-10 text-[#047C82] flex-shrink-0" aria-hidden />
               <div className="flex-1 text-center md:text-left">
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-1">Prefer an app?</h3>
                 <p className="text-[#2E3C44]">
@@ -188,7 +188,7 @@ export default function TaxiLeicesterPage() {
                   href={APP_STORE}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#0F0D3E] text-white px-5 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] transition-colors"
+                  className="bg-[#0F0D3E] text-white px-5 py-3 rounded-lg font-semibold hover:bg-[#047C82] transition-colors"
                 >
                   App Store
                 </a>
@@ -196,7 +196,7 @@ export default function TaxiLeicesterPage() {
                   href={PLAY_STORE}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#0F0D3E] text-white px-5 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] transition-colors"
+                  className="bg-[#0F0D3E] text-white px-5 py-3 rounded-lg font-semibold hover:bg-[#047C82] transition-colors"
                 >
                   Google Play
                 </a>
@@ -219,14 +219,14 @@ export default function TaxiLeicesterPage() {
                 "A mobile number, so the driver can reach you on arrival",
               ].map((item) => (
                 <li key={item} className="flex gap-3 bg-white p-4 rounded-xl border border-gray-100">
-                  <Check className="h-5 w-5 text-[#06A0A6] flex-shrink-0 mt-0.5" aria-hidden />
+                  <Check className="h-5 w-5 text-[#047C82] flex-shrink-0 mt-0.5" aria-hidden />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
             <p className="mt-6 text-[#2E3C44]">
               You will get a confirmation by SMS or WhatsApp. For regular business travel, a{" "}
-              <Link href="/corporate-taxi-account-leicester" className="text-[#06A0A6] underline hover:no-underline">
+              <Link href="/corporate-taxi-account-leicester" className="text-[#047C82] underline hover:no-underline">
                 corporate taxi account
               </Link>{" "}
               lets authorised staff book without paying on the day.
@@ -248,17 +248,17 @@ export default function TaxiLeicesterPage() {
                 <Link
                   key={area.href}
                   href={area.href}
-                  className="bg-white p-4 rounded-xl shadow-md hover:shadow-lg hover:bg-[#06A0A6]/5 transition-shadow"
+                  className="bg-white p-4 rounded-xl shadow-md hover:shadow-lg hover:bg-[#047C82]/5 transition-shadow"
                 >
                   <div className="flex items-center gap-3">
-                    <MapPin className="h-5 w-5 text-[#06A0A6]" aria-hidden />
+                    <MapPin className="h-5 w-5 text-[#03666B]" aria-hidden />
                     <span className="text-[#0F0D3E] font-medium">{area.name}</span>
                   </div>
                 </Link>
               ))}
             </div>
             <div className="text-center mt-8">
-              <Link href="/#areas" className="text-[#06A0A6] underline hover:no-underline font-semibold">
+              <Link href="/#areas" className="text-[#03666B] underline hover:no-underline font-semibold">
                 View all areas we cover →
               </Link>
             </div>
@@ -279,14 +279,14 @@ export default function TaxiLeicesterPage() {
                   <li>Leicester → Oadby or Wigston: around 15–20 minutes</li>
                   <li>
                     Leicester →{" "}
-                    <Link href="/leicester-to-east-midlands-airport-taxi" className="text-[#06A0A6] underline hover:no-underline">
+                    <Link href="/leicester-to-east-midlands-airport-taxi" className="text-[#047C82] underline hover:no-underline">
                       East Midlands Airport
                     </Link>
                     : around 35–45 minutes from the city centre
                   </li>
                   <li>
                     Leicester →{" "}
-                    <Link href="/taxi-to-birmingham-airport" className="text-[#06A0A6] underline hover:no-underline">
+                    <Link href="/taxi-to-birmingham-airport" className="text-[#047C82] underline hover:no-underline">
                       Birmingham Airport
                     </Link>
                     : around 45–60 minutes
@@ -323,7 +323,7 @@ export default function TaxiLeicesterPage() {
                 <Link
                   key={l.href}
                   href={l.href}
-                  className="inline-flex items-center justify-center bg-white text-[#0F0D3E] px-6 py-3 rounded-xl font-semibold shadow-md hover:text-[#06A0A6] transition-colors"
+                  className="inline-flex items-center justify-center bg-white text-[#0F0D3E] px-6 py-3 rounded-xl font-semibold shadow-md hover:text-[#03666B] transition-colors"
                 >
                   {l.label}
                 </Link>
@@ -333,14 +333,14 @@ export default function TaxiLeicesterPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">Ready to book?</h2>
             <p className="text-xl text-[#E4E4E4] mb-8">Call, WhatsApp or book online — day or night.</p>
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
               <a
                 href={`tel:${PHONE_TEL}`}
-                className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3"
+                className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3"
               >
                 <Phone className="h-5 w-5" aria-hidden />
                 Call {PHONE_DISPLAY}
@@ -349,7 +349,7 @@ export default function TaxiLeicesterPage() {
                 href={contactInfo.booking.online}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] flex items-center justify-center gap-3"
+                className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] flex items-center justify-center gap-3"
               >
                 Book online
                 <ArrowRight className="h-5 w-5" aria-hidden />

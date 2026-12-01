@@ -67,7 +67,7 @@
 
 :root {
   /* Aylestone Taxis Brand Colors */
-  --aylestone-cyan: #06A0A6;
+  --aylestone-cyan: #047C82;
   --aylestone-dark-blue: #0F0D3E;
   --aylestone-dark-grey: #2E3C44;
   --aylestone-light-grey: #E4E4E4;
@@ -111,7 +111,7 @@
 
 .dark {
   /* Aylestone Taxis Brand Colors for Dark Mode */
-  --aylestone-cyan: #06A0A6;
+  --aylestone-cyan: #047C82;
   --aylestone-dark-blue: #0F0D3E;
   --aylestone-dark-grey: #2E3C44;
   --aylestone-light-grey: #E4E4E4;

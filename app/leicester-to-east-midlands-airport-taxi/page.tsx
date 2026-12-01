@@ -78,10 +78,10 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
       />
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 East Midlands Airport (EMA)
               </div>
               <h1 className="text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -96,11 +96,11 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
               <p className="text-lg text-[#2E3C44] max-w-4xl mx-auto mb-12 leading-relaxed">
                 Flying back? Give us your flight number and we monitor your arrival, so a late landing does not
                 leave you waiting. Prefer to be met inside the terminal? Add our{" "}
-                <Link href="/meet-and-greet-taxi-leicester" className="text-[#06A0A6] underline underline-offset-2">
+                <Link href="/meet-and-greet-taxi-leicester" className="text-[#047C82] underline underline-offset-2">
                   meet and greet service
                 </Link>
                 . Every fare by vehicle size is in the{" "}
-                <Link href="/pricing/airports/East-Midlands" className="text-[#06A0A6] underline underline-offset-2">
+                <Link href="/pricing/airports/East-Midlands" className="text-[#047C82] underline underline-offset-2">
                   EMA fare table
                 </Link>
                 .
@@ -108,13 +108,13 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                  <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <Calendar className="h-6 w-6" />
                     Book your EMA transfer
                   </button>
                 </a>
                 <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="w-full sm:w-auto">
-                  <button className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
+                  <button className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
                     <Phone className="h-6 w-6" />
                     Call {contactInfo.phone}
                   </button>
@@ -129,7 +129,7 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="rounded-2xl border border-gray-200 p-6 shadow-sm">
                 <div className="flex items-center gap-3 mb-2">
-                  <MapPin className="h-5 w-5 text-[#06A0A6]" />
+                  <MapPin className="h-5 w-5 text-[#047C82]" />
                   <h2 className="text-lg font-semibold text-[#0F0D3E]">Airport postcode</h2>
                 </div>
                 <p className="text-[#2E3C44]">
@@ -139,7 +139,7 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
               </div>
               <div className="rounded-2xl border border-gray-200 p-6 shadow-sm">
                 <div className="flex items-center gap-3 mb-2">
-                  <Clock className="h-5 w-5 text-[#06A0A6]" />
+                  <Clock className="h-5 w-5 text-[#047C82]" />
                   <h2 className="text-lg font-semibold text-[#0F0D3E]">Typical times by area</h2>
                 </div>
                 <ul className="text-[#2E3C44] list-disc pl-5 space-y-1">
@@ -156,7 +156,7 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
               </div>
               <div className="rounded-2xl border border-gray-200 p-6 shadow-sm">
                 <div className="flex items-center gap-3 mb-2">
-                  <Plane className="h-5 w-5 text-[#06A0A6]" />
+                  <Plane className="h-5 w-5 text-[#047C82]" />
                   <h2 className="text-lg font-semibold text-[#0F0D3E]">Distance</h2>
                 </div>
                 <p className="text-[#2E3C44]">
@@ -233,35 +233,35 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
             </div>
 
             <div className="max-w-4xl mx-auto">
-              <div className="bg-white rounded-2xl shadow-xl border border-[#06A0A6]/20 overflow-hidden">
+              <div className="bg-white rounded-2xl shadow-xl border border-[#047C82]/20 overflow-hidden">
                 <table className="w-full">
                   <thead>
-                    <tr className="bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+                    <tr className="bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
                       <th className="px-6 py-4 text-left font-semibold text-lg">Vehicle Type</th>
                       <th className="px-6 py-4 text-center font-semibold text-lg">Capacity</th>
                       <th className="px-6 py-4 text-right font-semibold text-lg">Price</th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr className="border-b border-gray-100 hover:bg-[#06A0A6]/5">
+                    <tr className="border-b border-gray-100 hover:bg-[#047C82]/5">
                       <td className="px-6 py-4 font-medium text-[#0F0D3E]">
                         <div className="flex items-center space-x-3">
-                          <Plane className="h-6 w-6 text-[#06A0A6]" />
+                          <Plane className="h-6 w-6 text-[#047C82]" />
                           <span>Standard Saloon</span>
                         </div>
                       </td>
                       <td className="px-6 py-4 text-center text-[#2E3C44]">1-4 passengers</td>
-                      <td className="px-6 py-4 text-right text-[#06A0A6] font-semibold text-lg">from £41</td>
+                      <td className="px-6 py-4 text-right text-[#047C82] font-semibold text-lg">from £41</td>
                     </tr>
-                    <tr className="border-b border-gray-100 hover:bg-[#06A0A6]/5">
+                    <tr className="border-b border-gray-100 hover:bg-[#047C82]/5">
                       <td className="px-6 py-4 font-medium text-[#0F0D3E]">
                         <div className="flex items-center space-x-3">
-                          <Plane className="h-6 w-6 text-[#06A0A6]" />
+                          <Plane className="h-6 w-6 text-[#047C82]" />
                           <span>MPV / Minibus</span>
                         </div>
                       </td>
                       <td className="px-6 py-4 text-center text-[#2E3C44]">6-8 passengers</td>
-                      <td className="px-6 py-4 text-right text-[#06A0A6] font-semibold text-lg">from £60</td>
+                      <td className="px-6 py-4 text-right text-[#047C82] font-semibold text-lg">from £60</td>
                     </tr>
                   </tbody>
                 </table>
@@ -285,8 +285,8 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-2xl shadow-lg">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Clock className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Clock className="h-6 w-6 text-[#03666B]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Early and late cover</h3>
                 <p className="text-[#2E3C44]">
@@ -296,16 +296,16 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Check className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Check className="h-6 w-6 text-[#03666B]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Fixed prices</h3>
                 <p className="text-[#2E3C44]">Agreed in advance for each leg — no meter anxiety on the day of travel.</p>
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-[#03666B]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Licensed & DBS-checked</h3>
                 <p className="text-[#2E3C44]">Private-hire licensed drivers and insured vehicles for airport work.</p>
@@ -332,7 +332,7 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
           </div>
         </section>
 
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">Book your EMA transfer</h2>
             <p className="text-xl text-[#E4E4E4] mb-8">
@@ -341,13 +341,13 @@ export default function LeicesterToEastMidlandsAirportTaxiPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
               <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
                   Book now
                   <ArrowRight className="h-5 w-5" />
                 </button>
               </a>
               <Link href="/pricing/airports/East-Midlands" className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200">
                   View full EMA pricing page
                 </button>
               </Link>

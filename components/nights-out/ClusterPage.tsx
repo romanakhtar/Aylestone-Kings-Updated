@@ -33,7 +33,7 @@ export default function ClusterPage({ slug }: { slug: CityCentreClusterSlug }) {
   return (
     <div className="min-h-screen bg-white">
       <main className="pt-24">
-        <section className="py-12 md:py-16 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-12 md:py-16 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <PageBreadcrumbs
               items={breadcrumbs}
@@ -41,7 +41,7 @@ export default function ClusterPage({ slug }: { slug: CityCentreClusterSlug }) {
               className="mb-6"
             />
 
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-5">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-5">
               {cluster.eyebrow}
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -101,7 +101,7 @@ export default function ClusterPage({ slug }: { slug: CityCentreClusterSlug }) {
                   See{" "}
                   <Link
                     href="/taxis-in/leicester-railway-station"
-                    className="text-[#06A0A6] underline underline-offset-2 hover:text-[#0F0D3E]"
+                    className="text-[#047C82] underline underline-offset-2 hover:text-[#0F0D3E]"
                   >
                     taxis to Leicester Railway Station
                   </Link>{" "}
@@ -124,7 +124,7 @@ export default function ClusterPage({ slug }: { slug: CityCentreClusterSlug }) {
                 <li key={area.href}>
                   <Link
                     href={area.href}
-                    className="text-[#06A0A6] hover:text-[#0F0D3E] underline underline-offset-2"
+                    className="text-[#047C82] hover:text-[#0F0D3E] underline underline-offset-2"
                   >
                     {area.anchor}
                   </Link>
@@ -144,7 +144,7 @@ export default function ClusterPage({ slug }: { slug: CityCentreClusterSlug }) {
               Heading somewhere else on the same night? Start from our{" "}
               <Link
                 href={NIGHTS_OUT_HUB_PATH}
-                className="text-[#06A0A6] underline underline-offset-2 hover:text-[#0F0D3E]"
+                className="text-[#03666B] underline underline-offset-2 hover:text-[#0F0D3E]"
               >
                 guide to getting around Leicester city centre venues
               </Link>
@@ -155,7 +155,7 @@ export default function ClusterPage({ slug }: { slug: CityCentreClusterSlug }) {
                 <li key={other.path}>
                   <Link
                     href={other.path}
-                    className="text-[#06A0A6] hover:text-[#0F0D3E] underline underline-offset-2"
+                    className="text-[#03666B] hover:text-[#0F0D3E] underline underline-offset-2"
                   >
                     {other.h1}
                   </Link>

@@ -87,9 +87,9 @@ export default function SeaportTransfersUkPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero */}
-        <section className="py-20 md:py-24 bg-gradient-to-br from-[#06A0A6]/15 via-white to-[#0F0D3E]/10">
+        <section className="py-20 md:py-24 bg-gradient-to-br from-[#047C82]/15 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               <Ship className="h-4 w-4" />
               Cruise &amp; ferry terminals nationwide
             </div>
@@ -105,7 +105,7 @@ export default function SeaportTransfersUkPage() {
               bag count; we suggest when to leave and confirm the fare before you
               go.
             </p>
-            <div className="max-w-2xl mx-auto mb-10 rounded-2xl border border-[#06A0A6]/30 bg-white/80 px-5 py-4 text-left text-sm md:text-base text-[#2E3C44] shadow-sm">
+            <div className="max-w-2xl mx-auto mb-10 rounded-2xl border border-[#047C82]/30 bg-white/80 px-5 py-4 text-left text-sm md:text-base text-[#2E3C44] shadow-sm">
               <p className="font-semibold text-[#0F0D3E] mb-2">
                 Who you are booking with
               </p>
@@ -129,7 +129,7 @@ export default function SeaportTransfersUkPage() {
               >
                 <button
                   type="button"
-                  className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg"
+                  className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg"
                 >
                   <Calendar className="h-6 w-6" />
                   Book online — fixed quote
@@ -141,7 +141,7 @@ export default function SeaportTransfersUkPage() {
               >
                 <button
                   type="button"
-                  className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3"
+                  className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3"
                 >
                   <Phone className="h-6 w-6" />
                   Call {contactInfo.phone}
@@ -278,8 +278,8 @@ export default function SeaportTransfersUkPage() {
                   key={item.title}
                   className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100"
                 >
-                  <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                    <item.icon className="h-6 w-6 text-[#06A0A6]" />
+                  <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                    <item.icon className="h-6 w-6 text-[#047C82]" />
                   </div>
                   <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                     {item.title}
@@ -308,21 +308,21 @@ export default function SeaportTransfersUkPage() {
                 example after{" "}
                 <Link
                   href="/pricing/airports/Heathrow"
-                  className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                  className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
                 >
                   Heathrow
                 </Link>
                 ,{" "}
                 <Link
                   href="/pricing/airports/Gatwick"
-                  className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                  className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
                 >
                   Gatwick
                 </Link>
                 , or{" "}
                 <Link
                   href="/taxi-to-birmingham-airport"
-                  className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                  className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
                 >
                   Birmingham
                 </Link>
@@ -337,7 +337,7 @@ export default function SeaportTransfersUkPage() {
                 >
                   <button
                     type="button"
-                    className="bg-[#0F0D3E] hover:bg-[#06A0A6] text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2"
+                    className="bg-[#0F0D3E] hover:bg-[#047C82] text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2"
                   >
                     Get a quote online
                     <ArrowRight className="h-5 w-5" />
@@ -371,7 +371,7 @@ export default function SeaportTransfersUkPage() {
             <div className="grid lg:grid-cols-2 gap-10 text-[#2E3C44] leading-relaxed">
               <div className="space-y-4 p-6 rounded-2xl border border-gray-200 bg-gray-50/50">
                 <div className="flex items-center gap-3 text-[#0F0D3E] font-bold text-xl">
-                  <Anchor className="h-7 w-7 text-[#06A0A6]" />
+                  <Anchor className="h-7 w-7 text-[#047C82]" />
                   Southampton (cruise capital)
                 </div>
                 <p>
@@ -389,14 +389,14 @@ export default function SeaportTransfersUkPage() {
                   coming from{" "}
                   <Link
                     href="/pricing/airports/Heathrow"
-                    className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                    className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
                   >
                     Heathrow
                   </Link>{" "}
                   or{" "}
                   <Link
                     href="/pricing/airports/Gatwick"
-                    className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                    className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
                   >
                     Gatwick
                   </Link>
@@ -408,7 +408,7 @@ export default function SeaportTransfersUkPage() {
               </div>
               <div className="space-y-4 p-6 rounded-2xl border border-gray-200 bg-gray-50/50">
                 <div className="flex items-center gap-3 text-[#0F0D3E] font-bold text-xl">
-                  <Anchor className="h-7 w-7 text-[#06A0A6]" />
+                  <Anchor className="h-7 w-7 text-[#047C82]" />
                   Dover
                 </div>
                 <p>
@@ -428,7 +428,7 @@ export default function SeaportTransfersUkPage() {
               </div>
               <div className="space-y-4 p-6 rounded-2xl border border-gray-200 bg-gray-50/50">
                 <div className="flex items-center gap-3 text-[#0F0D3E] font-bold text-xl">
-                  <Anchor className="h-7 w-7 text-[#06A0A6]" />
+                  <Anchor className="h-7 w-7 text-[#047C82]" />
                   Portsmouth International Port
                 </div>
                 <p>
@@ -447,7 +447,7 @@ export default function SeaportTransfersUkPage() {
               </div>
               <div className="space-y-4 p-6 rounded-2xl border border-gray-200 bg-gray-50/50">
                 <div className="flex items-center gap-3 text-[#0F0D3E] font-bold text-xl">
-                  <Anchor className="h-7 w-7 text-[#06A0A6]" />
+                  <Anchor className="h-7 w-7 text-[#047C82]" />
                   Harwich International Port
                 </div>
                 <p>
@@ -470,7 +470,7 @@ export default function SeaportTransfersUkPage() {
               request — ask when you call or use our online booker for a{" "}
               <Link
                 href="/long-distance-taxi-leicester"
-                className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
               >
                 long-distance taxi
               </Link>{" "}
@@ -488,7 +488,7 @@ export default function SeaportTransfersUkPage() {
         </section>
 
         {/* Benefits */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+        <section className="py-20 bg-gradient-to-r from-[#047C82]/10 to-transparent">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl md:text-5xl font-bold text-[#0F0D3E] mb-6 text-center">
               Why people pre-book the port run
@@ -526,7 +526,7 @@ export default function SeaportTransfersUkPage() {
                 `${company.serviceAvailability} for daft-o-clock ferries and embarkations`,
               ].map((line) => (
                 <li key={line} className="flex gap-3 items-start">
-                  <Check className="h-6 w-6 text-[#06A0A6] shrink-0 mt-0.5" />
+                  <Check className="h-6 w-6 text-[#047C82] shrink-0 mt-0.5" />
                   <span className="text-[#2E3C44] text-lg">{line}</span>
                 </li>
               ))}
@@ -539,7 +539,7 @@ export default function SeaportTransfersUkPage() {
               >
                 <button
                   type="button"
-                  className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-10 py-4 rounded-xl font-semibold text-lg shadow-lg inline-flex items-center gap-2"
+                  className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-10 py-4 rounded-xl font-semibold text-lg shadow-lg inline-flex items-center gap-2"
                 >
                   Book your cruise transfer
                   <ArrowRight className="h-5 w-5" />
@@ -587,7 +587,7 @@ export default function SeaportTransfersUkPage() {
                   key={b.step}
                   className="relative bg-gray-50 p-6 rounded-2xl border border-gray-200"
                 >
-                  <span className="absolute -top-3 left-6 bg-[#06A0A6] text-white w-10 h-10 rounded-full flex items-center justify-center font-bold">
+                  <span className="absolute -top-3 left-6 bg-[#047C82] text-white w-10 h-10 rounded-full flex items-center justify-center font-bold">
                     {b.step}
                   </span>
                   <h3 className="text-xl font-bold text-[#0F0D3E] mt-4 mb-3">
@@ -601,7 +601,7 @@ export default function SeaportTransfersUkPage() {
               Tight flight onto the ship? Book{" "}
               <Link
                 href="/airport-transfers-leicester"
-                className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
               >
                 airport
               </Link>{" "}
@@ -612,7 +612,7 @@ export default function SeaportTransfersUkPage() {
               From{" "}
               <Link
                 href="/airport-taxi-leicester"
-                className="text-[#06A0A6] font-semibold underline hover:text-[#0F0D3E]"
+                className="text-[#047C82] font-semibold underline hover:text-[#0F0D3E]"
               >
                 Leicester
               </Link>{" "}
@@ -632,7 +632,7 @@ export default function SeaportTransfersUkPage() {
               <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}>
                 <button
                   type="button"
-                  className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white flex items-center justify-center gap-2 text-lg"
+                  className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white flex items-center justify-center gap-2 text-lg"
                 >
                   <Phone className="h-5 w-5" />
                   Speak to us: {contactInfo.phone}
@@ -645,7 +645,7 @@ export default function SeaportTransfersUkPage() {
               >
                 <button
                   type="button"
-                  className="w-full sm:w-auto bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] text-lg"
+                  className="w-full sm:w-auto bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] text-lg"
                 >
                   Open the booker
                 </button>
@@ -679,7 +679,7 @@ export default function SeaportTransfersUkPage() {
                 >
                   <summary className="cursor-pointer list-none px-5 py-4 font-semibold text-[#0F0D3E] flex justify-between items-center gap-4">
                     {item.question}
-                    <span className="text-[#06A0A6] text-xl shrink-0 group-open:rotate-45 transition-transform">
+                    <span className="text-[#047C82] text-xl shrink-0 group-open:rotate-45 transition-transform">
                       +
                     </span>
                   </summary>
@@ -693,7 +693,7 @@ export default function SeaportTransfersUkPage() {
         </section>
 
         {/* Final CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl md:text-5xl font-bold mb-6">
               Get a price for your port run
@@ -712,7 +712,7 @@ export default function SeaportTransfersUkPage() {
               >
                 <button
                   type="button"
-                  className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 flex items-center justify-center gap-2 text-lg"
+                  className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 flex items-center justify-center gap-2 text-lg"
                 >
                   Book now
                   <ArrowRight className="h-5 w-5" />
@@ -721,7 +721,7 @@ export default function SeaportTransfersUkPage() {
               <Link href="/pricing">
                 <button
                   type="button"
-                  className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-[#06A0A6] text-lg"
+                  className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-[#047C82] text-lg"
                 >
                   View airport pricing
                 </button>

@@ -17,7 +17,7 @@ export default function VenueList({ venues }: { venues: CityCentreVenue[] }) {
           className="rounded-xl border border-gray-200 bg-white p-5 halloween-card"
         >
           <h3 className="text-lg font-semibold text-[#0F0D3E]">{venue.name}</h3>
-          <p className="mt-1 text-sm font-medium text-[#06A0A6]">
+          <p className="mt-1 text-sm font-medium text-[#047C82]">
             {venue.address}, {venue.postcode}
           </p>
           <p className="mt-2 text-[#2E3C44] leading-relaxed">{venue.note}</p>

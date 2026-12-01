@@ -61,7 +61,7 @@ export default function FloatingContactButton() {
             <div className="flex justify-end mb-4">
               <button 
                 onClick={() => setShowMobileContact(false)}
-                className="text-white bg-[#06A0A6] hover:bg-[#059095] p-2 rounded-full transition-smooth hover:scale-110 shadow-professional focus-ring z-10"
+                className="text-white bg-[#047C82] hover:bg-[#03666B] p-2 rounded-full transition-smooth hover:scale-110 shadow-professional focus-ring z-10"
               >
                 <X className="h-4 w-4" />
               </button>

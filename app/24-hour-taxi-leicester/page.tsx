@@ -42,10 +42,10 @@ export default function TwentyFourHourTaxiLeicesterPage() {
       />
       <main className="pt-24">
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 24 Hour Taxi Leicester
               </div>
               <h1 className="text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -55,8 +55,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                 We run every hour of every day, including Christmas Day and bank holidays. That
                 means 4am airport runs, shift changes at the hospitals, and the journey home long
                 after the last bus — all at a fare agreed before you set off, exactly as with any{" "}
-                <Link href="/taxi-leicester" className="text-[#06A0A6] font-semibold underline underline-offset-2">booking by phone, app or WhatsApp</Link>. Heading out for the evening? Our{" "}
-                <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] font-semibold underline underline-offset-2">late night taxi page</Link> covers nights out in
+                <Link href="/taxi-leicester" className="text-[#047C82] font-semibold underline underline-offset-2">booking by phone, app or WhatsApp</Link>. Heading out for the evening? Our{" "}
+                <Link href="/late-night-taxi-leicester" className="text-[#047C82] font-semibold underline underline-offset-2">late night taxi page</Link> covers nights out in
                 particular.
               </p>
 
@@ -67,7 +67,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <Clock className="h-6 w-6" />
                     Book 24 Hour Taxi
                   </button>
@@ -76,7 +76,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                   href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
+                  <button className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
                     <Phone className="h-6 w-6" />
                     Call {contactInfo.phone}
                   </button>
@@ -100,8 +100,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Clock className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Clock className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Never Closed – 365 Days
@@ -114,8 +114,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Moon className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Moon className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Late Night & Early Morning
@@ -129,8 +129,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Same Quality, Day or Night
@@ -144,8 +144,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <MapPin className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   All Leicester & Leicestershire
@@ -158,8 +158,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Calendar className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Calendar className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Pre-Book or Call Now
@@ -172,8 +172,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Star className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Star className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   30+ Years of 24/7 Service
@@ -186,8 +186,8 @@ export default function TwentyFourHourTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   School Run Taxi Leicester
@@ -200,7 +200,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                   Wigston, Knighton and Clarendon Park.{" "}
                   <Link
                     href="/school-run-taxi-leicester"
-                    className="text-[#06A0A6] hover:underline font-medium"
+                    className="text-[#047C82] hover:underline font-medium"
                   >
                     Learn more about our school run taxis
                   </Link>
@@ -227,7 +227,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
             <div className="max-w-4xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <Sun className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Sun className="h-6 w-6 text-[#03666B] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                       Early Morning Airport Transfers
@@ -241,7 +241,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <Moon className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Moon className="h-6 w-6 text-[#03666B] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                       Late Night Safe Rides Home
@@ -255,7 +255,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <Clock className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Clock className="h-6 w-6 text-[#03666B] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                       Shift Workers & Night Staff
@@ -270,7 +270,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <Calendar className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Calendar className="h-6 w-6 text-[#03666B] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                       Bank Holidays & Special Days
@@ -300,7 +300,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-[#E4E4E4] p-6 rounded-xl">
                 <div className="flex items-start gap-3">
-                  <Check className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Check className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">
                       No Premium Night Charges
@@ -316,7 +316,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
 
               <div className="bg-[#E4E4E4] p-6 rounded-xl">
                 <div className="flex items-start gap-3">
-                  <Check className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Check className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">
                       Licensed & Insured
@@ -332,7 +332,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
 
               <div className="bg-[#E4E4E4] p-6 rounded-xl">
                 <div className="flex items-start gap-3">
-                  <Check className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Check className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">
                       Fast Dispatch
@@ -348,7 +348,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
 
               <div className="bg-[#E4E4E4] p-6 rounded-xl">
                 <div className="flex items-start gap-3">
-                  <Check className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <Check className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">
                       Cheap 24 Hour Taxi Leicester
@@ -358,7 +358,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                       – competitive prices around the clock. See our{" "}
                       <Link
                         href="/cheap-taxi-leicester"
-                        className="text-[#06A0A6] hover:underline font-medium"
+                        className="text-[#03666B] hover:underline font-medium"
                       >
                         cheap taxi Leicester
                       </Link>{" "}
@@ -372,7 +372,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">
               Book Your 24 Hour Taxi Leicester Now
@@ -389,7 +389,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
                   Book 24 Hour Taxi
                   <ArrowRight className="h-5 w-5" />
                 </button>
@@ -398,7 +398,7 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                 href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
                   <Phone className="h-5 w-5" />
                   Call {contactInfo.phone}
                 </button>

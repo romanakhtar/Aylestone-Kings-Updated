@@ -103,8 +103,8 @@ export const blogPosts = [
           <p>Call <strong>${PHONE_DISPLAY}</strong>, message us on WhatsApp, or book online. Tell us your pickup address, flight time and flight number, number of passengers and luggage, and we will confirm your fixed price and vehicle before you commit. All our drivers are licensed and DBS-checked, and we operate 24/7, 365 days a year.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20from%20Leicester%20to%20Luton%20Airport" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20from%20Leicester%20to%20Luton%20Airport" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-11-13",
@@ -180,8 +180,8 @@ export const blogPosts = [
           <p>We operate 24/7, including weekends and bank holidays, with licensed, DBS-checked drivers and a choice of saloons and MPVs. Book the return at the same time and both legs are fixed before you set off.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20from%20Leicester%20to%20Birmingham" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20from%20Leicester%20to%20Birmingham" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-11-09",
@@ -270,8 +270,8 @@ export const blogPosts = [
           <p>Whether you need one saloon for a small team or several people carriers for a full company christmas night out taxi Leicester departure, book while December still has space. Fixed fares, no surge pricing, and licensed DBS-checked drivers — so the only thing left to organise is the table plan.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20Christmas%20party%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20Christmas%20party%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-11-05",
@@ -357,8 +357,8 @@ export const blogPosts = [
           <p>Book online, call <strong>${PHONE_DISPLAY}</strong> or message us on WhatsApp. Tell us your pickup address, your destination in Nottingham, the time and the number of passengers, and we will confirm the fixed fare and the vehicle before you commit. Every driver is licensed and DBS-checked, and we operate 24/7 including weekends and bank holidays.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-09-30",
@@ -427,8 +427,8 @@ export const blogPosts = [
 
           <p>For pickups around the hospital and the surrounding streets, see our <a href="/taxis-in/leicester-royal-infirmary">Leicester Royal Infirmary taxi page</a>.</p>
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-09-21",
@@ -512,8 +512,8 @@ export const blogPosts = [
           <p>Whether it is a concert, a comedy night or a family show, a <strong>taxi to De Montfort Hall</strong> means no parking fees, no queue out of the car park, and no designated driver. Pre-book your journey there and back, or WhatsApp us when the show finishes — fixed fares, licensed drivers, 24/7.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20to%20De%20Montfort%20Hall" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20to%20De%20Montfort%20Hall" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-09-11",
@@ -611,8 +611,8 @@ export const blogPosts = [
           <p>Arriving by train, flying into EMA, moving bags into halls, or heading to the DMU Freshers Opening Party on 26 September — a <strong>freshers taxi Leicester</strong> from Aylestone Taxis gets you there with a fixed fare and a licensed driver. Pre-book online, call us, or WhatsApp when you need us.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20freshers%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20freshers%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-09-01",
@@ -734,8 +734,8 @@ export const blogPosts = [
           <p>Planning a <strong>taxi Leicester night out</strong> does not need to be complicated. Pre-book your return for peace of mind, or WhatsApp us when you are ready to leave — either way, you get a fixed fare, a DBS-checked driver, and a safe journey home across Leicester.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20late%20night%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#25D366; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20late%20night%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-08-27",
@@ -784,7 +784,7 @@ export const blogPosts = [
           },
         ],
         content: `
-          <div style="background:#F0FAFA; border-left:4px solid #06A0A6; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
+          <div style="background:#F0FAFA; border-left:4px solid #047C82; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
             <strong>TL;DR:</strong> A corporate taxi account lets Leicester businesses centralise staff travel under one invoiced relationship — no individual expense claims, fixed pricing for airport runs, and a single point of contact. Setup typically takes a few days and suits businesses with regular travel needs, not just occasional bookings.
           </div>
       
@@ -890,7 +890,7 @@ export const blogPosts = [
           },
         ],
         content: `
-          <div style="background:#F0FAFA; border-left:4px solid #06A0A6; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
+          <div style="background:#F0FAFA; border-left:4px solid #047C82; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
             <strong>TL;DR:</strong> Before booking a school run taxi in Leicester, confirm the driver holds an <em>enhanced</em> DBS check, ask whether the same driver can be assigned daily, check flexibility for holidays and part-week bookings, and clarify the cancellation notice period. Setup usually takes a few days once you provide school, addresses, and timing.
           </div>
       
@@ -993,7 +993,7 @@ export const blogPosts = [
           },
         ],
         content: `
-          <div style="background:#F0FAFA; border-left:4px solid #06A0A6; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
+          <div style="background:#F0FAFA; border-left:4px solid #047C82; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
             <strong>TL;DR:</strong> Train is usually faster and cheaper for a solo traveller going city-centre to city-centre (around 1 hour to St Pancras vs 2–2.5 hours by taxi). A fixed-price taxi wins for groups splitting one fare, early/late departures outside train hours, heavy luggage, or destinations away from St Pancras.
           </div>
       
@@ -1125,8 +1125,8 @@ export const blogPosts = [
           <p>Yes. Supporters travelling together can book a single vehicle for your group (subject to passenger numbers and vehicle availability). Group bookings are ideal for Mattioli Woods Welford Road on busy weekends and allow you to split one fixed fare per vehicle.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#06A0A6; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#047C82; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-07-07",
@@ -1201,8 +1201,8 @@ export const blogPosts = [
           <p>Prom taxi prices depend on pickup location, venue, and vehicle size. Indicative fixed fares include city centre pickups from around £15 and journeys from Oadby or Wigston from around £20. You receive a confirmed quote when you book — with no surge charges on prom night. Call ${PHONE_DISPLAY} or book online for an exact price for your route.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#06A0A6; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#047C82; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-07-01",
@@ -1276,8 +1276,8 @@ export const blogPosts = [
           <p>Airport prices depend on pickup area and vehicle size, but you will always receive a fixed quote before you travel. For many students, a city-centre to East Midlands Airport run is an affordable alternative to multiple buses with luggage. Book early for May–June move-out weekends and call ${PHONE_DISPLAY} or book online for an exact fixed price for your route.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#06A0A6; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#047C82; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-07-12",
@@ -1386,8 +1386,8 @@ export const blogPosts = [
           <p>The <strong>taxi vs uber leicester</strong> question has a simple answer for most regular travellers: compare the fixed quote first. Whether you need a £40 airport run, a quick hop to the station, or a Friday night ride home to Wigston, booking ahead removes surge risk and puts a local licensed operator on your side.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#06A0A6; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#047C82; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-06-15",
@@ -1491,8 +1491,8 @@ export const blogPosts = [
           <p>From business meetings in Spinningfields to Emirates departures at Terminal 2, a pre-booked <strong>Leicester to Manchester taxi</strong> keeps a long motorway day simple. Explore route options and wider UK coverage on our <a href="/long-distance-taxi-leicester">long-distance taxi Leicester</a> page, then confirm your fixed fare and pickup time today.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#06A0A6; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#047C82; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-06-14",
@@ -1582,8 +1582,8 @@ export const blogPosts = [
           <p>Whether you are heading to the Costa del Sol from EMA or flying long-haul from Birmingham, a pre-booked <strong>airport taxi Leicester summer</strong> journey lets the holiday start at your front door. Check fares on <a href="/leicester-to-east-midlands-airport-taxi">East Midlands Airport taxi fares</a> and <a href="/taxi-to-birmingham-airport">Birmingham pricing</a>, explore all routes on <a href="/airport-transfers-leicester">airport transfers Leicester</a>, then confirm your family transfer today.</p>
 
           <p style="text-align:center; margin-top:2rem;">
-            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#06A0A6; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
-            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #06A0A6; color:#06A0A6; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+            <a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#047C82; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">Book Online</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
           </p>
         `,
         date: "2026-06-13",
@@ -1687,13 +1687,13 @@ export const blogPosts = [
       {
         id: "leicester-to-birmingham-airport-taxi-complete-guide-cost-time-tips",
         title: "Leicester to Birmingham Airport: Cost, Time & Tips",
-        metaTitle: "Leicester to Birmingham Airport Taxi | Aylestone Taxis",
+        metaTitle: "Birmingham Airport from Leicester: Drive Time & BHX Tips",
         excerpt:
           "Everything you need for a Leicester to Birmingham Airport taxi: typical drive time via M69/M42, when to book, BHX terminals, fixed fares, luggage — with links to our dedicated BHX page and full pricing tables.",
           metaDescription:
-            `Leicester to Birmingham Airport taxi: drive time via M69/M42, when to book, BHX terminals and fixed fares. Call ${PHONE_DISPLAY}.`,
+            `Travelling to Birmingham Airport from Leicester? Drive time via the M69/M42, when to leave, drop-off and pick-up at BHX, and what to pack.`,
         content: `
-          <p>Booking a <strong>Leicester to Birmingham airport taxi</strong> is one of the most common airport requests we see from south Leicestershire. Birmingham Airport (BHX) is often the right choice for long-haul departures, European business routes, and passengers who prefer a shorter road transfer than travelling all the way to Heathrow by car. This guide walks through timing, cost planning, and simple tips so your transfer starts calmly.</p>
+          <p>Booking a <a href="/taxi-to-birmingham-airport"><strong>Leicester to Birmingham airport taxi</strong></a> is one of the most common airport requests we see from south Leicestershire. Birmingham Airport (BHX) is often the right choice for long-haul departures, European business routes, and passengers who prefer a shorter road transfer than travelling all the way to Heathrow by car. This guide walks through timing, cost planning, and simple tips so your transfer starts calmly.</p>
 
           <h2>How long does Leicester to Birmingham Airport take?</h2>
           <p>Most road journeys from Leicester city area to BHX take roughly 45 to 55 minutes in normal traffic, depending on your exact pickup point and the time of day. Routes typically use the M69 towards Coventry, then join the M6 and M42 towards the airport. Friday afternoons and bank holidays can add delay, so build a modest buffer if your check-in time is tight.</p>
@@ -1855,7 +1855,7 @@ export const blogPosts = [
         excerpt:
           "30+ years serving Leicester, DBS-checked licensed drivers and fixed fares. Here's what actually makes Aylestone Taxis a trusted local choice.",
         content: `
-          <div style="background:#F0FAFA; border-left:4px solid #06A0A6; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
+          <div style="background:#F0FAFA; border-left:4px solid #047C82; padding:1.25rem 1.5rem; margin-bottom:2rem; border-radius:0.5rem;">
             <strong>TL;DR:</strong> Aylestone Taxis has operated in Leicester since 1995, is rated ${GOOGLE_RATING.value} out of 5 from ${GOOGLE_RATING.count} Google reviews, and every driver is DBS-checked and licensed by Leicester City Council. Trust comes down to four things: licensing, local knowledge, 24/7 availability, and fixed pricing.
           </div>
       

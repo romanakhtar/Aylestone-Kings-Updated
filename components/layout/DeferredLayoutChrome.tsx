@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic"
 
 const FloatingContactButton = dynamic(() => import("@/components/FloatingContactButton"), { ssr: false })
+const CookieConsent = dynamic(() => import("@/components/analytics/CookieConsent"), { ssr: false })
 const AnalyticsTracker = dynamic(() => import("@/components/AnalyticsTracker"), { ssr: false })
 const HalloweenSpiderWeb = dynamic(() => import("@/components/HalloweenSpiderWeb"), { ssr: false })
 
@@ -18,6 +19,7 @@ export function DeferredLayoutChrome() {
       <HalloweenSpiderWeb />
       <FloatingContactButton />
       <AnalyticsTracker />
+      <CookieConsent />
     </>
   )
 }

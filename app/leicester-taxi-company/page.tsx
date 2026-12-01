@@ -103,10 +103,10 @@ export default function LeicesterTaxiCompanyPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero */}
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Locally owned · Leicester since 1995
               </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight max-w-5xl mx-auto">
@@ -116,7 +116,7 @@ export default function LeicesterTaxiCompanyPage() {
                 Aylestone Taxis has worked out of Aylestone Road since 1995. Every driver is
                 council-licensed and DBS-checked, every vehicle is maintained and tested, and the
                 person who answers the phone is in Leicester, not a call centre. That is the standard
-                behind every <Link href="/" className="text-[#06A0A6] font-semibold underline underline-offset-2">Leicester taxi</Link> journey we run.
+                behind every <Link href="/" className="text-[#047C82] font-semibold underline underline-offset-2">Leicester taxi</Link> journey we run.
               </p>
             </div>
           </div>
@@ -154,7 +154,7 @@ export default function LeicesterTaxiCompanyPage() {
                 Pricing follows the same straight-talking approach. We offer fixed price fares on agreed routes —
                 especially airport transfers and long-distance journeys where uncertainty is the last thing you need
                 before a flight. You can{" "}
-                <Link href="/#fare-estimator" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/#fare-estimator" className="text-[#047C82] font-semibold hover:underline">
                   get an instant fare estimate
                 </Link>{" "}
                 before you confirm, and the price you are quoted is the price you pay. No surge pricing on a rainy Friday
@@ -171,7 +171,7 @@ export default function LeicesterTaxiCompanyPage() {
                 same trusted driver each morning. Businesses across Leicestershire hold a{" "}
                 <Link
                   href="/corporate-taxi-account-leicester"
-                  className="text-[#06A0A6] font-semibold hover:underline"
+                  className="text-[#047C82] font-semibold hover:underline"
                 >
                   corporate taxi account
                 </Link>{" "}
@@ -203,8 +203,8 @@ export default function LeicesterTaxiCompanyPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {SERVICES.map(({ title, description, icon: Icon }) => (
                 <div key={title} className="bg-white p-6 rounded-2xl shadow-sm">
-                  <div className="w-11 h-11 bg-[#06A0A6]/15 rounded-xl flex items-center justify-center mb-4">
-                    <Icon className="h-5 w-5 text-[#06A0A6]" aria-hidden />
+                  <div className="w-11 h-11 bg-[#047C82]/15 rounded-xl flex items-center justify-center mb-4">
+                    <Icon className="h-5 w-5 text-[#047C82]" aria-hidden />
                   </div>
                   <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">{title}</h3>
                   <p className="text-[#2E3C44]">{description}</p>
@@ -213,15 +213,15 @@ export default function LeicesterTaxiCompanyPage() {
             </div>
             <div className="mt-10 flex flex-wrap justify-center gap-6 text-sm text-[#2E3C44]">
               <span className="inline-flex items-center gap-2">
-                <Shield className="h-4 w-4 text-[#06A0A6]" aria-hidden />
+                <Shield className="h-4 w-4 text-[#047C82]" aria-hidden />
                 Licensed by Leicester City Council
               </span>
               <span className="inline-flex items-center gap-2">
-                <Shield className="h-4 w-4 text-[#06A0A6]" aria-hidden />
+                <Shield className="h-4 w-4 text-[#047C82]" aria-hidden />
                 DBS-checked drivers
               </span>
               <span className="inline-flex items-center gap-2">
-                <Clock className="h-4 w-4 text-[#06A0A6]" aria-hidden />
+                <Clock className="h-4 w-4 text-[#047C82]" aria-hidden />
                 Available 24/7
               </span>
             </div>
@@ -250,7 +250,7 @@ export default function LeicesterTaxiCompanyPage() {
 
 
         {/* CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-3xl md:text-4xl font-bold mb-4">
               Ready to book your Leicester taxi?
@@ -265,13 +265,13 @@ export default function LeicesterTaxiCompanyPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg bg-white px-8 py-4 font-semibold text-[#06A0A6] hover:bg-[#E4E4E4]">
+                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg bg-white px-8 py-4 font-semibold text-[#047C82] hover:bg-[#E4E4E4]">
                   Book Online
                   <ArrowRight className="h-5 w-5" aria-hidden />
                 </span>
               </a>
               <a href={`tel:${PAGE_PHONE.replace(/\s/g, "")}`} className="w-full sm:w-auto">
-                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] duration-200 hover:bg-white hover:text-[#06A0A6]">
+                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] duration-200 hover:bg-white hover:text-[#047C82]">
                   <Phone className="h-5 w-5" aria-hidden />
                   {PAGE_PHONE}
                 </span>

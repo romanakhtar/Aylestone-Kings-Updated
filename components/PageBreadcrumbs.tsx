@@ -38,7 +38,7 @@ export default function PageBreadcrumbs({
                   <BreadcrumbLink asChild>
                     <Link
                       href={item.href}
-                      className="text-[#06A0A6] hover:text-[#0F0D3E] hover:underline underline-offset-2 font-medium"
+                      className="text-[#047C82] hover:text-[#0F0D3E] hover:underline underline-offset-2 font-medium"
                     >
                       {item.name}
                     </Link>

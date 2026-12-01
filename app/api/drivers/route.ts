@@ -120,7 +120,7 @@ export async function POST(request: NextRequest) {
         if (dateValue || fileLink) {
           emailHtml += `<li><strong>${doc.label}</strong> — ${doc.dateLabel}: ${dateValue || 'N/A'}`
           if (fileLink) {
-            emailHtml += ` — <a href="${fileLink.downloadUrl}" style="color: #06A0A6; text-decoration: underline;">${fileLink.originalName}</a> (${fileLink.size})`
+            emailHtml += ` — <a href="${fileLink.downloadUrl}" style="color: #047C82; text-decoration: underline;">${fileLink.originalName}</a> (${fileLink.size})`
           }
           emailHtml += `</li>`
         }
@@ -233,7 +233,7 @@ export async function POST(request: NextRequest) {
           emailHtml += `
             <li>
               <strong>${label}:</strong>
-              <a href="${fileLink.downloadUrl}" style="color: #06A0A6; text-decoration: underline;">${fileLink.originalName}</a>
+              <a href="${fileLink.downloadUrl}" style="color: #047C82; text-decoration: underline;">${fileLink.originalName}</a>
               (${fileLink.size})
             </li>
           `
