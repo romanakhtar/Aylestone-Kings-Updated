@@ -652,12 +652,12 @@ export default function JoinDriverPage() {
       {/* Hero Section */}
       <section className="relative py-20 md:py-32 bg-gradient-to-br from-[#0F0D3E] via-[#1a1f3a] to-[#0F0D3E] overflow-hidden">
         <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-5"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/95 via-[#0F0D3E]/90 to-[#06A0A6]/20"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/95 via-[#0F0D3E]/90 to-[#047C82]/20"></div>
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="inline-flex items-center px-5 py-2.5 bg-white/10 backdrop-blur-md border border-white/20 text-white rounded-full text-xs font-semibold uppercase tracking-wider mb-8 shadow-xl">
-              <Shield className="h-3.5 w-3.5 text-[#06A0A6] mr-2.5" />
+              <Shield className="h-3.5 w-3.5 text-[#047C82] mr-2.5" />
               {driverContent.hero.badge}
             </div>
             
@@ -672,7 +672,7 @@ export default function JoinDriverPage() {
               {driverContent.hero.body}
             </p>
             <div className="flex justify-center">
-              <Button asChild className="bg-[#06A0A6] hover:bg-[#05858a] text-white px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl transition-[transform,opacity] duration-300">
+              <Button asChild className="bg-[#047C82] hover:bg-[#03666B] text-white px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl transition-[transform,opacity] duration-300">
                 <a href="#driver-application-form">{driverContent.hero.primaryCta.label}</a>
               </Button>
             </div>
@@ -688,7 +688,7 @@ export default function JoinDriverPage() {
             {/* Personal Information */}
             <div className="p-6 md:p-8 border-b border-slate-200">
               <div className="flex items-center gap-3 mb-6">
-                <FileText className="h-5 w-5 text-[#06A0A6]" />
+                <FileText className="h-5 w-5 text-[#047C82]" />
                 <h2 className="text-2xl font-bold text-[#0F0D3E]">Personal Information</h2>
               </div>
               
@@ -853,7 +853,7 @@ export default function JoinDriverPage() {
             {/* Licence & Compliance */}
             <div className="p-6 md:p-8 border-b border-slate-200">
               <div className="flex items-center gap-3 mb-6">
-                <Shield className="h-5 w-5 text-[#06A0A6]" />
+                <Shield className="h-5 w-5 text-[#047C82]" />
                 <h2 className="text-2xl font-bold text-[#0F0D3E]">Licence & Compliance</h2>
               </div>
               
@@ -1186,7 +1186,7 @@ export default function JoinDriverPage() {
             {/* Vehicle Section */}
             <div className="p-6 md:p-8 border-b border-slate-200">
               <div className="flex items-center gap-3 mb-6">
-                <Car className="h-5 w-5 text-[#06A0A6]" />
+                <Car className="h-5 w-5 text-[#047C82]" />
                 <h2 className="text-2xl font-bold text-[#0F0D3E]">Vehicle Information</h2>
               </div>
               
@@ -1197,7 +1197,7 @@ export default function JoinDriverPage() {
                     id="owns_vehicle"
                     checked={ownsVehicle}
                     onChange={(e) => setOwnsVehicle(e.target.checked)}
-                    className="w-4 h-4 text-[#06A0A6] rounded border-slate-300 focus:ring-[#06A0A6]"
+                    className="w-4 h-4 text-[#047C82] rounded border-slate-300 focus:ring-[#047C82]"
                   />
                   <span className="text-sm font-medium text-slate-700">
                     I will use my own licensed vehicle
@@ -1395,7 +1395,7 @@ export default function JoinDriverPage() {
             {/* Payment & Work Preferences */}
             <div className="p-6 md:p-8 border-b border-slate-200">
               <div className="flex items-center gap-3 mb-6">
-                <CreditCard className="h-5 w-5 text-[#06A0A6]" />
+                <CreditCard className="h-5 w-5 text-[#047C82]" />
                 <h2 className="text-2xl font-bold text-[#0F0D3E]">Payment & Work Preferences</h2>
               </div>
               
@@ -1519,7 +1519,7 @@ export default function JoinDriverPage() {
             {/* Declarations */}
             <div className="p-6 md:p-8 border-b border-slate-200">
               <div className="flex items-center gap-3 mb-6">
-                <CheckCircle2 className="h-5 w-5 text-[#06A0A6]" />
+                <CheckCircle2 className="h-5 w-5 text-[#047C82]" />
                 <h2 className="text-2xl font-bold text-[#0F0D3E]">Declarations</h2>
               </div>
               
@@ -1530,7 +1530,7 @@ export default function JoinDriverPage() {
                     id="decl_accuracy"
                     name="decl_accuracy"
                     required
-                    className="mt-1 w-4 h-4 text-[#06A0A6] rounded border-slate-300 focus:ring-[#06A0A6]"
+                    className="mt-1 w-4 h-4 text-[#047C82] rounded border-slate-300 focus:ring-[#047C82]"
                   />
                   <span className="text-sm text-slate-700">
                     I confirm all details and documents are true and valid.
@@ -1543,7 +1543,7 @@ export default function JoinDriverPage() {
                     id="decl_verification"
                     name="decl_verification"
                     required
-                    className="mt-1 w-4 h-4 text-[#06A0A6] rounded border-slate-300 focus:ring-[#06A0A6]"
+                    className="mt-1 w-4 h-4 text-[#047C82] rounded border-slate-300 focus:ring-[#047C82]"
                   />
                   <span className="text-sm text-slate-700">
                     I authorise Aylestone Taxis to verify my driving licence, DBS and right‑to‑work.
@@ -1556,7 +1556,7 @@ export default function JoinDriverPage() {
                     id="decl_gdpr"
                     name="decl_gdpr"
                     required
-                    className="mt-1 w-4 h-4 text-[#06A0A6] rounded border-slate-300 focus:ring-[#06A0A6]"
+                    className="mt-1 w-4 h-4 text-[#047C82] rounded border-slate-300 focus:ring-[#047C82]"
                   />
                   <span className="text-sm text-slate-700">
                     I consent to my data being processed for driver onboarding (GDPR).
@@ -1578,7 +1578,7 @@ export default function JoinDriverPage() {
                 <Button
                   type="submit"
                   disabled={isSubmitting}
-                  className="bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#06A0A6] text-white px-8 py-6 text-base font-semibold"
+                  className="bg-gradient-to-r from-[#047C82] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#047C82] text-white px-8 py-6 text-base font-semibold"
                 >
                   {isSubmitting ? 'Submitting...' : 'Send Application'}
                 </Button>
@@ -1592,8 +1592,8 @@ export default function JoinDriverPage() {
       <section id="update-driver-documents" className="py-12 md:py-16 bg-slate-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/10 text-[#0F0D3E] rounded-full text-sm font-medium mb-4">
-              <RefreshCw className="h-4 w-4 text-[#06A0A6] mr-2" />
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/10 text-[#0F0D3E] rounded-full text-sm font-medium mb-4">
+              <RefreshCw className="h-4 w-4 text-[#047C82] mr-2" />
               Existing Drivers
             </div>
             <h2 className="text-3xl md:text-4xl font-bold text-[#0F0D3E] mb-3">
@@ -1620,7 +1620,7 @@ export default function JoinDriverPage() {
             {/* Identity */}
             <div className="p-6 md:p-8 border-b border-slate-200">
               <div className="flex items-center gap-3 mb-6">
-                <UserCheck className="h-5 w-5 text-[#06A0A6]" />
+                <UserCheck className="h-5 w-5 text-[#047C82]" />
                 <h3 className="text-xl font-bold text-[#0F0D3E]">Confirm It's You</h3>
               </div>
 
@@ -1695,7 +1695,7 @@ export default function JoinDriverPage() {
             {/* Document selection */}
             <div className="p-6 md:p-8 border-b border-slate-200">
               <div className="flex items-center gap-3 mb-6">
-                <RefreshCw className="h-5 w-5 text-[#06A0A6]" />
+                <RefreshCw className="h-5 w-5 text-[#047C82]" />
                 <h3 className="text-xl font-bold text-[#0F0D3E]">Which Document(s) Are You Updating?</h3>
               </div>
 
@@ -1708,7 +1708,7 @@ export default function JoinDriverPage() {
                       onChange={(e) =>
                         setSelectedDocs((prev) => ({ ...prev, [doc.key]: e.target.checked }))
                       }
-                      className="w-4 h-4 text-[#06A0A6] rounded border-slate-300 focus:ring-[#06A0A6]"
+                      className="w-4 h-4 text-[#047C82] rounded border-slate-300 focus:ring-[#047C82]"
                     />
                     <span className="text-sm font-medium text-slate-700">{doc.label}</span>
                   </label>
@@ -1773,7 +1773,7 @@ export default function JoinDriverPage() {
                 <Button
                   type="submit"
                   disabled={isUpdateSubmitting}
-                  className="bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#06A0A6] text-white px-8 py-6 text-base font-semibold"
+                  className="bg-gradient-to-r from-[#047C82] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#047C82] text-white px-8 py-6 text-base font-semibold"
                 >
                   {isUpdateSubmitting ? 'Submitting...' : 'Send Updated Documents'}
                 </Button>
@@ -1801,8 +1801,8 @@ export default function JoinDriverPage() {
                   if (typeof item === 'string') return null
                   const IconComponent = iconMap[item.icon] || Car
                   return (
-                    <div key={index} className="group bg-white p-8 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-xl hover:border-[#06A0A6]/30 transition-[transform,opacity] duration-300 hover:-translate-y-1">
-                      <div className="w-14 h-14 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
+                    <div key={index} className="group bg-white p-8 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-xl hover:border-[#047C82]/30 transition-[transform,opacity] duration-300 hover:-translate-y-1">
+                      <div className="w-14 h-14 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-300">
                         <IconComponent className="h-7 w-7 text-white" />
                       </div>
                       <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">{item.title}</h3>
@@ -1838,7 +1838,7 @@ export default function JoinDriverPage() {
                     const itemText = typeof item === 'string' ? item : String(item)
                     return (
                       <div key={index} className={`flex items-start gap-4 p-6 bg-white rounded-xl border border-slate-200/80 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300 ${isLastOdd ? 'md:col-span-2 md:max-w-md md:mx-auto' : ''}`}>
-                        <CheckCircle2 className="h-6 w-6 text-[#06A0A6] mt-0.5 flex-shrink-0" />
+                        <CheckCircle2 className="h-6 w-6 text-[#047C82] mt-0.5 flex-shrink-0" />
                         <span className="text-slate-700 leading-relaxed">{itemText}</span>
                       </div>
                     )
@@ -1875,7 +1875,7 @@ export default function JoinDriverPage() {
                       const itemText = typeof item === 'string' ? item : String(item)
                       return (
                         <li key={index} className="flex items-start gap-4">
-                          <CheckCircle2 className="h-6 w-6 text-[#06A0A6] mt-0.5 flex-shrink-0" />
+                          <CheckCircle2 className="h-6 w-6 text-[#047C82] mt-0.5 flex-shrink-0" />
                           <span className="text-slate-700 leading-relaxed text-lg">{itemText}</span>
                         </li>
                       )
@@ -1903,7 +1903,7 @@ export default function JoinDriverPage() {
           <div className="max-w-5xl mx-auto">
             <div className="space-y-5">
               <div className="flex items-start gap-5 p-6 bg-gradient-to-r from-slate-50 to-white rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <Star className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -1915,7 +1915,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex items-start gap-5 p-6 bg-gradient-to-r from-slate-50 to-white rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <Phone className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -1927,7 +1927,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex items-start gap-5 p-6 bg-gradient-to-r from-slate-50 to-white rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <Briefcase className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -1939,7 +1939,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex items-start gap-5 p-6 bg-gradient-to-r from-slate-50 to-white rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <Shield className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -1951,7 +1951,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex items-start gap-5 p-6 bg-gradient-to-r from-slate-50 to-white rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <Users className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -1963,7 +1963,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex items-start gap-5 p-6 bg-gradient-to-r from-slate-50 to-white rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <PoundSterling className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -1993,7 +1993,7 @@ export default function JoinDriverPage() {
           <div className="max-w-5xl mx-auto">
             <div className="space-y-8">
               <div className="flex gap-8 items-start">
-                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
                   1
                 </div>
                 <div className="flex-1 bg-white p-8 rounded-2xl shadow-md border border-slate-200/80 hover:shadow-lg transition-[transform,opacity] duration-300">
@@ -2005,7 +2005,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex gap-8 items-start">
-                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
                   2
                 </div>
                 <div className="flex-1 bg-white p-8 rounded-2xl shadow-md border border-slate-200/80 hover:shadow-lg transition-[transform,opacity] duration-300">
@@ -2017,7 +2017,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex gap-8 items-start">
-                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
                   3
                 </div>
                 <div className="flex-1 bg-white p-8 rounded-2xl shadow-md border border-slate-200/80 hover:shadow-lg transition-[transform,opacity] duration-300">
@@ -2029,7 +2029,7 @@ export default function JoinDriverPage() {
               </div>
 
               <div className="flex gap-8 items-start">
-                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-2xl flex items-center justify-center text-white font-bold text-xl shadow-lg">
                   4
                 </div>
                 <div className="flex-1 bg-white p-8 rounded-2xl shadow-md border border-slate-200/80 hover:shadow-lg transition-[transform,opacity] duration-300">
@@ -2060,7 +2060,7 @@ export default function JoinDriverPage() {
           <div className="space-y-5">
             <div className="bg-gradient-to-r from-slate-50 to-white p-7 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <HelpCircle className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -2074,7 +2074,7 @@ export default function JoinDriverPage() {
 
             <div className="bg-gradient-to-r from-slate-50 to-white p-7 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <HelpCircle className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -2088,7 +2088,7 @@ export default function JoinDriverPage() {
 
             <div className="bg-gradient-to-r from-slate-50 to-white p-7 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <HelpCircle className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -2102,7 +2102,7 @@ export default function JoinDriverPage() {
 
             <div className="bg-gradient-to-r from-slate-50 to-white p-7 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <HelpCircle className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -2116,7 +2116,7 @@ export default function JoinDriverPage() {
 
             <div className="bg-gradient-to-r from-slate-50 to-white p-7 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <HelpCircle className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -2130,7 +2130,7 @@ export default function JoinDriverPage() {
 
             <div className="bg-gradient-to-r from-slate-50 to-white p-7 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <HelpCircle className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -2144,7 +2144,7 @@ export default function JoinDriverPage() {
 
             <div className="bg-gradient-to-r from-slate-50 to-white p-7 rounded-2xl border border-slate-200/60 shadow-sm hover:shadow-md transition-[transform,opacity] duration-300">
               <div className="flex items-start gap-5">
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-xl flex items-center justify-center shadow-sm">
                   <HelpCircle className="h-6 w-6 text-white" />
                 </div>
                 <div>
@@ -2175,7 +2175,7 @@ export default function JoinDriverPage() {
                   {finalCtaSection.body}
                 </p>
                 <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-                  <Button asChild className="bg-[#06A0A6] hover:bg-[#05858a] text-white px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl transition-[transform,opacity] duration-300 flex items-center gap-3">
+                  <Button asChild className="bg-[#047C82] hover:bg-[#03666B] text-white px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl transition-[transform,opacity] duration-300 flex items-center gap-3">
                     <a href="#driver-application-form">
                       {primaryCta.label}
                       <ArrowRight className="h-5 w-5" />

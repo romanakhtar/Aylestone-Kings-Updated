@@ -26,7 +26,7 @@ export function ChristmasThemeProvider({ children }: ChristmasThemeProviderProps
   const [isChristmasActive, setIsChristmasActive] = useState(false)
 
   useEffect(() => {
-    // Check if we're in Christmas season (December 1-27)
+    // Check if we're in Christmas season (30 November–27 December)
     // Pathname check will be done in individual components
     // This runs only on client after hydration to prevent mismatch
     if (typeof window === 'undefined') return
@@ -35,8 +35,10 @@ export function ChristmasThemeProvider({ children }: ChristmasThemeProviderProps
     const currentMonth = now.getMonth() + 1 // getMonth() returns 0-11
     const currentDay = now.getDate()
     
-    // Activate Christmas theme from December 1st to December 27th
-    const isChristmasSeason = currentMonth === 12 && currentDay >= 1 && currentDay <= 27
+    // Activate Christmas theme from 30 November to 27 December inclusive
+    const isChristmasSeason =
+      (currentMonth === 11 && currentDay >= 30) ||
+      (currentMonth === 12 && currentDay <= 27)
     
     setIsChristmasActive(isChristmasSeason)
   }, [])

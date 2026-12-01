@@ -9,7 +9,7 @@ export const siteData = {
     founded: 1995,
     logo: {
       icon: {
-        primaryColor: "#06A0A6",
+        primaryColor: "#047C82",
         secondaryColor: "#0F0D3E",
         accentColor: "#EF5B6A"
       }
@@ -77,7 +77,7 @@ export const siteData = {
 
   // Color Scheme
   colors: {
-    primary: "#06A0A6",
+    primary: "#047C82",
     secondary: "#0F0D3E",
     accent: "#EF5B6A",
     text: {

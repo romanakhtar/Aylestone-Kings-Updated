@@ -31,9 +31,9 @@ export default function CompanyPage() {
       />
 
     {/* Hero Section */}
-    <section className="relative section-padding bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white overflow-hidden">      
+    <section className="relative section-padding bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white overflow-hidden">      
         {/* Decorative Elements */}
-        <div className="absolute top-0 left-0 w-32 h-32 bg-[#06A0A6]/20 rounded-full blur-3xl"></div>
+        <div className="absolute top-0 left-0 w-32 h-32 bg-[#047C82]/20 rounded-full blur-3xl"></div>
         <div className="absolute bottom-0 right-0 w-40 h-40 bg-[#EF5B6A]/20 rounded-full blur-3xl"></div>
         
         <div className="relative z-10 max-w-7xl mx-auto container-padding">
@@ -41,32 +41,32 @@ export default function CompanyPage() {
             {/* Enhanced Badge */}
             <p>,</p>
             <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full text-sm font-medium mb-8 shadow-professional-lg">
-              <Shield className="h-4 w-4 text-[#06A0A6] mr-3" />
+              <Shield className="h-4 w-4 text-[#047C82] mr-3" />
               Our Company
             </div>
             
             {/* Enhanced Title */}
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
-              At <span className="text-[#06A0A6] drop-shadow-lg">Aylestone Taxis</span>
+              At <span className="text-[#047C82] drop-shadow-lg">Aylestone Taxis</span>
             </h1>
             
             {/* Enhanced Description */}
             <p className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto leading-relaxed mb-10 font-light">
-              Licensed by Leicester City Council and based on Aylestone Road <span className="text-[#06A0A6] font-semibold">since 1995</span> — a local private hire operator with fixed fares, DBS-checked drivers and a phone line answered in Leicester, 24/7.
+              Licensed by Leicester City Council and based on Aylestone Road <span className="text-[#047C82] font-semibold">since 1995</span> — a local private hire operator with fixed fares, DBS-checked drivers and a phone line answered in Leicester, 24/7.
             </p>
             
             {/* Trust Indicators */}
             <div className="mt-16 flex flex-wrap justify-center items-center gap-8 text-white/70">
               <div className="flex items-center gap-2 transition-smooth hover:text-white">
-                <Shield className="h-5 w-5 text-[#06A0A6]" />
+                <Shield className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">Licensed & Insured</span>
               </div>
               <div className="flex items-center gap-2 transition-smooth hover:text-white">
-                <Clock className="h-5 w-5 text-[#06A0A6]" />
+                <Clock className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">24/7 Service</span>
               </div>
               <div className="flex items-center gap-2 transition-smooth hover:text-white">
-                <Award className="h-5 w-5 text-[#06A0A6]" />
+                <Award className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">Trusted</span>
               </div>
             </div>
@@ -79,7 +79,7 @@ export default function CompanyPage() {
         <div className="max-w-7xl mx-auto container-padding">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-1 lg:order-1 fade-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 About Us
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -92,19 +92,19 @@ export default function CompanyPage() {
               {/* Key Achievements */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
                 <div className="flex items-center gap-3 transition-smooth hover:translate-x-2">
-                  <Award className="h-5 w-5 text-[#06A0A6] flex-shrink-0" />
+                  <Award className="h-5 w-5 text-[#047C82] flex-shrink-0" />
                   <span className="text-[#2E3C44] font-medium">Serving the community</span>
                 </div>
                 <div className="flex items-center gap-3 transition-smooth hover:translate-x-2">
-                  <Clock className="h-5 w-5 text-[#06A0A6] flex-shrink-0" />
+                  <Clock className="h-5 w-5 text-[#047C82] flex-shrink-0" />
                   <span className="text-[#2E3C44] font-medium">30+ Years Experience</span>
                 </div>
                 <div className="flex items-center gap-3 transition-smooth hover:translate-x-2">
-                  <Shield className="h-5 w-5 text-[#06A0A6] flex-shrink-0" />
+                  <Shield className="h-5 w-5 text-[#047C82] flex-shrink-0" />
                   <span className="text-[#2E3C44] font-medium">Safe and reliable services</span>
                 </div>
                 <div className="flex items-center gap-3 transition-smooth hover:translate-x-2">
-                  <Users className="h-5 w-5 text-[#06A0A6] flex-shrink-0" />
+                  <Users className="h-5 w-5 text-[#047C82] flex-shrink-0" />
                   <span className="text-[#2E3C44] font-medium">Local Partner</span>
                 </div>
               </div>
@@ -138,11 +138,11 @@ export default function CompanyPage() {
               />
             </div>
             <div className="order-1 lg:order-2 fade-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Our Reputation
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
-                Trusted in Leicester <span className="text-[#06A0A6]">since {siteData.company.founded}</span>
+                Trusted in Leicester <span className="text-[#047C82]">since {siteData.company.founded}</span>
               </h2>
               <p className="text-lg text-[#2E3C44] mb-8 leading-relaxed">
                 {siteData.companyPage.trusted.description}
@@ -151,11 +151,11 @@ export default function CompanyPage() {
               {/* Stats Grid */}
               <div className="grid grid-cols-2 gap-6">
                 <div className="text-center p-6 bg-white rounded-xl shadow-professional hover-lift">
-                  <div className="text-3xl font-bold text-[#06A0A6] mb-2">{GOOGLE_RATING.value}★</div>
+                  <div className="text-3xl font-bold text-[#047C82] mb-2">{GOOGLE_RATING.value}★</div>
                   <div className="text-[#2E3C44] font-medium">Google rating ({GOOGLE_RATING.count} reviews)</div>
                 </div>
                 <div className="text-center p-6 bg-white rounded-xl shadow-professional hover-lift">
-                  <div className="text-3xl font-bold text-[#06A0A6] mb-2">{siteData.company.yearsExperience}</div>
+                  <div className="text-3xl font-bold text-[#047C82] mb-2">{siteData.company.yearsExperience}</div>
                   <div className="text-[#2E3C44] font-medium">Years serving Leicester</div>
                 </div>
               </div>
@@ -168,7 +168,7 @@ export default function CompanyPage() {
       <section className="section-padding bg-white">
         <div className="max-w-7xl mx-auto container-padding">
           <div className="text-center mb-16 fade-in">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               Our Values
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -195,11 +195,11 @@ export default function CompanyPage() {
               {/* Community Initiatives */}
               <div className="space-y-4">
                 <div className="flex items-center gap-3 transition-smooth hover:translate-x-2">
-                  <Check className="h-5 w-5 text-[#06A0A6] flex-shrink-0" />
+                  <Check className="h-5 w-5 text-[#047C82] flex-shrink-0" />
                   <span className="text-[#2E3C44]">Local Charity Partnerships</span>
                 </div>
                 <div className="flex items-center gap-3 transition-smooth hover:translate-x-2">
-                  <Check className="h-5 w-5 text-[#06A0A6] flex-shrink-0" />
+                  <Check className="h-5 w-5 text-[#047C82] flex-shrink-0" />
                   <span className="text-[#2E3C44]">Community Outreach Programmes</span>
                 </div>
               </div>
@@ -233,11 +233,11 @@ export default function CompanyPage() {
               />
             </div>
             <div className="order-1 lg:order-2 scale-in">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Innovation
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
-                Local Spirit. <span className="text-[#06A0A6]">Global Tech.</span>
+                Local Spirit. <span className="text-[#047C82]">Global Tech.</span>
               </h2>
               <h3 className="text-2xl font-semibold text-[#2E3C44] mb-6">
                 Innovating Urban Mobility Together
@@ -253,7 +253,7 @@ export default function CompanyPage() {
               
               {/* CTA Button */}
               <a href="/contact" className="inline-block">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-2 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                   Contact Us
                   <ArrowRight className="h-5 w-5 transition-smooth group-hover:translate-x-1" />
                 </button>
@@ -267,7 +267,7 @@ export default function CompanyPage() {
       <section className="section-padding bg-white">
         <div className="max-w-4xl mx-auto container-padding">
           <div className="text-center mb-16 fade-in">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               FAQs
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">

@@ -35,7 +35,7 @@ export default function RelatedGuides({
         <ul className="space-y-2">
           {all.map((l) => (
             <li key={l.href}>
-              <Link href={l.href} className="text-[#06A0A6] underline underline-offset-2 hover:text-[#0F0D3E]">
+              <Link href={l.href} className="text-[#047C82] underline underline-offset-2 hover:text-[#0F0D3E]">
                 {l.title}
               </Link>
             </li>

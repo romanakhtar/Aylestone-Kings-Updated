@@ -457,22 +457,22 @@ const AREA_BLOG_CALLOUTS: Record<
       "Entrances, departments and the best drop-off points for appointments and visits are covered in",
   },
   oadby: {
-    href: "/blog/leicester-to-birmingham-airport-taxi-complete-guide-cost-time-tips",
-    title: "Leicester to Birmingham Airport: Cost, Time & Tips",
+    href: "/taxi-to-birmingham-airport",
+    title: "Leicester to Birmingham Airport taxi page",
     teaser:
-      "Planning a Birmingham Airport transfer from Oadby? See typical drive times, fixed fares, and booking tips in",
+      "Planning a Birmingham Airport transfer from Oadby? Drive times, fixed fares and booking are all on our",
   },
   wigston: {
-    href: "/blog/leicester-to-birmingham-airport-taxi-complete-guide-cost-time-tips",
-    title: "Leicester to Birmingham Airport: Cost, Time & Tips",
+    href: "/taxi-to-birmingham-airport",
+    title: "Leicester to Birmingham Airport taxi page",
     teaser:
-      "Many Wigston passengers use Birmingham Airport — compare journey time, luggage tips, and fixed pricing before you travel in",
+      "Many Wigston passengers fly from Birmingham Airport. For journey times, luggage space and fixed fares, see our",
   },
   blaby: {
-    href: "/blog/leicester-to-birmingham-airport-taxi-complete-guide-cost-time-tips",
-    title: "Leicester to Birmingham Airport: Cost, Time & Tips",
+    href: "/taxi-to-birmingham-airport",
+    title: "Leicester to Birmingham Airport taxi page",
     teaser:
-      "Blaby is well placed for BHX via the M69/M42 corridor. For cost, timing, and drop-off advice, read",
+      "Blaby is well placed for BHX via the M69/M42 corridor. For fares, timing and drop-off details, see our",
   },
   "leicester-city-centre": {
     href: "/blog/how-much-does-taxi-cost-leicester-2026-fare-guide",
@@ -1931,7 +1931,7 @@ const areaContent: Record<string, AreaContent> = {
           Leicester city centre is our busiest area — and for good reason. From the Highcross shopping centre to
           Leicester Market, from the Curve Theatre to the Golden Mile, the city centre generates thousands of taxi
           journeys every week, and{" "}
-          <Link href="/company" className="text-[#06A0A6] hover:underline underline-offset-2">
+          <Link href="/company" className="text-[#047C82] hover:underline underline-offset-2">
             Aylestone Taxis
           </Link>{" "}
           is there for all of them.
@@ -1972,12 +1972,12 @@ const areaContent: Record<string, AreaContent> = {
           meetings, and regular business travel. Companies can set up invoiced travel through our{" "}
           <Link
             href="/corporate-taxi-account-leicester"
-            className="text-[#06A0A6] hover:underline underline-offset-2"
+            className="text-[#047C82] hover:underline underline-offset-2"
           >
             corporate taxi account
           </Link>
           , and passengers heading further afield can arrange{" "}
-          <Link href="/airport-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+          <Link href="/airport-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
             airport taxis from Leicester
           </Link>{" "}
           with fixed quotes confirmed at booking.
@@ -2309,7 +2309,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "clarendon-park" && index === 1 ? (
                   <p className="text-gray-700">
                     Our{" "}
-                    <Link href="/student-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/student-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       student taxi Leicester
                     </Link>{" "}
                     service covers lecture runs, late nights, and end-of-term airport transfers from Clarendon Park.
@@ -2318,7 +2318,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "knighton" && index === 1 ? (
                   <p className="text-gray-700">
                     Our{" "}
-                    <Link href="/student-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/student-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       student taxi Leicester
                     </Link>{" "}
                     service covers DMU campus runs, late nights, and end-of-term travel from Knighton.
@@ -2327,7 +2327,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "knighton" && index === 0 ? (
                   <p className="text-gray-700">
                     With De Montfort Hall close by, Knighton is also a practical pickup area for our{" "}
-                    <Link href="/prom-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/prom-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       prom taxi Leicester
                     </Link>{" "}
                     service on prom night.
@@ -2336,7 +2336,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "stoneygate" && index === 1 ? (
                   <p className="text-gray-700">
                     Our{" "}
-                    <Link href="/student-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/student-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       student taxi Leicester
                     </Link>{" "}
                     service covers lecture runs, late nights, and end-of-term airport transfers from Stoneygate.
@@ -2345,7 +2345,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "highfields" && index === 5 ? (
                   <p className="text-gray-700">
                     With both universities nearby, many students in Highfields rely on our{" "}
-                    <Link href="/student-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/student-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       student taxi Leicester
                     </Link>{" "}
                     service for campus trips and end-of-term moves.
@@ -2354,7 +2354,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "wigston" && index === 0 ? (
                   <p className="text-gray-700">
                     Wigston passengers heading into Leicester for an evening out often pre-book a return pickup — our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service offers fixed fares home from the city centre with no surge pricing on Friday and Saturday
@@ -2364,7 +2364,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "clarendon-park" && index === 2 ? (
                   <p className="text-gray-700">
                     For fixed-fare journeys home after a night out in Leicester, see our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service — pre-book your return or WhatsApp us when you are ready to leave.
@@ -2373,7 +2373,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "knighton" && index === 1 ? (
                   <p className="text-gray-700">
                     After city-centre evenings, our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service gets Knighton residents home with fixed fares and no surge pricing when bars close.
@@ -2382,7 +2382,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "beaumont-leys" && index === 0 ? (
                   <p className="text-gray-700">
                     When evening pickups matter more than daytime buses, our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service covers fixed-fare journeys home from the city centre to Beaumont Leys — pre-book or WhatsApp
@@ -2392,19 +2392,19 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "evington" && index === 4 ? (
                   <p className="text-gray-700">
                     Evington passengers heading into Leicester for an evening out can rely on our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service for fixed-fare rides home from the city centre — no surge pricing on Friday nights. Neighbouring{" "}
-                    <Link href="/taxis-in/oadby" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/oadby" className="text-[#047C82] hover:underline underline-offset-2">
                       Oadby
                     </Link>
                     ,{" "}
-                    <Link href="/taxis-in/highfields" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/highfields" className="text-[#047C82] hover:underline underline-offset-2">
                       Highfields
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/stoneygate" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/stoneygate" className="text-[#047C82] hover:underline underline-offset-2">
                       Stoneygate
                     </Link>{" "}
                     sit on the same east Leicester coverage.
@@ -2413,25 +2413,25 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "blaby" && index === 4 ? (
                   <p className="text-gray-700">
                     After evenings in the city, our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service covers the return to Blaby with a fare agreed before you travel. Neighbouring{" "}
-                    <Link href="/taxis-in/wigston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/wigston" className="text-[#047C82] hover:underline underline-offset-2">
                       Wigston
                     </Link>
                     ,{" "}
-                    <Link href="/taxis-in/glen-parva" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/glen-parva" className="text-[#047C82] hover:underline underline-offset-2">
                       Glen Parva
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/narborough" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/narborough" className="text-[#047C82] hover:underline underline-offset-2">
                       Narborough
                     </Link>{" "}
                     are on the same south Leicestershire board. Workplaces around Grove Park can set up a{" "}
                     <Link
                       href="/corporate-taxi-account-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       corporate taxi account
                     </Link>{" "}
@@ -2441,21 +2441,21 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "wigston" && index === 4 ? (
                   <p className="text-gray-700">
                     We also cover neighbouring{" "}
-                    <Link href="/taxis-in/south-wigston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/south-wigston" className="text-[#047C82] hover:underline underline-offset-2">
                       South Wigston
                     </Link>
                     ,{" "}
-                    <Link href="/taxis-in/oadby" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/oadby" className="text-[#047C82] hover:underline underline-offset-2">
                       Oadby
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/glen-parva" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/glen-parva" className="text-[#047C82] hover:underline underline-offset-2">
                       Glen Parva
                     </Link>
                     . For terminal-by-terminal airport timing see our{" "}
                     <Link
                       href="/airport-transfers-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       Leicester airport transfers
                     </Link>
@@ -2465,21 +2465,21 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "beaumont-leys" && index === 4 ? (
                   <p className="text-gray-700">
                     Neighbouring{" "}
-                    <Link href="/taxis-in/glenfield" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/glenfield" className="text-[#047C82] hover:underline underline-offset-2">
                       Glenfield
                     </Link>
                     ,{" "}
-                    <Link href="/taxis-in/birstall" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/birstall" className="text-[#047C82] hover:underline underline-offset-2">
                       Birstall
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/syston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/syston" className="text-[#047C82] hover:underline underline-offset-2">
                       Syston
                     </Link>{" "}
                     share the same north Leicester coverage. North-side workplaces can use a{" "}
                     <Link
                       href="/corporate-taxi-account-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       corporate taxi account
                     </Link>{" "}
@@ -2489,7 +2489,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "highfields" && index === 2 ? (
                   <p className="text-gray-700">
                     After evenings in the city centre, Highfields residents use our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service for fixed-fare journeys home — pre-book your return or WhatsApp when you are ready.
@@ -2498,7 +2498,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {slug === "braunstone" && index === 2 ? (
                   <p className="text-gray-700">
                     Braunstone workers and residents finishing late hospitality shifts in the city centre use our{" "}
-                    <Link href="/late-night-taxi-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/late-night-taxi-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                       late night taxi Leicester
                     </Link>{" "}
                     service for fixed-fare journeys home — no surge pricing when venues close.
@@ -2508,11 +2508,11 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             ))}
             <p className="text-gray-700">
               Need a detailed airport route breakdown? Visit{" "}
-              <Link href="/airport-transfers-leicester" className="text-[#06A0A6] hover:underline underline-offset-2">
+              <Link href="/airport-transfers-leicester" className="text-[#047C82] hover:underline underline-offset-2">
                 our Leicester airport transfer guide
               </Link>{" "}
               for terminal-specific advice. If you want to compare likely journey costs first, check{" "}
-              <Link href="/pricing" className="text-[#06A0A6] hover:underline underline-offset-2">
+              <Link href="/pricing" className="text-[#047C82] hover:underline underline-offset-2">
                 taxi pricing information
               </Link>{" "}
               before you book.
@@ -2608,7 +2608,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
             </div>
             <div className="flex flex-wrap gap-3">
               <Link href={contactInfo.booking.online}>
-                <Button className="bg-[#06A0A6] hover:bg-[#06939a] text-white rounded-lg shadow-professional hover:shadow-professional-lg transition-smooth">
+                <Button className="bg-[#047C82] hover:bg-[#03666B] text-white rounded-lg shadow-professional hover:shadow-professional-lg transition-smooth">
                   Book Now
                 </Button>
               </Link>             
@@ -2642,11 +2642,11 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
           {/* On this page */}
           <nav aria-label="On this page" className="mb-8">
             <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-              <li><a href="#popular-journeys" className="text-[#06A0A6] hover:underline underline-offset-2">Popular journeys</a></li>
-              <li><a href="#airport-transfers" className="text-[#06A0A6] hover:underline underline-offset-2">Airport transfers</a></li>
-              <li><a href="#why-choose-us" className="text-[#06A0A6] hover:underline underline-offset-2">Why choose us</a></li>
-              <li><a href="#how-it-works" className="text-[#06A0A6] hover:underline underline-offset-2">How it works</a></li>
-              <li><a href="#faqs" className="text-[#06A0A6] hover:underline underline-offset-2">FAQs</a></li>
+              <li><a href="#popular-journeys" className="text-[#047C82] hover:underline underline-offset-2">Popular journeys</a></li>
+              <li><a href="#airport-transfers" className="text-[#047C82] hover:underline underline-offset-2">Airport transfers</a></li>
+              <li><a href="#why-choose-us" className="text-[#047C82] hover:underline underline-offset-2">Why choose us</a></li>
+              <li><a href="#how-it-works" className="text-[#047C82] hover:underline underline-offset-2">How it works</a></li>
+              <li><a href="#faqs" className="text-[#047C82] hover:underline underline-offset-2">FAQs</a></li>
             </ul>
           </nav>
 
@@ -2695,7 +2695,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                         For full venue coverage, fixed fares, and booking options, see our{" "}
                         <Link
                           href="/late-night-taxi-leicester"
-                          className="text-[#06A0A6] hover:underline underline-offset-2"
+                          className="text-[#047C82] hover:underline underline-offset-2"
                         >
                           late night taxi Leicester
                         </Link>{" "}
@@ -2705,12 +2705,12 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   )}
 
                   {AREA_BLOG_CALLOUTS[slug] && (
-                    <div className="rounded-lg border border-gray-200 bg-gradient-to-r from-[#06A0A6]/8 to-transparent p-4">
+                    <div className="rounded-lg border border-gray-200 bg-gradient-to-r from-[#047C82]/8 to-transparent p-4">
                       <p className="text-gray-800 text-sm sm:text-base leading-relaxed">
                         <span className="font-semibold text-[#0F0D3E]">{AREA_BLOG_CALLOUTS[slug].teaser} </span>
                         <Link
                           href={AREA_BLOG_CALLOUTS[slug].href}
-                          className="text-[#06A0A6] font-semibold hover:underline underline-offset-2"
+                          className="text-[#047C82] font-semibold hover:underline underline-offset-2"
                         >
                           {AREA_BLOG_CALLOUTS[slug].title}
                         </Link>
@@ -2720,14 +2720,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   )}
 
                   {AREA_NIGHTS_OUT_SLUGS.has(slug) && (
-                    <div className="rounded-lg border border-gray-200 bg-gradient-to-r from-[#06A0A6]/8 to-transparent p-4">
+                    <div className="rounded-lg border border-gray-200 bg-gradient-to-r from-[#047C82]/8 to-transparent p-4">
                       <p className="text-gray-800 text-sm sm:text-base leading-relaxed">
                         <span className="font-semibold text-[#0F0D3E]">
                           Heading into town for the evening? See the venues we collect from in our{" "}
                         </span>
                         <Link
                           href="/leicester-city-centre-nights-out-taxi"
-                          className="text-[#06A0A6] font-semibold hover:underline underline-offset-2"
+                          className="text-[#047C82] font-semibold hover:underline underline-offset-2"
                         >
                           guide to Leicester city centre pubs, bars and clubs
                         </Link>
@@ -2739,7 +2739,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="pt-2">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center bg-[#06A0A6] hover:bg-[#06939a] text-white px-5 py-2.5 rounded-lg shadow-professional hover:shadow-professional-lg transition-smooth gap-2"
+                      className="inline-flex items-center bg-[#047C82] hover:bg-[#03666B] text-white px-5 py-2.5 rounded-lg shadow-professional hover:shadow-professional-lg transition-smooth gap-2"
                     >
                       {isDestination ? `Book Taxi to ${areaPlain}` : `Book Your Taxi in ${areaPlain}`}
                       <ArrowRight className="h-4 w-4" />
@@ -2757,7 +2757,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                         Midlands Airport. Our booking line is open around the clock — call{" "}
                         <Link
                           href={`tel:${PHONE_TEL}`}
-                          className="text-[#06A0A6] font-bold text-lg hover:underline underline-offset-2"
+                          className="text-[#047C82] font-bold text-lg hover:underline underline-offset-2"
                         >
                           {PHONE_DISPLAY}
                         </Link>{" "}
@@ -2786,7 +2786,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                         Save our number for whenever you need a ride:{" "}
                         <Link
                           href={`tel:${PHONE_TEL}`}
-                          className="text-[#06A0A6] font-bold text-xl hover:underline underline-offset-2"
+                          className="text-[#047C82] font-bold text-xl hover:underline underline-offset-2"
                         >
                           {PHONE_DISPLAY}
                         </Link>
@@ -2795,14 +2795,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                       <div className="flex flex-col sm:flex-row gap-3">
                         <Link
                           href={contactInfo.booking.online}
-                          className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                          className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                         >
                           Book Online
                           <ArrowRight className="h-4 w-4" aria-hidden />
                         </Link>
                         <Link
                           href={`tel:${PHONE_TEL}`}
-                          className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                          className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                         >
                           {PHONE_DISPLAY}
                         </Link>
@@ -2826,7 +2826,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   {landmarks.length > 0 && (
                     <div className="rounded-lg border border-gray-200 p-5">
                       <h3 className="text-xl font-semibold text-gray-900 mb-1 flex items-center gap-2">
-                        <MapPin className="h-5 w-5 text-[#06A0A6]" /> Local knowledge
+                        <MapPin className="h-5 w-5 text-[#047C82]" /> Local knowledge
                       </h3>
                       <p className="text-gray-700">Popular spots in {areaPlain}: {landmarks.join(", ")}</p>
                     </div>
@@ -2834,7 +2834,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
 
                   <div id="popular-journeys" className="rounded-lg border border-gray-200 p-5">
                     <h3 className="text-xl font-semibold text-gray-900 mb-2 flex items-center gap-2">
-                      <Car className="h-5 w-5 text-[#06A0A6]" />
+                      <Car className="h-5 w-5 text-[#047C82]" />
                       {isDestination ? `Popular journeys` : `Popular Journeys from ${areaPlain}`}
                     </h3>
                     <ul className="list-disc pl-5 text-gray-700 space-y-1">
@@ -2853,7 +2853,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                               {areaPlain} →{" "}
                               <Link
                                 href={airport.href}
-                                className="text-[#06A0A6] hover:underline underline-offset-2"
+                                className="text-[#047C82] hover:underline underline-offset-2"
                               >
                                 {airport.label} ({airport.code})
                               </Link>
@@ -2867,7 +2867,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
 
                   <div id="airport-transfers" className="rounded-lg border border-gray-200 p-5">
                     <h3 className="text-xl font-semibold text-gray-900 mb-2 flex items-center gap-2">
-                      <Plane className="h-5 w-5 text-[#06A0A6]" />
+                      <Plane className="h-5 w-5 text-[#047C82]" />
                       {isDestination ? `Airport Transfers` : `Airport Transfers from ${areaPlain}`}
                     </h3>
                     <p className="text-gray-700 mb-3">
@@ -2878,7 +2878,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <div className="mb-3">
                       <Link
                         href="/airport-transfers-leicester"
-                        className="inline-flex items-center gap-2 text-[#06A0A6] hover:underline underline-offset-2 font-medium"
+                        className="inline-flex items-center gap-2 text-[#047C82] hover:underline underline-offset-2 font-medium"
                       >
                         <ArrowRight className="h-4 w-4" />
                         Airport transfers from Leicester
@@ -2901,7 +2901,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                           <Link
                             key={ap.name}
                             href={ap.href}
-                            className="text-[#06A0A6] hover:underline underline-offset-2 inline-flex items-center gap-1"
+                            className="text-[#047C82] hover:underline underline-offset-2 inline-flex items-center gap-1"
                           >
                             <ArrowRight className="h-3 w-3" />
                             {base}
@@ -2914,7 +2914,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
 
                   <div id="why-choose-us" className="rounded-lg border border-gray-200 p-5">
                     <h3 className="text-xl font-semibold text-gray-900 mb-2 flex items-center gap-2">
-                      <Shield className="h-5 w-5 text-[#06A0A6]" /> {isDestination ? "Why choose Aylestone Taxis" : `Why Choose Us in ${areaPlain}`}
+                      <Shield className="h-5 w-5 text-[#047C82]" /> {isDestination ? "Why choose Aylestone Taxis" : `Why Choose Us in ${areaPlain}`}
                     </h3>
                     <ul className="text-gray-700 grid grid-cols-1 sm:grid-cols-2 gap-2">
                       <li>Licensed &amp; insured • DBS-checked drivers</li>
@@ -2926,7 +2926,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
 
                   <div id="how-it-works" className="rounded-lg border border-gray-200 p-5">
                     <h3 className="text-xl font-semibold text-gray-900 mb-2 flex items-center gap-2">
-                      <Clock className="h-5 w-5 text-[#06A0A6]" /> How It Works
+                      <Clock className="h-5 w-5 text-[#047C82]" /> How It Works
                     </h3>
                     <ol className="list-decimal pl-5 text-gray-700 space-y-1">
                       <li>Booking: Book online or call/WhatsApp. We recommend pre-booking for airport runs.</li>
@@ -2938,7 +2938,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="pt-2">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center bg-[#06A0A6] hover:bg-[#06939a] text-white px-5 py-2.5 rounded-lg shadow-professional hover:shadow-professional-lg transition-smooth gap-2"
+                      className="inline-flex items-center bg-[#047C82] hover:bg-[#03666B] text-white px-5 py-2.5 rounded-lg shadow-professional hover:shadow-professional-lg transition-smooth gap-2"
                     >
                       {isDestination ? `Book Taxi to ${areaPlain}` : `Book Your Taxi in ${areaPlain}`}
                       <ArrowRight className="h-4 w-4" />
@@ -3002,7 +3002,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     Thurmaston Shopping Centre, Barkby Road, Watermead Park, and Thurmaston Lane are all within easy
                     reach — making Thurmaston popular with shoppers, families, and commuters. We also cover
                     neighbouring{" "}
-                    <Link href="/taxis-in/syston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/syston" className="text-[#047C82] hover:underline underline-offset-2">
                       Syston
                     </Link>{" "}
                     and the wider north-east Leicester area.
@@ -3032,7 +3032,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3044,14 +3044,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3068,7 +3068,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     Hamilton Shopping Centre, Hamilton Park, Thurmaston Lane, and Hamilton Park and Ride are all within
                     easy reach — making Hamilton popular with families, commuters, and shoppers. We also cover
                     neighbouring{" "}
-                    <Link href="/taxis-in/syston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/syston" className="text-[#047C82] hover:underline underline-offset-2">
                       Syston
                     </Link>{" "}
                     and the wider north-east Leicester area.
@@ -3096,7 +3096,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3108,14 +3108,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3129,15 +3129,15 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <p className="text-gray-700 mb-3">
                     Long Street and Bell Street are the usual town-centre meeting points. Blaby Road is the spine towards
                     South Wigston. If you are catching a train, name{" "}
-                    <Link href="/taxis-in/south-wigston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/south-wigston" className="text-[#047C82] hover:underline underline-offset-2">
                       South Wigston
                     </Link>{" "}
                     station rather than Leicester, unless you actually need the London line. We also cover{" "}
-                    <Link href="/taxis-in/oadby" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/oadby" className="text-[#047C82] hover:underline underline-offset-2">
                       Oadby
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/glen-parva" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/glen-parva" className="text-[#047C82] hover:underline underline-offset-2">
                       Glen Parva
                     </Link>{" "}
                     on the same south Leicester patch.
@@ -3194,7 +3194,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     Fosse Shopping Park, Fosse Park Avenue, Meridian Business Park, and Braunstone Lane are all within
                     easy reach — making Fosse Park popular with shoppers, retail workers, and business park employees.
                     We also cover neighbouring{" "}
-                    <Link href="/taxis-in/braunstone" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/braunstone" className="text-[#047C82] hover:underline underline-offset-2">
                       Braunstone
                     </Link>{" "}
                     and the wider west Leicester area.
@@ -3222,7 +3222,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3234,14 +3234,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3280,7 +3280,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     Loughborough University, Loughborough Town Centre, Charnwood Borough, and Loughborough Train
                     Station are all within easy reach — making Loughborough popular with students, commuters, and
                     families. We also cover neighbouring{" "}
-                    <Link href="/taxis-in/syston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/syston" className="text-[#047C82] hover:underline underline-offset-2">
                       Syston
                     </Link>{" "}
                     and the wider north Leicestershire area.
@@ -3309,7 +3309,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3322,14 +3322,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3348,7 +3348,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     cover neighbouring{" "}
                     <Link
                       href="/taxis-in/beaumont-leys"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       Beaumont Leys
                     </Link>{" "}
@@ -3380,7 +3380,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3390,14 +3390,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3413,21 +3413,21 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <p className="text-gray-700 mb-4">
                     Evington village, Evington Road and Stoughton Road are the streets we use most. Victoria Park and
                     the university area sit a short ride west. We also cover neighbouring{" "}
-                    <Link href="/taxis-in/oadby" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/oadby" className="text-[#047C82] hover:underline underline-offset-2">
                       Oadby
                     </Link>
                     ,{" "}
-                    <Link href="/taxis-in/highfields" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/highfields" className="text-[#047C82] hover:underline underline-offset-2">
                       Highfields
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/stoneygate" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/stoneygate" className="text-[#047C82] hover:underline underline-offset-2">
                       Stoneygate
                     </Link>
                     . Airport days go through our{" "}
                     <Link
                       href="/airport-transfers-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       Leicester airport transfers
                     </Link>{" "}
@@ -3446,14 +3446,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3469,7 +3469,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <p className="text-gray-700 mb-4">
                     Braunstone Park, Braunstone Town, Fosse Shopping Park, and Braunstone Gate are all within easy
                     reach — making Braunstone popular with families and working commuters. We also cover neighbouring{" "}
-                    <Link href="/taxis-in/narborough" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/narborough" className="text-[#047C82] hover:underline underline-offset-2">
                       Narborough
                     </Link>{" "}
                     and the wider west Leicester area.
@@ -3497,7 +3497,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3509,14 +3509,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3533,7 +3533,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     Highfields Park, Spinney Hill Park, Evington Road, and Leicester Royal Infirmary are all within
                     easy reach — making Highfields popular with families, NHS workers, and commuters. We also cover
                     neighbouring{" "}
-                    <Link href="/taxis-in/spinney-hills" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/spinney-hills" className="text-[#047C82] hover:underline underline-offset-2">
                       Spinney Hills
                     </Link>{" "}
                     and the wider inner Leicester area.
@@ -3564,7 +3564,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3575,14 +3575,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3599,7 +3599,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     Clarendon Park Road, Victoria Park, the University of Leicester, and London Road are all on your
                     doorstep — making Clarendon Park a favourite with students and young professionals. We also cover
                     neighbouring{" "}
-                    <Link href="/taxis-in/knighton" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/knighton" className="text-[#047C82] hover:underline underline-offset-2">
                       Knighton
                     </Link>{" "}
                     and the wider south Leicester area.
@@ -3627,7 +3627,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3639,14 +3639,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3665,7 +3665,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     support{" "}
                     <Link
                       href="/corporate-taxi-account-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       corporate taxi accounts
                     </Link>{" "}
@@ -3694,7 +3694,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3703,7 +3703,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/corporate-taxi-account-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Corporate accounts
                       </Link>{" "}
@@ -3714,14 +3714,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3737,7 +3737,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <p className="text-gray-700 mb-4">
                     Narborough Road, Narborough Train Station, Narborough Park, and neighbouring Leicester Forest East
                     are all within easy reach — making Narborough popular with commuters and families. We also cover{" "}
-                    <Link href="/taxis-in/blaby" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/blaby" className="text-[#047C82] hover:underline underline-offset-2">
                       Blaby
                     </Link>{" "}
                     and the wider south-west Leicestershire area.
@@ -3765,7 +3765,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3777,14 +3777,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3800,28 +3800,28 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <p className="text-gray-700 mb-4">
                     Name the village high street, Blaby Retail Park or Grove Park when you book so the driver does not
                     wait on the wrong frontage. We also cover{" "}
-                    <Link href="/taxis-in/wigston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/wigston" className="text-[#047C82] hover:underline underline-offset-2">
                       Wigston
                     </Link>
                     ,{" "}
-                    <Link href="/taxis-in/glen-parva" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/glen-parva" className="text-[#047C82] hover:underline underline-offset-2">
                       Glen Parva
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/narborough" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/narborough" className="text-[#047C82] hover:underline underline-offset-2">
                       Narborough
                     </Link>
                     . Airport days are booked through our{" "}
                     <Link
                       href="/airport-transfers-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       Leicester airport transfers
                     </Link>{" "}
                     service; invoiced Grove Park travel can go on a{" "}
                     <Link
                       href="/corporate-taxi-account-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       corporate taxi account
                     </Link>
@@ -3838,14 +3838,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3864,7 +3864,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     students. We also cover neighbouring{" "}
                     <Link
                       href="/taxis-in/clarendon-park"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       Clarendon Park
                     </Link>{" "}
@@ -3895,7 +3895,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3904,7 +3904,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/corporate-taxi-account-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Corporate travel
                       </Link>{" "}
@@ -3915,14 +3915,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -3938,7 +3938,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <p className="text-gray-700 mb-4">
                     Knighton Park, Victoria Park, and De Montfort University are all within easy reach — making
                     Knighton popular with students and professional commuters alike. We also cover neighbouring{" "}
-                    <Link href="/taxis-in/oadby" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/oadby" className="text-[#047C82] hover:underline underline-offset-2">
                       Oadby
                     </Link>{" "}
                     and the wider south Leicester area.
@@ -3966,7 +3966,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     <li>
                       <Link
                         href="/airport-transfers-leicester"
-                        className="text-[#06A0A6] hover:underline underline-offset-2"
+                        className="text-[#047C82] hover:underline underline-offset-2"
                       >
                         Airport transfers
                       </Link>{" "}
@@ -3977,14 +3977,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <Link
                       href={contactInfo.booking.online}
-                      className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] hover:bg-[#06939a] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 bg-[#047C82] hover:bg-[#03666B] text-white px-6 py-3 rounded-lg font-semibold transition-smooth"
                     >
                       Book Online
                       <ArrowRight className="h-4 w-4" aria-hidden />
                     </Link>
                     <Link
                       href={`tel:${PHONE_TEL}`}
-                      className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-6 py-3 rounded-lg font-semibold hover:bg-[#06A0A6] hover:text-white transition-smooth"
+                      className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-6 py-3 rounded-lg font-semibold hover:bg-[#047C82] hover:text-white transition-smooth"
                     >
                       {PHONE_DISPLAY}
                     </Link>
@@ -4000,21 +4000,21 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   <p className="text-gray-700 mb-3">
                     Name Beaumont Leys Shopping Centre, Anstey Lane or Beaumont Leys Lane when you book. Glenfield
                     Hospital is a regular short run from here — we also cover neighbouring{" "}
-                    <Link href="/taxis-in/glenfield" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/glenfield" className="text-[#047C82] hover:underline underline-offset-2">
                       Glenfield
                     </Link>
                     ,{" "}
-                    <Link href="/taxis-in/birstall" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/birstall" className="text-[#047C82] hover:underline underline-offset-2">
                       Birstall
                     </Link>{" "}
                     and{" "}
-                    <Link href="/taxis-in/syston" className="text-[#06A0A6] hover:underline underline-offset-2">
+                    <Link href="/taxis-in/syston" className="text-[#047C82] hover:underline underline-offset-2">
                       Syston
                     </Link>
                     . Airport timing is on our{" "}
                     <Link
                       href="/airport-transfers-leicester"
-                      className="text-[#06A0A6] hover:underline underline-offset-2"
+                      className="text-[#047C82] hover:underline underline-offset-2"
                     >
                       Leicester airport transfers
                     </Link>{" "}
@@ -4054,13 +4054,13 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
 
             </div>
             <aside className="space-y-2 lg:sticky lg:top-28 h-fit lg:max-h-[calc(100vh-7rem)]">
-              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#047C82]/10 to-transparent">
                 <h2 className="font-semibold text-gray-900 mb-1 text-[clamp(1.5rem,3vw,2rem)] leading-[1.3]">Quick contacts</h2>
                 <p className="text-sm text-gray-700">Phone: <Link href={`tel:${contactInfo.phoneTel}`} className="hover:underline underline-offset-2">{contactInfo.phone}</Link></p>
                 <p className="text-sm text-gray-700">Email: <Link href={`mailto:${contactInfo.email}`} className="hover:underline underline-offset-2">{contactInfo.email}</Link></p>
                 <p className="text-sm text-gray-700">Address: {contactInfo.address.street}, {contactInfo.address.city} {contactInfo.address.postcode}</p>
               </div>
-              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#047C82]/10 to-transparent">
                 <h3 className="font-semibold text-gray-900 mb-1">Popular links</h3>
                 <ul className="grid grid-cols-2 gap-2 text-sm">
                   {footerData.airportLinks?.slice(0,6).map((ap) => (
@@ -4072,22 +4072,22 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   ))}
                 </ul>
               </div>
-              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">      
+              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#047C82]/10 to-transparent">      
                 <h3 className="font-semibold text-gray-900 mb-1">Nearby areas we cover</h3>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
                   {relatedAreas.map((r) => (
                     <li key={r.href}>
-                      <Link href={r.href} className="text-[#06A0A6] hover:underline underline-offset-2 inline-flex items-center gap-1">
+                      <Link href={r.href} className="text-[#047C82] hover:underline underline-offset-2 inline-flex items-center gap-1">
                         <ArrowRight className="h-3 w-3"/> {r.name}
                       </Link>
                     </li>
                   ))}
                 </ul>
               </div>
-              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#06A0A6]/10 to-transparent">
+              <div className="rounded-lg border border-gray-200 p-4 bg-gradient-to-r from-[#047C82]/10 to-transparent">
                 <h3 className="font-semibold text-gray-900 mb-1">Ready to book?</h3>
                 <p className="text-sm text-gray-700 mb-2">Get an instant quote and confirm your ride in seconds.</p>
-                <Link href={contactInfo.booking.online} className="inline-flex items-center bg-[#06A0A6] hover:bg-[#06939a] text-white px-4 py-2 rounded-md transition-smooth gap-2">
+                <Link href={contactInfo.booking.online} className="inline-flex items-center bg-[#047C82] hover:bg-[#03666B] text-white px-4 py-2 rounded-md transition-smooth gap-2">
                   Book Online <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

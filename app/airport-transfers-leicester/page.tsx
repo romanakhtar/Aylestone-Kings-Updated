@@ -98,10 +98,10 @@ export default function AirportTransfersLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Airport Transfers Leicester
               </div>
               <h1 className="text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -119,7 +119,7 @@ export default function AirportTransfersLeicesterPage() {
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <Plane className="h-6 w-6" />
                     Book Airport Transfer
                   </button>
@@ -128,7 +128,7 @@ export default function AirportTransfersLeicesterPage() {
                   href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
+                  <button className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
                     <Phone className="h-6 w-6" />
                     Call {contactInfo.phone}
                   </button>
@@ -154,7 +154,7 @@ export default function AirportTransfersLeicesterPage() {
                 <Link
                   key={a.href}
                   href={a.href}
-                  className="px-3 py-2 rounded-full bg-[#E4E4E4] text-sm text-[#0F0D3E] hover:bg-[#06A0A6]/15"
+                  className="px-3 py-2 rounded-full bg-[#E4E4E4] text-sm text-[#0F0D3E] hover:bg-[#047C82]/15"
                 >
                   {String(a.name).replace(/^Taxis in\s+/i, "")}
                 </Link>
@@ -182,8 +182,8 @@ export default function AirportTransfersLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Plane className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Plane className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   All Major UK Airports Covered
@@ -203,8 +203,8 @@ export default function AirportTransfersLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Clock className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Clock className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Flight Monitoring for Stress-Free Pickups
@@ -218,8 +218,8 @@ export default function AirportTransfersLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Fixed Prices – No Hidden Charges
@@ -233,8 +233,8 @@ export default function AirportTransfersLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Calendar className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Calendar className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Pre-Book Your Airport Taxi
@@ -248,8 +248,8 @@ export default function AirportTransfersLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Star className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Star className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Licensed & Professional Drivers
@@ -262,8 +262,8 @@ export default function AirportTransfersLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <MapPin className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Luggage Assistance & Spacious Vehicles
@@ -293,7 +293,7 @@ export default function AirportTransfersLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-2xl shadow-lg">
-                <div className="w-12 h-12 bg-[#06A0A6] rounded-full flex items-center justify-center mb-4 mx-auto">
+                <div className="w-12 h-12 bg-[#047C82] rounded-full flex items-center justify-center mb-4 mx-auto">
                   <span className="text-white font-bold text-lg">1</span>
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3 text-center">
@@ -308,7 +308,7 @@ export default function AirportTransfersLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg">
-                <div className="w-12 h-12 bg-[#06A0A6] rounded-full flex items-center justify-center mb-4 mx-auto">
+                <div className="w-12 h-12 bg-[#047C82] rounded-full flex items-center justify-center mb-4 mx-auto">
                   <span className="text-white font-bold text-lg">2</span>
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3 text-center">
@@ -323,7 +323,7 @@ export default function AirportTransfersLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg">
-                <div className="w-12 h-12 bg-[#06A0A6] rounded-full flex items-center justify-center mb-4 mx-auto">
+                <div className="w-12 h-12 bg-[#047C82] rounded-full flex items-center justify-center mb-4 mx-auto">
                   <span className="text-white font-bold text-lg">3</span>
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3 text-center">
@@ -394,9 +394,9 @@ export default function AirportTransfersLeicesterPage() {
                 <Link
                   key={idx}
                   href={airport.href}
-                  className="bg-[#E4E4E4] p-6 rounded-xl hover:bg-[#06A0A6]/10"
+                  className="bg-[#E4E4E4] p-6 rounded-xl hover:bg-[#047C82]/10"
                 >
-                  <Plane className="h-8 w-8 text-[#06A0A6] mb-3" />
+                  <Plane className="h-8 w-8 text-[#047C82] mb-3" />
                   <h3 className="text-[#0F0D3E] font-semibold text-lg">
                     {airport.name}
                   </h3>
@@ -409,7 +409,7 @@ export default function AirportTransfersLeicesterPage() {
             <div className="mt-12 text-center">
               <Link
                 href="/blog/leicester-to-east-midlands-airport-taxi-travel-guide-prices-booking-tips"
-                className="inline-flex items-center gap-2 text-[#06A0A6] hover:text-[#0F0D3E] font-semibold text-lg"
+                className="inline-flex items-center gap-2 text-[#047C82] hover:text-[#0F0D3E] font-semibold text-lg"
               >
                 Leicester to East Midlands Airport Taxi – Travel Guide, Prices & Booking Tips
                 <ArrowRight className="h-5 w-5" />
@@ -417,7 +417,7 @@ export default function AirportTransfersLeicesterPage() {
               <div className="mt-3">
                 <Link
                   href="/leicester-to-east-midlands-airport-taxi"
-                  className="inline-flex items-center gap-2 text-[#06A0A6] hover:text-[#0F0D3E] font-semibold"
+                  className="inline-flex items-center gap-2 text-[#047C82] hover:text-[#0F0D3E] font-semibold"
                 >
                   Leicester → East Midlands Airport (EMA) taxi (fixed fares from £41)
                   <ArrowRight className="h-4 w-4" />
@@ -497,7 +497,7 @@ export default function AirportTransfersLeicesterPage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">
               Book Your Leicester Airport Taxi Today
@@ -516,7 +516,7 @@ export default function AirportTransfersLeicesterPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
                   Book Leicester Airport Taxi
                   <ArrowRight className="h-5 w-5" />
                 </button>
@@ -526,7 +526,7 @@ export default function AirportTransfersLeicesterPage() {
                 href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
                   <Phone className="h-5 w-5" />
                   Call {contactInfo.phone}
                 </button>

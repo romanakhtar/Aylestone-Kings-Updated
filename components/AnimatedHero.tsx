@@ -17,7 +17,7 @@ export default function AnimatedHero() {
   const { isValentineActive: isValentineSeason } = useValentineTheme()
   const pathname = usePathname()
   const isHomepage = pathname === '/'
-  // Only show Christmas theme on homepage during December 1-27
+  // Only show Christmas theme on homepage during 30 November–27 December
   const isChristmasActive = isChristmasSeason && isHomepage
   // Only show Valentine theme on homepage during Feb 1-14
   const isValentineActive = isValentineSeason && isHomepage
@@ -26,8 +26,8 @@ export default function AnimatedHero() {
   
   // Core homepage search-intent messaging (used when not in seasonal modes)
   const isSeasonal = isHalloweenActive || isChristmasActive || isValentineActive
-  // Halloween keeps the default hero copy - only the background changes
-  const isSeasonalCopy = isChristmasActive || isValentineActive
+  // Christmas and Halloween keep the default hero copy — only the visuals change
+  const isSeasonalCopy = isValentineActive
   // Picks out a few words in Halloween orange. Wording is unchanged either
   // way, so the indexed hero copy stays exactly the same.
   const hw = (text: string) =>
@@ -245,8 +245,6 @@ export default function AnimatedHero() {
             >
               {isValentineActive
                 ? "Reliable, Safe Taxi for Your Valentine's Evening"
-                : isChristmasActive
-                ? "Leicester Taxi Service This Christmas"
                 : isHalloweenActive
                 ? (
                   <>
@@ -305,7 +303,7 @@ export default function AnimatedHero() {
                     >
                       <IconComponent
                         className={`h-4 w-4 ${
-                          isValentineActive ? 'text-[#EF5B6A]' : isChristmasActive ? 'text-[#D9B35A]' : isHalloweenActive ? 'text-[#FF8A3D]' : 'text-[#06A0A6]'
+                          isValentineActive ? 'text-[#EF5B6A]' : isChristmasActive ? 'text-[#D9B35A]' : isHalloweenActive ? 'text-[#FF8A3D]' : 'text-[#047C82]'
                         }`}
                       />
                       <span
@@ -330,13 +328,11 @@ export default function AnimatedHero() {
                   ? 'bg-[#EF5B6A] hover:bg-[#DC2626] text-white'
                   : isChristmasActive
                   ? 'bg-[#D9B35A] hover:bg-[#EF5B6A] text-[#0F0D3E]'
-                  : 'bg-[#06A0A6] hover:bg-[#0F0D3E] text-white'
+                  : 'bg-[#047C82] hover:bg-[#0F0D3E] text-white'
               } w-full sm:w-auto px-8 py-4 rounded-lg font-semibold text-sm flex items-center justify-center gap-3 shadow-lg hover:shadow-xl mb-4`}
             >
               {isValentineActive
                 ? "Pre-book Your Ride 🧡"
-                : isChristmasActive
-                ? "🎄 Book Your Festive Ride Now 🎄"
                 : "Book Taxi Online"}
               <span className="halloween-pumpkin"></span>
               <ArrowRight className="h-5 w-5" />
@@ -352,36 +348,34 @@ export default function AnimatedHero() {
                     ? 'bg-white text-[#0F0D3E] hover:bg-gray-100'
                     : isChristmasActive
                     ? 'bg-white text-[#0F0D3E] hover:bg-gray-100'
-                    : 'bg-white text-[#0F0D3E] hover:bg-gray-100 border border-[#06A0A6]/30'
+                    : 'bg-white text-[#0F0D3E] hover:bg-gray-100 border border-[#047C82]/30'
                 }`}
               >
-                <span className="mr-3 text-xs font-medium uppercase tracking-wide text-[#06A0A6]">
+                <span className="mr-3 text-xs font-medium uppercase tracking-wide text-[#047C82]">
                   Call 24/7
                 </span>
                 <span className="text-sm font-semibold">{contactInfo.phone}</span>
               </a>
             </div>
             {/* Enhanced Car Image with Aylestone Theme - No parallax on mobile */}
-            {!isChristmasActive && (
-              <div className="flex justify-start">
-                <div 
-                  ref={parallaxRef}
-                  className="relative"
-                >
-                  <Image
-                    src={siteData.images.heroTaxi}
-                    alt="Modern white taxi Leicester from Aylestone Taxis — professional fleet serving Leicester and the Midlands since 1995"
-                    width={560}
-                    height={224}
-                    sizes="(max-width: 768px) 80px, 280px"
-                    // Explicit width + h-auto keeps the 560×224 aspect ratio reserved before the file loads
-                    // (width:auto discarded it and caused a layout shift). Rendered size is unchanged.
-                    className="relative z-10 w-[80px] lg:w-[280px] h-auto drop-shadow-2xl"
-                    priority
-                  />
-                </div>
+            <div className="flex justify-start">
+              <div 
+                ref={parallaxRef}
+                className="relative"
+              >
+                <Image
+                  src={siteData.images.heroTaxi}
+                  alt="Modern white taxi Leicester from Aylestone Taxis — professional fleet serving Leicester and the Midlands since 1995"
+                  width={560}
+                  height={224}
+                  sizes="(max-width: 768px) 80px, 280px"
+                  // Explicit width + h-auto keeps the 560×224 aspect ratio reserved before the file loads
+                  // (width:auto discarded it and caused a layout shift). Rendered size is unchanged.
+                  className="relative z-10 w-[80px] lg:w-[280px] h-auto drop-shadow-2xl"
+                  priority
+                />
               </div>
-            )}
+            </div>
 
           </div>
           

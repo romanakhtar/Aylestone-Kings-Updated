@@ -655,7 +655,7 @@ const FareEstimator: React.FC = () => {
         </div>
       </div>
 
-      <div className="text-center mt-4 text-[0.68rem] text-[#9ca3af]">
+      <div className="text-center mt-4 text-xs text-[#4b5563]">
         Fares are estimates. Exact price confirmed at booking. No surge pricing.
       </div>
 
@@ -678,7 +678,7 @@ const FareEstimator: React.FC = () => {
         .widget-icon {
           width: 44px;
           height: 44px;
-          background: #06a0a6;
+          background: #047C82;
           border-radius: 10px;
           display: flex;
           align-items: center;
@@ -716,7 +716,7 @@ const FareEstimator: React.FC = () => {
           font-size: 0.78rem;
           font-weight: 500;
           cursor: pointer;
-          color: #6b7280;
+          color: #4b5563;
           transition: all 0.2s;
         }
         .tab-btn.active {
@@ -752,7 +752,7 @@ const FareEstimator: React.FC = () => {
         }
         select:focus,
         input:focus {
-          border-color: #06a0a6;
+          border-color: #047C82;
         }
         .checkbox-group {
           display: flex;
@@ -760,21 +760,22 @@ const FareEstimator: React.FC = () => {
           gap: 8px;
         }
         .checkbox-group input[type="checkbox"] {
-          width: 16px;
-          height: 16px;
-          accent-color: #06a0a6;
+          width: 20px;
+          height: 20px;
+          accent-color: #047C82;
           cursor: pointer;
         }
         .checkbox-group label {
           margin: 0;
+          padding: 4px 0;
           font-size: 0.78rem;
-          color: #6b7280;
+          color: #4b5563;
           font-weight: 400;
           cursor: pointer;
         }
         .calc-btn {
           width: 100%;
-          background: #06a0a6;
+          background: #047C82;
           color: #fff;
           border: none;
           padding: 13px;
@@ -797,7 +798,7 @@ const FareEstimator: React.FC = () => {
         .result {
           display: none;
           margin-top: 1.25rem;
-          border: 1.5px solid #06a0a6;
+          border: 1.5px solid #047C82;
           border-radius: 12px;
           overflow: hidden;
         }
@@ -828,12 +829,12 @@ const FareEstimator: React.FC = () => {
         }
         .result-fixed {
           font-size: 0.7rem;
-          color: #6b7280;
+          color: #4b5563;
           margin-top: 2px;
         }
         .result-badge {
           background: #0f0d3e;
-          color: #06a0a6;
+          color: #047C82;
           font-size: 0.65rem;
           font-weight: 700;
           padding: 4px 10px;
@@ -854,7 +855,7 @@ const FareEstimator: React.FC = () => {
           border-bottom: none;
         }
         .detail-row .dk {
-          color: #6b7280;
+          color: #4b5563;
         }
         .detail-row .dv {
           color: #0f0d3e;
@@ -925,11 +926,11 @@ const FareEstimator: React.FC = () => {
           text-align: left;
         }
         .airport-card:hover {
-          border-color: #06a0a6;
+          border-color: #047C82;
           background: #f0fafa;
         }
         .airport-card.selected {
-          border-color: #06a0a6;
+          border-color: #047C82;
           background: #f0fafa;
           box-shadow: 0 0 0 3px rgba(6, 160, 166, 0.15);
         }
@@ -940,7 +941,7 @@ const FareEstimator: React.FC = () => {
         }
         .ac-name {
           font-size: 0.68rem;
-          color: #6b7280;
+          color: #4b5563;
           margin-top: 1px;
         }
         .ac-price {
@@ -951,7 +952,7 @@ const FareEstimator: React.FC = () => {
         }
         .ac-minibus {
           font-size: 0.65rem;
-          color: #6b7280;
+          color: #4b5563;
           margin-top: 1px;
         }
         .parking-note {

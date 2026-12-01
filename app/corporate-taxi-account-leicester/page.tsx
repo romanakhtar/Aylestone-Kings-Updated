@@ -160,10 +160,10 @@ export default function CorporateTaxiAccountLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero */}
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 B2B taxi accounts · Leicester &amp; East Midlands
               </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight max-w-5xl mx-auto">
@@ -173,18 +173,18 @@ export default function CorporateTaxiAccountLeicesterPage() {
                 Aylestone Taxis (via Aylestone Taxis) provides <strong>corporate taxi accounts</strong> with centralised
                 billing, predictable pricing on agreed routes, and reliable drivers for staff movements, client visits,
                 and{" "}
-                <Link href="/airport-taxi-leicester" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/airport-taxi-leicester" className="text-[#047C82] font-semibold hover:underline">
                   airport transfers
                 </Link>{" "}
                 across Leicester and beyond.
               </p>
               <p className="text-lg text-[#2E3C44] max-w-2xl mx-auto mb-10">
                 <span className="font-semibold text-[#0F0D3E]">Email </span>
-                <a href={`mailto:${contactInfo.email}`} className="font-semibold text-[#06A0A6] hover:underline">
+                <a href={`mailto:${contactInfo.email}`} className="font-semibold text-[#047C82] hover:underline">
                   {contactInfo.email}
                 </a>
                 <span className="font-semibold text-[#0F0D3E]"> or call </span>
-                <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="font-semibold text-[#06A0A6] hover:underline">
+                <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="font-semibold text-[#047C82] hover:underline">
                   {contactInfo.phone}
                 </a>
                 <span className="text-[#2E3C44]"> to discuss volumes and invoicing.</span>
@@ -192,13 +192,13 @@ export default function CorporateTaxiAccountLeicesterPage() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <a href="#corporate-enquiry" className="w-full sm:w-auto">
-                  <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-xl bg-[#06A0A6] px-8 py-4 text-lg font-semibold text-white shadow-lg transition-[transform,opacity] duration-200 hover:bg-[#0F0D3E] hover:shadow-xl">
+                  <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-xl bg-[#047C82] px-8 py-4 text-lg font-semibold text-white shadow-lg transition-[transform,opacity] duration-200 hover:bg-[#0F0D3E] hover:shadow-xl">
                     <FileText className="h-6 w-6" aria-hidden />
                     Enquire for an account
                   </span>
                 </a>
                 <a href={`mailto:${contactInfo.email}`} className="w-full sm:w-auto">
-                  <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-xl border-2 border-[#06A0A6] px-8 py-4 text-lg font-semibold text-[#06A0A6] transition-[transform,opacity] duration-200 hover:bg-[#06A0A6] hover:text-white">
+                  <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-xl border-2 border-[#047C82] px-8 py-4 text-lg font-semibold text-[#047C82] transition-[transform,opacity] duration-200 hover:bg-[#047C82] hover:text-white">
                     Email {contactInfo.email}
                   </span>
                 </a>
@@ -232,8 +232,8 @@ export default function CorporateTaxiAccountLeicesterPage() {
                     key={item.name}
                     className="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg transition-[transform,opacity] hover:shadow-xl"
                   >
-                    <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#06A0A6]/15">
-                      <Icon className="h-6 w-6 text-[#06A0A6]" aria-hidden />
+                    <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#047C82]/15">
+                      <Icon className="h-6 w-6 text-[#047C82]" aria-hidden />
                     </div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">{item.name}</h3>
                     <p className="text-[#2E3C44] leading-relaxed">{item.description}</p>
@@ -260,11 +260,11 @@ export default function CorporateTaxiAccountLeicesterPage() {
                 const Icon = item.icon
                 return (
                   <div key={item.step} className="relative rounded-2xl bg-white p-6 shadow-lg border border-gray-100">
-                    <div className="absolute -top-3 left-6 flex h-10 w-10 items-center justify-center rounded-full bg-[#06A0A6] text-sm font-bold text-white">
+                    <div className="absolute -top-3 left-6 flex h-10 w-10 items-center justify-center rounded-full bg-[#047C82] text-sm font-bold text-white">
                       {item.step}
                     </div>
-                    <div className="mt-6 mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-[#06A0A6]/10">
-                      <Icon className="h-6 w-6 text-[#06A0A6]" aria-hidden />
+                    <div className="mt-6 mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-[#047C82]/10">
+                      <Icon className="h-6 w-6 text-[#047C82]" aria-hidden />
                     </div>
                     <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">{item.title}</h3>
                     <p className="text-[#2E3C44] text-sm leading-relaxed">{item.body}</p>
@@ -281,8 +281,8 @@ export default function CorporateTaxiAccountLeicesterPage() {
             <h2 id="case-study-heading" className="text-3xl md:text-4xl font-bold text-[#0F0D3E] mb-8 text-center">
               Account customers in practice
             </h2>
-            <figure className="rounded-2xl border-l-4 border-[#06A0A6] bg-gradient-to-br from-[#06A0A6]/5 to-white p-8 shadow-lg">
-              <Quote className="h-10 w-10 text-[#06A0A6]/40 mb-4" aria-hidden />
+            <figure className="rounded-2xl border-l-4 border-[#047C82] bg-gradient-to-br from-[#047C82]/5 to-white p-8 shadow-lg">
+              <Quote className="h-10 w-10 text-[#047C82]/40 mb-4" aria-hidden />
               <blockquote className="text-lg md:text-xl text-[#2E3C44] leading-relaxed">
                 We manage transport for a Leicester-based logistics firm with{" "}
                 <strong className="text-[#0F0D3E]">40+ monthly bookings</strong> — shift handovers, depot-to-depot runs,
@@ -310,14 +310,14 @@ export default function CorporateTaxiAccountLeicesterPage() {
                 <li>One monthly invoice instead of hundreds of driver receipts</li>
                 <li>Phone and app booking for authorised staff</li>
                 <li>
-                  <Link href="/airport-taxi-leicester" className="text-[#06A0A6] font-semibold hover:underline">
+                  <Link href="/airport-taxi-leicester" className="text-[#03666B] font-semibold hover:underline">
                     Airport
                   </Link>{" "}
                   and UK-wide long-distance on account where agreed
                 </li>
                 <li>
                   Coverage for{" "}
-                  <Link href="/taxis-in/leicester-city-centre" className="text-[#06A0A6] font-semibold hover:underline">
+                  <Link href="/taxis-in/leicester-city-centre" className="text-[#03666B] font-semibold hover:underline">
                     Leicester city centre
                   </Link>
                   , Fosse Park, Meridian Business Park, and surrounds
@@ -327,7 +327,7 @@ export default function CorporateTaxiAccountLeicesterPage() {
                 Planning a company Christmas night out? See our guide to booking a{" "}
                 <Link
                   href="/blog/corporate-christmas-party-taxi-leicester"
-                  className="text-[#06A0A6] font-semibold hover:underline"
+                  className="text-[#03666B] font-semibold hover:underline"
                 >
                   corporate Christmas party taxi in Leicester
                 </Link>{" "}
@@ -347,17 +347,17 @@ export default function CorporateTaxiAccountLeicesterPage() {
                   Tell us about your organisation and typical travel patterns. We respond within one business day with
                   next steps and tariff guidance.
                 </p>
-                <div className="rounded-xl border border-[#06A0A6]/30 bg-[#06A0A6]/5 p-6">
+                <div className="rounded-xl border border-[#047C82]/30 bg-[#047C82]/5 p-6">
                   <p className="text-sm font-semibold uppercase tracking-wide text-[#0F0D3E] mb-2">Direct email</p>
                   <a
                     href={`mailto:${contactInfo.email}?subject=Corporate%20taxi%20account%20enquiry`}
-                    className="text-xl font-semibold text-[#06A0A6] break-all hover:underline"
+                    className="text-xl font-semibold text-[#047C82] break-all hover:underline"
                   >
                     {contactInfo.email}
                   </a>
                   <p className="mt-4 text-sm text-[#2E3C44]">
                     Prefer the phone?{" "}
-                    <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="font-semibold text-[#06A0A6] hover:underline">
+                    <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="font-semibold text-[#047C82] hover:underline">
                       {contactInfo.phone}
                     </a>
                   </p>
@@ -388,7 +388,7 @@ export default function CorporateTaxiAccountLeicesterPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">Open a corporate taxi account in Leicester</h2>
             <p className="text-xl text-[#E4E4E4] mb-8">
@@ -397,18 +397,18 @@ export default function CorporateTaxiAccountLeicesterPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a href="#corporate-enquiry" className="w-full sm:w-auto">
-                <span className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-white px-8 py-4 font-semibold text-[#06A0A6] hover:bg-[#E4E4E4]">
+                <span className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-white px-8 py-4 font-semibold text-[#047C82] hover:bg-[#E4E4E4]">
                   <FileText className="h-5 w-5" aria-hidden />
                   Enquiry form
                 </span>
               </a>
               <a href={`mailto:${contactInfo.email}`} className="w-full sm:w-auto">
-                <span className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] hover:bg-white hover:text-[#06A0A6]">
+                <span className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] hover:bg-white hover:text-[#047C82]">
                   Email {contactInfo.email}
                 </span>
               </a>
               <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="w-full sm:w-auto">
-                <span className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] hover:bg-white hover:text-[#06A0A6]">
+                <span className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] hover:bg-white hover:text-[#047C82]">
                   <Phone className="h-5 w-5" aria-hidden />
                   {contactInfo.phone}
                 </span>

@@ -63,10 +63,10 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
       />
       <FAQSchema faqs={faqs.map((item) => ({ question: item.q, answer: item.a }))} />
       <main className="pt-24">
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Heathrow Terminal 4 Taxi Transfers
               </div>
               <h1 className="text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -84,13 +84,13 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <Calendar className="h-6 w-6" />
                     Book Heathrow T4 Taxi
                   </button>
                 </a>
                 <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="w-full sm:w-auto">
-                  <button className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
+                  <button className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
                     <Phone className="h-6 w-6" />
                     Call {contactInfo.phone}
                   </button>
@@ -132,7 +132,7 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
                 <div className="flex items-center gap-3 mb-4">
-                  <Plane className="h-6 w-6 text-[#06A0A6]" />
+                  <Plane className="h-6 w-6 text-[#03666B]" />
                   <h3 className="text-2xl font-bold text-[#0F0D3E]">Taxi to Heathrow T4 Departures</h3>
                 </div>
                 <p className="text-[#2E3C44] text-lg leading-relaxed mb-4">
@@ -149,7 +149,7 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
                 <div className="flex items-center gap-3 mb-4">
-                  <Clock className="h-6 w-6 text-[#06A0A6]" />
+                  <Clock className="h-6 w-6 text-[#03666B]" />
                   <h3 className="text-2xl font-bold text-[#0F0D3E]">Heathrow T4 Arrivals Pickup</h3>
                 </div>
                 <p className="text-[#2E3C44] text-lg leading-relaxed mb-4">
@@ -180,8 +180,8 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
             <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-12 text-center">Benefits</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Clock className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Clock className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Punctual Drivers</h3>
                 <p className="text-[#2E3C44]">
@@ -190,8 +190,8 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Plane className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Plane className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Flight Tracking Included</h3>
                 <p className="text-[#2E3C44]">
@@ -200,8 +200,8 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <MapPin className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Meet &amp; Greet Option</h3>
                 <p className="text-[#2E3C44]">
@@ -210,8 +210,8 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Safe and Licensed Service</h3>
                 <p className="text-[#2E3C44]">
@@ -220,8 +220,8 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Star className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Star className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Fixed Transparent Fares</h3>
                 <p className="text-[#2E3C44]">
@@ -230,8 +230,8 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <Users className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <Users className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">Suitable for All Travellers</h3>
                 <p className="text-[#2E3C44]">
@@ -345,7 +345,7 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
 
         <AirportRelatedLinks airportName="Heathrow Terminal 4" />
 
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">
               Book Your Heathrow Terminal 4 Taxi Today
@@ -361,13 +361,13 @@ export default function HeathrowTerminal4TaxiTransfersPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
                   Get Instant Quote &amp; Book
                   <ArrowRight className="h-5 w-5" />
                 </button>
               </a>
               <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
                   <Phone className="h-5 w-5" />
                   Call {contactInfo.phone}
                 </button>

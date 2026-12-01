@@ -12,36 +12,36 @@ export function CompanyStats({ className = "" }: CompanyStatsProps) {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div>
             <div className="flex items-center justify-center mb-3">
-              <Clock className="h-8 w-8 text-[#06A0A6]" />
+              <Clock className="h-8 w-8 text-[#047C82]" />
             </div>
-            <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">
+            <div className="text-3xl md:text-4xl font-bold text-[#047C82] mb-2">
               {siteData.company.yearsExperience}
             </div>
             <div className="text-[#2E3C44]">Years serving Leicester</div>
           </div>
           <div>
             <div className="flex items-center justify-center mb-3">
-              <Shield className="h-8 w-8 text-[#06A0A6]" />
+              <Shield className="h-8 w-8 text-[#047C82]" />
             </div>
-            <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">
+            <div className="text-3xl md:text-4xl font-bold text-[#047C82] mb-2">
               {siteData.company.serviceAvailability}
             </div>
             <div className="text-[#2E3C44]">Service Available</div>
           </div>
           <div>
             <div className="flex items-center justify-center mb-3">
-              <Users className="h-8 w-8 text-[#06A0A6]" />
+              <Users className="h-8 w-8 text-[#047C82]" />
             </div>
-            <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">
+            <div className="text-3xl md:text-4xl font-bold text-[#047C82] mb-2">
               {GOOGLE_RATING.value}★
             </div>
             <div className="text-[#2E3C44]">Google rating ({GOOGLE_RATING.count} reviews)</div>
           </div>
           <div>
             <div className="flex items-center justify-center mb-3">
-              <Car className="h-8 w-8 text-[#06A0A6]" />
+              <Car className="h-8 w-8 text-[#047C82]" />
             </div>
-            <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">Multiple</div>
+            <div className="text-3xl md:text-4xl font-bold text-[#047C82] mb-2">Multiple</div>
             <div className="text-[#2E3C44]">Professional Drivers</div>
           </div>
         </div>

@@ -26,9 +26,9 @@ export default function ContactModeCards({ className = '', transparentBackground
     {
       name: 'WhatsApp',
       icon: MessageCircle,
-      color: '#25D366', // WhatsApp green
-      bgColor: 'bg-[#25D366]',
-      hoverBgColor: 'hover:bg-[#128C7E]',
+      color: '#0A7D3E', // WhatsApp green
+      bgColor: 'bg-[#0A7D3E]',
+      hoverBgColor: 'hover:bg-[#086632]',
       href: `https://wa.me/${WHATSAPP_WA}?text=Hi! I need a taxi from Aylestone Taxis`
     },
     {
@@ -42,15 +42,15 @@ export default function ContactModeCards({ className = '', transparentBackground
     {
       name: 'Book Online',
       icon: Globe,
-      color: '#06A0A6', // Company primary color
-      bgColor: 'bg-[#06A0A6]',
+      color: '#047C82', // Company primary color
+      bgColor: 'bg-[#047C82]',
       hoverBgColor: 'hover:bg-[#0F0D3E]',
       href: contactInfo.booking.online
     },
     {
       name: 'Leave a Review',
       icon: Star,
-      color: '#06A0A6', // Random color
+      color: '#047C82', // Random color
       bgColor: 'bg-[#0056CC]',
       hoverBgColor: 'hover:bg-[#007AFF]',
       href: "https://g.page/r/CZmHFNdaup8XEBM/review"
@@ -60,7 +60,7 @@ export default function ContactModeCards({ className = '', transparentBackground
       icon: Car,
       color: '#0F0D3E', // Company dark color
       bgColor: 'bg-[#0F0D3E]',
-      hoverBgColor: 'hover:bg-[#06A0A6]',
+      hoverBgColor: 'hover:bg-[#047C82]',
       href: "/drivers"
     }
     
@@ -130,12 +130,12 @@ export default function ContactModeCards({ className = '', transparentBackground
         Contact Us
         <div className={`absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 rounded-full ${
           transparentBackground
-            ? 'bg-gradient-to-r from-[#06A0A6] to-white'
+            ? 'bg-gradient-to-r from-[#047C82] to-white'
             : isValentineActive
             ? 'bg-gradient-to-r from-[#EF5B6A] to-[#FBCFE8]'
             : isChristmasActive
             ? 'bg-gradient-to-r from-[#D9B35A] to-[#EF5B6A]'
-            : 'bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E]'
+            : 'bg-gradient-to-r from-[#047C82] to-[#0F0D3E]'
         }`}></div>
       </h2>
       

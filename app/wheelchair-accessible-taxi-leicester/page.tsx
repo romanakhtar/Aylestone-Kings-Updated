@@ -87,10 +87,10 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero */}
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Accessible transport · Leicester &amp; Leicestershire
               </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight max-w-5xl mx-auto">
@@ -147,11 +147,11 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
                 Beyond hospitals, our wheelchair accessible taxis cover everyday Leicester journeys too — shopping trips,
                 family visits, station transfers, and appointments at GP surgeries or clinics. For longer routes, we
                 also support accessible travel on agreed{" "}
-                <Link href="/airport-transfers-leicester" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/airport-transfers-leicester" className="text-[#047C82] font-semibold hover:underline">
                   airport transfers
                 </Link>{" "}
                 and cross-city trips booked through our{" "}
-                <Link href="/local-taxi-leicester" className="text-[#06A0A6] font-semibold hover:underline">
+                <Link href="/local-taxi-leicester" className="text-[#047C82] font-semibold hover:underline">
                   local taxi Leicester
                 </Link>{" "}
                 service. Fares are quoted upfront for agreed routes so you know the cost before you travel.
@@ -180,8 +180,8 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
               <div className="bg-white p-6 rounded-2xl shadow-sm">
-                <div className="w-11 h-11 bg-[#06A0A6]/15 rounded-xl flex items-center justify-center mb-4">
-                  <Accessibility className="h-5 w-5 text-[#06A0A6]" aria-hidden />
+                <div className="w-11 h-11 bg-[#047C82]/15 rounded-xl flex items-center justify-center mb-4">
+                  <Accessibility className="h-5 w-5 text-[#047C82]" aria-hidden />
                 </div>
                 <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">Ramp &amp; lift access</h3>
                 <p className="text-[#2E3C44]">
@@ -189,8 +189,8 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-sm">
-                <div className="w-11 h-11 bg-[#06A0A6]/15 rounded-xl flex items-center justify-center mb-4">
-                  <Users className="h-5 w-5 text-[#06A0A6]" aria-hidden />
+                <div className="w-11 h-11 bg-[#047C82]/15 rounded-xl flex items-center justify-center mb-4">
+                  <Users className="h-5 w-5 text-[#047C82]" aria-hidden />
                 </div>
                 <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">Passenger capacity</h3>
                 <p className="text-[#2E3C44]">
@@ -198,8 +198,8 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-sm">
-                <div className="w-11 h-11 bg-[#06A0A6]/15 rounded-xl flex items-center justify-center mb-4">
-                  <Shield className="h-5 w-5 text-[#06A0A6]" aria-hidden />
+                <div className="w-11 h-11 bg-[#047C82]/15 rounded-xl flex items-center justify-center mb-4">
+                  <Shield className="h-5 w-5 text-[#047C82]" aria-hidden />
                 </div>
                 <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">Secure restraints</h3>
                 <p className="text-[#2E3C44]">
@@ -209,11 +209,11 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
             </div>
             <div className="mt-10 flex flex-wrap justify-center gap-6 text-sm text-[#2E3C44]">
               <span className="inline-flex items-center gap-2">
-                <Stethoscope className="h-4 w-4 text-[#06A0A6]" aria-hidden />
+                <Stethoscope className="h-4 w-4 text-[#047C82]" aria-hidden />
                 LRI · Leicester General · Glenfield Hospital
               </span>
               <span className="inline-flex items-center gap-2">
-                <Calendar className="h-4 w-4 text-[#06A0A6]" aria-hidden />
+                <Calendar className="h-4 w-4 text-[#047C82]" aria-hidden />
                 Pre-booking required
               </span>
             </div>
@@ -234,11 +234,11 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
               {BOOKING_STEPS.map(({ step, title, body, icon: Icon }) => (
                 <div key={step} className="text-center">
-                  <div className="w-12 h-12 bg-[#06A0A6] rounded-full flex items-center justify-center mx-auto mb-4">
+                  <div className="w-12 h-12 bg-[#047C82] rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-white font-bold text-lg">{step}</span>
                   </div>
-                  <div className="w-10 h-10 bg-[#06A0A6]/15 rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <Icon className="h-5 w-5 text-[#06A0A6]" aria-hidden />
+                  <div className="w-10 h-10 bg-[#047C82]/15 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <Icon className="h-5 w-5 text-[#047C82]" aria-hidden />
                   </div>
                   <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">{title}</h3>
                   <p className="text-[#2E3C44]">{body}</p>
@@ -266,7 +266,7 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-3xl md:text-4xl font-bold mb-4">
               Book your wheelchair accessible taxi
@@ -281,13 +281,13 @@ export default function WheelchairAccessibleTaxiLeicesterPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg bg-white px-8 py-4 font-semibold text-[#06A0A6] hover:bg-[#E4E4E4]">
+                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg bg-white px-8 py-4 font-semibold text-[#047C82] hover:bg-[#E4E4E4]">
                   Book Online
                   <ArrowRight className="h-5 w-5" aria-hidden />
                 </span>
               </a>
               <a href={`tel:${PAGE_PHONE.replace(/\s/g, "")}`} className="w-full sm:w-auto">
-                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] duration-200 hover:bg-white hover:text-[#06A0A6]">
+                <span className="flex w-full sm:w-auto cursor-pointer items-center justify-center gap-3 rounded-lg border-2 border-white px-8 py-4 font-semibold text-white transition-[transform,opacity] duration-200 hover:bg-white hover:text-[#047C82]">
                   <Phone className="h-5 w-5" aria-hidden />
                   {PAGE_PHONE}
                 </span>

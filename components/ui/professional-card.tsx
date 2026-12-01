@@ -23,7 +23,7 @@ export function ProfessionalCard({
   const variantClasses = {
     default: 'bg-white shadow-professional',
     elevated: 'bg-white shadow-professional-lg hover:shadow-professional-xl',
-    outlined: 'bg-white border-2 border-[#E4E4E4] hover:border-[#06A0A6]',
+    outlined: 'bg-white border-2 border-[#E4E4E4] hover:border-[#047C82]',
     gradient: 'bg-gradient-to-br from-white to-[#E4E4E4]/30 shadow-professional'
   }
 

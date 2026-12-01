@@ -16,6 +16,7 @@ import Footer from "@/components/footer"
 import { getAggregateRatingJsonLd } from "@/lib/seo/siteJsonLd"
 import { buildCanonical } from "@/lib/seo/canonical"
 import { PHONE_DISPLAY, PHONE_E164, BOOKING_URL, siteData } from "@/lib/data"
+import { CONSENT_DEFAULT_SCRIPT } from "@/lib/consent"
 
 const BOOKING_ORIGIN = new URL(BOOKING_URL).origin
 const inter = Inter({
@@ -123,6 +124,8 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} antialiased`}>
       <head>
+        {/* Google Consent Mode v2 defaults: must run before GTM, GA4 or Ads load (see lib/consent.ts). */}
+        <script dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULT_SCRIPT }} />
         {/* Resource Hints */}
         <link rel="preconnect" href={BOOKING_ORIGIN} />
         <link rel="dns-prefetch" href={BOOKING_ORIGIN} />

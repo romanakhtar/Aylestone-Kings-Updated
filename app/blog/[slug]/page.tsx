@@ -97,7 +97,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         authorName={blog.author}
       />
       {/* Hero Section */}
-      <section className="relative py-24 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#06A0A6]/20 overflow-hidden">
+      <section className="relative py-24 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#047C82]/20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src={blog.image}
@@ -107,7 +107,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             className="object-cover opacity-20"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#06A0A6]/30"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#047C82]/30"></div>
         </div>
         
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -123,7 +123,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <div className="text-center">
             {/* Category Badge */}
             <div className="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full text-sm font-medium mb-6 shadow-lg">
-              <BookOpen className="h-4 w-4 text-[#06A0A6] mr-2" />
+              <BookOpen className="h-4 w-4 text-[#047C82] mr-2" />
               {blog.category}
             </div>
             
@@ -135,7 +135,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {/* Meta Information */}
             <div className="flex flex-wrap items-center justify-center gap-6 text-white/80 text-sm mb-8">
               <div className="flex items-center gap-2">
-                <Calendar className="h-4 w-4 text-[#06A0A6]" />
+                <Calendar className="h-4 w-4 text-[#047C82]" />
                 <span>{new Date(blog.date).toLocaleDateString('en-GB', { 
                   year: 'numeric', 
                   month: 'long', 
@@ -143,7 +143,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 })}</span>
               </div>
               <div className="flex items-center gap-2">
-                <User className="h-4 w-4 text-[#06A0A6]" />
+                <User className="h-4 w-4 text-[#047C82]" />
                 <span>{blog.author}</span>
               </div>
             </div>
@@ -188,11 +188,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 href={`/blog/${prevBlog.id}`}
                 className="group bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-[transform,opacity] duration-200 border border-[#E4E4E4]"
               >
-                <div className="flex items-center gap-2 text-[#06A0A6] text-sm font-semibold mb-3">
+                <div className="flex items-center gap-2 text-[#03666B] text-sm font-semibold mb-3">
                   <ArrowLeft className="h-4 w-4 group-hover:-translate-x-1 transition-transform duration-200" />
                   <span>Previous Post</span>
                 </div>
-                <h3 className="text-lg font-bold text-[#0F0D3E] group-hover:text-[#06A0A6]">
+                <h3 className="text-lg font-bold text-[#0F0D3E] group-hover:text-[#03666B]">
                   {prevBlog.title}
                 </h3>
               </Link>
@@ -212,11 +212,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 href={`/blog/${nextBlog.id}`}
                 className="group bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-[transform,opacity] duration-200 border border-[#E4E4E4] text-right md:text-left"
               >
-                <div className="flex items-center justify-end md:justify-start gap-2 text-[#06A0A6] text-sm font-semibold mb-3">
+                <div className="flex items-center justify-end md:justify-start gap-2 text-[#03666B] text-sm font-semibold mb-3">
                   <span>Next Post</span>
                   <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform duration-200" />
                 </div>
-                <h3 className="text-lg font-bold text-[#0F0D3E] group-hover:text-[#06A0A6]">
+                <h3 className="text-lg font-bold text-[#0F0D3E] group-hover:text-[#03666B]">
                   {nextBlog.title}
                 </h3>
               </Link>
@@ -250,13 +250,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center justify-center gap-3 shadow-lg hover:shadow-xl">
+                <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center justify-center gap-3 shadow-lg hover:shadow-xl">
                   Book Online Now
                   <ArrowRight className="h-5 w-5" />
                 </button>
               </a>
               <a href={`tel:${contactInfo.phoneTel}`} className="w-full sm:w-auto">
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 hover:bg-white hover:text-[#06A0A6]">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 hover:bg-white hover:text-[#047C82]">
                   Call {contactInfo.phone}
                 </button>
               </a>

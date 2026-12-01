@@ -148,11 +148,11 @@ export default function LeicesterCityCentreNightsOutTaxiPage() {
 
       <main className="pt-24">
         {/* Hero — short answer and CTAs above the fold */}
-        <section className="py-12 md:py-16 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-12 md:py-16 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <PageBreadcrumbs items={breadcrumbs} pageUrl={CANONICAL} className="mb-6" />
 
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-5">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-5">
               Leicester city centre nights out
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -191,7 +191,7 @@ export default function LeicesterCityCentreNightsOutTaxiPage() {
                   More on{" "}
                   <Link
                     href={group.clusterPath}
-                    className="text-[#06A0A6] underline underline-offset-2 hover:text-[#0F0D3E]"
+                    className="text-[#047C82] underline underline-offset-2 hover:text-[#0F0D3E]"
                   >
                     {group.clusterAnchor}
                   </Link>
@@ -221,7 +221,7 @@ export default function LeicesterCityCentreNightsOutTaxiPage() {
                   <h3 className="text-lg font-semibold text-[#0F0D3E] mb-2">
                     <Link
                       href={cluster.path}
-                      className="text-[#06A0A6] underline underline-offset-2 hover:text-[#0F0D3E]"
+                      className="text-[#047C82] underline underline-offset-2 hover:text-[#0F0D3E]"
                     >
                       {cluster.h1}
                     </Link>
@@ -272,14 +272,14 @@ export default function LeicesterCityCentreNightsOutTaxiPage() {
               For more on how the small hours work, read our{" "}
               <Link
                 href="/late-night-taxi-leicester"
-                className="text-[#06A0A6] underline underline-offset-2 hover:text-white"
+                className="text-[#047C82] underline underline-offset-2 hover:text-white"
               >
                 guide to getting home after midnight
               </Link>
               . Students can find term-time travel advice on our{" "}
               <Link
                 href="/student-taxi-leicester"
-                className="text-[#06A0A6] underline underline-offset-2 hover:text-white"
+                className="text-[#047C82] underline underline-offset-2 hover:text-white"
               >
                 travel pages for Leicester students
               </Link>
@@ -336,7 +336,7 @@ export default function LeicesterCityCentreNightsOutTaxiPage() {
                 <li key={area.href}>
                   <Link
                     href={area.href}
-                    className="text-[#06A0A6] hover:text-[#0F0D3E] underline underline-offset-2"
+                    className="text-[#047C82] hover:text-[#0F0D3E] underline underline-offset-2"
                   >
                     {area.anchor}
                   </Link>
@@ -347,7 +347,7 @@ export default function LeicesterCityCentreNightsOutTaxiPage() {
               Not listed? We cover the whole city and county — see every{" "}
               <Link
                 href="/#areas"
-                className="text-[#06A0A6] underline underline-offset-2 hover:text-[#0F0D3E]"
+                className="text-[#047C82] underline underline-offset-2 hover:text-[#0F0D3E]"
               >
                 neighbourhood we serve across the city
               </Link>

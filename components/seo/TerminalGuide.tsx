@@ -84,14 +84,14 @@ export default function TerminalGuide({ terminal }: { terminal: TerminalKey }) {
           <p>
             <strong>Pick-up:</strong> give us your flight number and we monitor your arrival, then confirm where to
             meet. If you would like the driver to meet you inside the terminal, ask for{" "}
-            <Link href="/meet-and-greet-taxi-leicester" className="text-[#06A0A6] underline underline-offset-2">
+            <Link href="/meet-and-greet-taxi-leicester" className="text-[#047C82] underline underline-offset-2">
               meet and greet
             </Link>
             .
           </p>
           <p className="text-base text-gray-600">
             Airlines sometimes change terminals. Always check the terminal on your booking confirmation or on{" "}
-            <a href={t.finder} target="_blank" rel="noopener noreferrer" className="text-[#06A0A6] underline underline-offset-2">
+            <a href={t.finder} target="_blank" rel="noopener noreferrer" className="text-[#047C82] underline underline-offset-2">
               {t.airport === "Heathrow" ? <>Heathrow&apos;s &ldquo;which terminal&rdquo; page</> : <>the Gatwick Airport website</>}
             </a>{" "}
             before you travel{t.airport === "Gatwick" ? " — if you need to switch, a free shuttle links the North and South terminals" : ""}.

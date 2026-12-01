@@ -58,12 +58,12 @@ function Navigation() {
             {navigationItems.main.map((item) => (
               item.hasDropdown ? (
                 <div key={item.name} className="relative" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
-                  <button className="text-slate-700 hover:text-[#06A0A6] font-medium flex items-center transition-smooth relative group py-2">
+                  <button className="text-slate-700 hover:text-[#047C82] font-medium flex items-center transition-smooth relative group py-2">
                     {item.name}
                     <ChevronDown
                       className={`ml-1 h-3.5 w-3.5 transition-transform duration-300 ${isMoreOpen ? "rotate-180" : ""}`}
                     />
-                    <span className="absolute -bottom-0.5 left-0 h-0.5 w-full origin-left scale-x-0 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] transition-transform duration-300 group-hover:scale-x-100"></span>
+                    <span className="absolute -bottom-0.5 left-0 h-0.5 w-full origin-left scale-x-0 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] transition-transform duration-300 group-hover:scale-x-100"></span>
                   </button>
                   <div
                     className={`absolute top-full left-0 pt-2 transition-[transform,opacity] duration-300 ease-out ${
@@ -77,7 +77,7 @@ function Navigation() {
                         <Link
                           key={dropdownItem.name}
                           href={dropdownItem.href}
-                          className="block px-5 py-3 text-slate-700 hover:bg-gradient-to-r hover:from-[#06A0A6]/5 hover:to-[#0F0D3E]/5 hover:text-[#06A0A6] border-b border-slate-200/40 transition-smooth text-sm"
+                          className="block px-5 py-3 text-slate-700 hover:bg-gradient-to-r hover:from-[#047C82]/5 hover:to-[#0F0D3E]/5 hover:text-[#047C82] border-b border-slate-200/40 transition-smooth text-sm"
                         >
                           {dropdownItem.name}
                         </Link>
@@ -88,11 +88,11 @@ function Navigation() {
               ) : (
                 <Link key={item.name} href={item.href} className={`font-medium transition-smooth relative group py-2 ${
                   pathname === item.href 
-                    ? 'text-[#06A0A6]' 
-                    : 'text-slate-700 hover:text-[#06A0A6]'
+                    ? 'text-[#047C82]' 
+                    : 'text-slate-700 hover:text-[#047C82]'
                 }`}>
                   {item.name}
-                  <span className={`absolute -bottom-0.5 left-0 h-0.5 w-full origin-left bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] transition-transform duration-300 ${
+                  <span className={`absolute -bottom-0.5 left-0 h-0.5 w-full origin-left bg-gradient-to-r from-[#047C82] to-[#0F0D3E] transition-transform duration-300 ${
                     pathname === item.href ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
                   }`}></span>
                 </Link>
@@ -104,14 +104,14 @@ function Navigation() {
             <Button
               onClick={handleCallToBook}
               variant="outline"
-              className="border-slate-300 text-slate-700 hover:border-[#06A0A6] hover:text-[#06A0A6] hover:bg-[#06A0A6]/5 px-5 py-2 rounded-lg font-medium transition-smooth shadow-professional hover:shadow-professional-lg text-sm focus-ring"
+              className="border-slate-300 text-slate-700 hover:border-[#047C82] hover:text-[#047C82] hover:bg-[#047C82]/5 px-5 py-2 rounded-lg font-medium transition-smooth shadow-professional hover:shadow-professional-lg text-sm focus-ring"
             >
               <Phone className="h-3.5 w-3.5 mr-2" />
               Call to Book
             </Button>
             <Button
               onClick={handleBookOnline}
-              className="bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#06A0A6] text-white px-5 py-2 rounded-lg font-medium transition-smooth shadow-professional hover:shadow-professional-lg transform hover:scale-105 text-sm focus-ring"
+              className="bg-gradient-to-r from-[#047C82] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#047C82] text-white px-5 py-2 rounded-lg font-medium transition-smooth shadow-professional hover:shadow-professional-lg transform hover:scale-105 text-sm focus-ring"
             >
               Book Online
             </Button>
@@ -120,7 +120,7 @@ function Navigation() {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden flex items-center gap-2 px-3 py-2 rounded-lg text-slate-700 hover:text-[#06A0A6] hover:bg-slate-100 transition-smooth focus-ring"
+            className="md:hidden flex items-center gap-2 px-3 py-2 rounded-lg text-slate-700 hover:text-[#047C82] hover:bg-slate-100 transition-smooth focus-ring"
             aria-label={isMenuOpen ? "Close navigation" : "Open navigation"}
             aria-expanded={isMenuOpen}
           >
@@ -139,7 +139,7 @@ function Navigation() {
                   <div key={item.name} className="space-y-1">
                     <button
                       onClick={() => setIsMoreOpen(!isMoreOpen)}
-                      className="flex items-center justify-between w-full px-4 py-2.5 text-slate-700 hover:text-[#06A0A6] hover:bg-slate-50 font-medium rounded-lg transition-smooth text-sm focus-ring"
+                      className="flex items-center justify-between w-full px-4 py-2.5 text-slate-700 hover:text-[#047C82] hover:bg-slate-50 font-medium rounded-lg transition-smooth text-sm focus-ring"
                     >
                       {item.name}
                       <ChevronDown className={`h-4 w-4 transition-smooth ${isMoreOpen ? "rotate-180" : ""}`} />
@@ -154,8 +154,8 @@ function Navigation() {
                             href={dropdownItem.href}
                             className={`block px-4 py-2.5 rounded-lg transition-smooth text-sm ${
                               pathname === dropdownItem.href
-                                ? 'text-[#06A0A6] bg-[#06A0A6]/5'
-                                : 'text-slate-700 hover:text-[#06A0A6] hover:bg-slate-50'
+                                ? 'text-[#047C82] bg-[#047C82]/5'
+                                : 'text-slate-700 hover:text-[#047C82] hover:bg-slate-50'
                             }`}
                             onClick={() => setIsMenuOpen(false)}
                           >
@@ -171,8 +171,8 @@ function Navigation() {
                     href={item.href}
                     className={`block px-4 py-2.5 font-medium rounded-lg transition-smooth text-sm ${
                       pathname === item.href
-                        ? 'text-[#06A0A6] bg-[#06A0A6]/5'
-                        : 'text-slate-700 hover:text-[#06A0A6] hover:bg-slate-50'
+                        ? 'text-[#047C82] bg-[#047C82]/5'
+                        : 'text-slate-700 hover:text-[#047C82] hover:bg-slate-50'
                     }`}
                     onClick={() => setIsMenuOpen(false)}
                   >
@@ -187,7 +187,7 @@ function Navigation() {
                     setIsMenuOpen(false)
                   }}
                   variant="outline"
-                  className="w-full border-slate-300 text-slate-700 hover:border-[#06A0A6] hover:text-[#06A0A6] hover:bg-[#06A0A6]/5 rounded-lg font-medium transition-smooth shadow-professional text-sm py-2 focus-ring"
+                  className="w-full border-slate-300 text-slate-700 hover:border-[#047C82] hover:text-[#047C82] hover:bg-[#047C82]/5 rounded-lg font-medium transition-smooth shadow-professional text-sm py-2 focus-ring"
                 >
                   <Phone className="h-3.5 w-3.5 mr-2" />
                   Call to Book
@@ -197,7 +197,7 @@ function Navigation() {
                     handleBookOnline()
                     setIsMenuOpen(false)
                   }}
-                  className="w-full bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#06A0A6] text-white rounded-lg font-medium transition-smooth shadow-professional text-sm py-2 focus-ring"
+                  className="w-full bg-gradient-to-r from-[#047C82] to-[#0F0D3E] hover:from-[#0F0D3E] hover:to-[#047C82] text-white rounded-lg font-medium transition-smooth shadow-professional text-sm py-2 focus-ring"
                 >
                   Book Online
                 </Button>

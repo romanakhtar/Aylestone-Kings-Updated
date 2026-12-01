@@ -32,7 +32,7 @@ export default function AboutPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative py-32 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#06A0A6]/20 overflow-hidden">
+      <section className="relative py-32 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#047C82]/20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/taxi-bridge-background.jpg"
@@ -42,29 +42,29 @@ export default function AboutPage() {
             className="object-cover opacity-20"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#06A0A6]/30"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#047C82]/30"></div>
         </div>
         
         {/* Decorative Elements */}
-        <div className="absolute top-0 left-0 w-32 h-32 bg-[#06A0A6]/20 rounded-full blur-3xl"></div>
+        <div className="absolute top-0 left-0 w-32 h-32 bg-[#047C82]/20 rounded-full blur-3xl"></div>
         <div className="absolute bottom-0 right-0 w-40 h-40 bg-[#EF5B6A]/20 rounded-full blur-3xl"></div>
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             {/* Enhanced Badge */}
             <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full text-sm font-medium mb-8 shadow-lg">
-              <Shield className="h-4 w-4 text-[#06A0A6] mr-3 animate-pulse" />
+              <Shield className="h-4 w-4 text-[#047C82] mr-3 animate-pulse" />
               About Aylestone Taxis
             </div>
             
             {/* Enhanced Title */}
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
-              About <span className="text-[#06A0A6] drop-shadow-lg">Aylestone Taxis</span>
+              About <span className="text-[#047C82] drop-shadow-lg">Aylestone Taxis</span>
             </h1>
             
             {/* Enhanced Description */}
             <p className="text-xl md:text-2xl text-white/90 max-w-4xl mx-auto leading-relaxed mb-10 font-light">
-              <span className="text-[#06A0A6] font-semibold">Driving Leicester Forward</span> with reliable,
+              <span className="text-[#047C82] font-semibold">Driving Leicester Forward</span> with reliable,
               professional taxi services since {siteData.company.founded}. We're committed to providing safe, efficient, and
               convenient transportation solutions for our community.
             </p>
@@ -72,13 +72,13 @@ export default function AboutPage() {
             {/* Enhanced CTA Section */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a href="/pricing" className="inline-block">
-                <button className="border-2 border-white bg-white hover:bg-[#E4E4E4] text-[#06A0A6] px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-300 flex items-center gap-3 shadow-xl hover:shadow-2xl hover:scale-105">
+                <button className="border-2 border-white bg-white hover:bg-[#E4E4E4] text-[#047C82] px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-300 flex items-center gap-3 shadow-xl hover:shadow-2xl hover:scale-105">
                   View Airport Pricing
                   <ArrowRight className="h-5 w-5" />
                 </button>
               </a>
               <a href="/travel" className="inline-block">
-                <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-300 hover:bg-white hover:text-[#06A0A6] backdrop-blur-sm">
+                <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-300 hover:bg-white hover:text-[#047C82] backdrop-blur-sm">
                   Travel With Us
                 </button>
               </a>
@@ -87,15 +87,15 @@ export default function AboutPage() {
             {/* Trust Indicators */}
             <div className="mt-16 flex flex-wrap justify-center items-center gap-8 text-white/70">
               <div className="flex items-center gap-2">
-                <Shield className="h-5 w-5 text-[#06A0A6]" />
+                <Shield className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">Licensed & Insured</span>
               </div>
               <div className="flex items-center gap-2">
-                <Clock className="h-5 w-5 text-[#06A0A6]" />
+                <Clock className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">24/7 Service</span>
               </div>
               <div className="flex items-center gap-2">
-                <Award className="h-5 w-5 text-[#06A0A6]" />
+                <Award className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">30+ Years Experience</span>
               </div>
             </div>
@@ -108,7 +108,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Our History
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -126,7 +126,7 @@ export default function AboutPage() {
               </p>
             </div>
             <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#06A0A6]/10 to-[#2E3C44]/10 rounded-2xl"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-[#047C82]/10 to-[#2E3C44]/10 rounded-2xl"></div>
               <Image
                 src="/company-history.jpg"
                 alt="Aylestone Taxis taxi company history - Leicester-based taxi service established in 1995, serving the community for over 30 years"
@@ -147,19 +147,19 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">30+</div>
+              <div className="text-3xl md:text-4xl font-bold text-[#03666B] mb-2">30+</div>
               <div className="text-[#2E3C44]">Years Experience</div>
             </div>
             <div>
-              <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">24/7</div>
+              <div className="text-3xl md:text-4xl font-bold text-[#03666B] mb-2">24/7</div>
               <div className="text-[#2E3C44]">Service Available</div>
             </div>
             <div>
-              <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">1000+</div>
+              <div className="text-3xl md:text-4xl font-bold text-[#03666B] mb-2">1000+</div>
               <div className="text-[#2E3C44]">Happy Customers</div>
             </div>
             <div>
-              <div className="text-3xl md:text-4xl font-bold text-[#06A0A6] mb-2">50+</div>
+              <div className="text-3xl md:text-4xl font-bold text-[#03666B] mb-2">50+</div>
               <div className="text-[#2E3C44]">Independent Licensed Drivers</div>
             </div>
           </div>
@@ -170,7 +170,7 @@ export default function AboutPage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               Our Values
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6">
@@ -184,8 +184,8 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Safety */}
             <div className="text-center group">
-              <div className="bg-[#06A0A6]/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-[#06A0A6]/30">
-                <Shield className="h-10 w-10 text-[#06A0A6]" />
+              <div className="bg-[#047C82]/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-[#047C82]/30">
+                <Shield className="h-10 w-10 text-[#047C82]" />
               </div>
               <h3 className="text-xl font-bold text-[#0F0D3E] mb-4">Safety First</h3>
               <p className="text-[#2E3C44] leading-relaxed">
@@ -230,7 +230,7 @@ export default function AboutPage() {
       <section className="py-20 bg-[#E4E4E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               Our Mission
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-[#2E3C44] mb-6">
@@ -270,14 +270,14 @@ export default function AboutPage() {
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <Check className="h-6 w-6 text-[#06A0A6] mt-1 flex-shrink-0" />
+                <Check className="h-6 w-6 text-[#047C82] mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-semibold text-[#0F0D3E] mb-2">Modern Fleet</h3>
                   <p className="text-[#2E3C44]">Regularly maintained and equipped with the latest technology vehicles.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <Check className="h-6 w-6 text-[#06A0A6] mt-1 flex-shrink-0" />
+                <Check className="h-6 w-6 text-[#047C82] mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-semibold text-[#0F0D3E] mb-2">Professional Drivers</h3>
                   <p className="text-[#2E3C44]">Experienced, courteous drivers who know the area like the back of their hand.</p>
@@ -286,21 +286,21 @@ export default function AboutPage() {
             </div>
             <div className="space-y-4">
               <div className="flex items-start gap-4">
-                <Check className="h-6 w-6 text-[#06A0A6] mt-1 flex-shrink-0" />
+                <Check className="h-6 w-6 text-[#047C82] mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-semibold text-[#0F0D3E] mb-2">24/7 Availability</h3>
                   <p className="text-[#2E3C44]">Round-the-clock service for your convenience, whenever you need us.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <Check className="h-6 w-6 text-[#06A0A6] mt-1 flex-shrink-0" />
+                <Check className="h-6 w-6 text-[#047C82] mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-semibold text-[#0F0D3E] mb-2">Competitive Pricing</h3>
                   <p className="text-[#2E3C44]">Fair, transparent pricing with no hidden fees or surprises.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <Check className="h-6 w-6 text-[#06A0A6] mt-1 flex-shrink-0" />
+                <Check className="h-6 w-6 text-[#047C82] mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-semibold text-[#0F0D3E] mb-2">Local Expertise</h3>
                   <p className="text-[#2E3C44]">Deep knowledge of local routes and traffic patterns for efficient journeys.</p>
@@ -315,7 +315,7 @@ export default function AboutPage() {
       <section className="py-20 bg-[#E4E4E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               Get In Touch
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-[#2E3C44] mb-6">
@@ -332,8 +332,8 @@ export default function AboutPage() {
               <h3 className="text-2xl font-bold text-[#0F0D3E] mb-6">Contact Details</h3>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                  <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <MapPin className="h-6 w-6 text-[#03666B]" />
                   </div>
                   <div>
                     <p className="font-semibold text-[#0F0D3E] mb-1">Address</p>
@@ -345,8 +345,8 @@ export default function AboutPage() {
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Phone className="h-6 w-6 text-[#06A0A6]" />
+                  <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Phone className="h-6 w-6 text-[#03666B]" />
                   </div>
                   <div>
                     <p className="font-semibold text-[#0F0D3E] mb-1">Phone</p>
@@ -354,8 +354,8 @@ export default function AboutPage() {
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <MessageCircle className="h-6 w-6 text-[#06A0A6]" />
+                  <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <MessageCircle className="h-6 w-6 text-[#03666B]" />
                   </div>
                   <div>
                     <p className="font-semibold text-[#0F0D3E] mb-1">WhatsApp</p>
@@ -363,8 +363,8 @@ export default function AboutPage() {
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Mail className="h-6 w-6 text-[#06A0A6]" />
+                  <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Mail className="h-6 w-6 text-[#03666B]" />
                   </div>
                   <div>
                     <p className="font-semibold text-[#0F0D3E] mb-1">Email</p>
@@ -372,8 +372,8 @@ export default function AboutPage() {
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Globe className="h-6 w-6 text-[#06A0A6]" />
+                  <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Globe className="h-6 w-6 text-[#03666B]" />
                   </div>
                   <div>
                     <p className="font-semibold text-[#0F0D3E] mb-1">Book Online</p>
@@ -381,7 +381,7 @@ export default function AboutPage() {
                       href={contactInfo.booking.online} 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="text-[#06A0A6] hover:text-[#0F0D3E] underline"
+                      className="text-[#03666B] hover:text-[#0F0D3E] underline"
                     >
                       Book a taxi online
                     </a>
@@ -416,7 +416,7 @@ export default function AboutPage() {
           {/* CTA Button */}
           <div className="text-center mt-12">
             <a href={contactInfo.booking.online} target="_blank" rel="noopener noreferrer" className="inline-block">
-              <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
+              <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-lg font-semibold text-lg transition-[transform,opacity] duration-200 flex items-center gap-3 mx-auto shadow-lg hover:shadow-xl">
                 Book Your Ride Now
                 <ArrowRight className="h-5 w-5" />
               </button>

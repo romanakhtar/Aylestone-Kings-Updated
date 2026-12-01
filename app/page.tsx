@@ -7,16 +7,16 @@ import { finalizeMetadata } from "@/lib/seo/pageMetadata"
 const canonical = buildCanonical("/")
 
 export const metadata: Metadata = finalizeMetadata({
-  title: "Aylestone Taxis | Leicester Cabs & Airport Transfers",
+  title: "Taxi Leicester | Aylestone Taxis, Local & Airport 24/7",
   description:
-    `Aylestone Taxis has served Leicester since 1995 — local cabs, fixed-fare airport transfers and 24/7 booking by phone, app or WhatsApp. Call ${PHONE_DISPLAY}.`,
+    `Taxi Leicester from Aylestone Taxis, on Aylestone Road since 1995: local journeys, fixed-fare airport transfers and 24/7 booking. Call ${PHONE_DISPLAY}.`,
   alternates: {
     canonical,
   },
   openGraph: {
-    title: "Aylestone Taxis | Leicester Cabs & Airport Transfers",
+    title: "Taxi Leicester | Aylestone Taxis, Local & Airport 24/7",
     description:
-      "Aylestone Taxis has served Leicester since 1995 — local cabs, fixed-fare airport transfers and 24/7 booking by phone, app or WhatsApp.",
+      "Taxi Leicester from Aylestone Taxis, on Aylestone Road since 1995: local journeys, fixed-fare airport transfers and 24/7 booking.",
     url: canonical,
     images: [
       {

@@ -25,7 +25,7 @@ export default function Logo({ className = "", showText = true }: LogoProps) {
       {/* Logo Text */}
       {showText && (
         <div className="flex flex-col">
-          <span className="text-2xl font-bold bg-gradient-to-r from-[#0F0D3E] to-[#06A0A6] bg-clip-text text-transparent group-hover:from-[#06A0A6] group-hover:to-[#0F0D3E] transition-[transform,opacity] duration-300">
+          <span className="text-2xl font-bold bg-gradient-to-r from-[#0F0D3E] to-[#047C82] bg-clip-text text-transparent group-hover:from-[#047C82] group-hover:to-[#0F0D3E] transition-[transform,opacity] duration-300">
             {companyInfo.name}
           </span>
           <span className="text-xs text-slate-500 font-medium tracking-wide">{companyInfo.tagline}</span>

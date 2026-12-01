@@ -65,10 +65,10 @@ export default function MatchDayTaxiLeicesterPage() {
       <FAQSchema faqs={faqs} />
       <main className="pt-24">
         {/* Hero Section */}
-        <section className="py-24 bg-gradient-to-br from-[#06A0A6]/10 via-white to-[#0F0D3E]/10">
+        <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Match Day Taxi Leicester
               </div>
               <h1 className="text-5xl md:text-6xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -89,7 +89,7 @@ export default function MatchDayTaxiLeicesterPage() {
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
+                  <button className="w-full sm:w-auto bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-xl font-semibold transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-3 text-lg">
                     <Calendar className="h-6 w-6" />
                     Book Online
                   </button>
@@ -98,7 +98,7 @@ export default function MatchDayTaxiLeicesterPage() {
                   href={`tel:${MATCH_DAY_PHONE.replace(/\s/g, "")}`}
                   className="w-full sm:w-auto"
                 >
-                  <button className="w-full sm:w-auto border-2 border-[#06A0A6] text-[#06A0A6] px-8 py-4 rounded-xl font-semibold hover:bg-[#06A0A6] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
+                  <button className="w-full sm:w-auto border-2 border-[#047C82] text-[#047C82] px-8 py-4 rounded-xl font-semibold hover:bg-[#047C82] hover:text-white transition-[transform,opacity] duration-200 text-lg flex items-center justify-center gap-3">
                     <Phone className="h-6 w-6" />
                     Call {MATCH_DAY_PHONE}
                   </button>
@@ -123,8 +123,8 @@ export default function MatchDayTaxiLeicesterPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <MapPin className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   King Power Stadium — Leicester City FC
@@ -139,8 +139,8 @@ export default function MatchDayTaxiLeicesterPage() {
               </div>
 
               <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
-                <div className="w-12 h-12 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6]" />
+                <div className="w-12 h-12 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-4">
+                  <MapPin className="h-6 w-6 text-[#047C82]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   Mattioli Woods Welford Road — Leicester Tigers
@@ -216,7 +216,7 @@ export default function MatchDayTaxiLeicesterPage() {
             <div className="max-w-4xl mx-auto bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <MapPin className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                       City Centre to King Power Stadium — from £8
@@ -231,7 +231,7 @@ export default function MatchDayTaxiLeicesterPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <MapPin className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <MapPin className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                       Oadby or Wigston to King Power Stadium — from £15
@@ -246,7 +246,7 @@ export default function MatchDayTaxiLeicesterPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <PoundSterling className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                  <PoundSterling className="h-6 w-6 text-[#047C82] flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">
                       No Surge Pricing on Match Days
@@ -283,7 +283,7 @@ export default function MatchDayTaxiLeicesterPage() {
               ].map(({ icon: Icon, label, detail }) => (
                 <div key={label} className="bg-white p-6 rounded-xl shadow-md border border-gray-100">
                   <div className="flex items-start gap-3">
-                    <Icon className="h-6 w-6 text-[#06A0A6] flex-shrink-0 mt-1" />
+                    <Icon className="h-6 w-6 text-[#03666B] flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="text-lg font-bold text-[#0F0D3E] mb-2">{label}</h3>
                       <p className="text-[#2E3C44]">{detail}</p>
@@ -307,13 +307,13 @@ export default function MatchDayTaxiLeicesterPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/airport-transfers-leicester"
-                className="inline-flex items-center justify-center gap-2 bg-[#06A0A6]/10 text-[#0F0D3E] px-6 py-3 rounded-xl font-semibold hover:bg-[#06A0A6]/20 transition-colors"
+                className="inline-flex items-center justify-center gap-2 bg-[#047C82]/10 text-[#0F0D3E] px-6 py-3 rounded-xl font-semibold hover:bg-[#047C82]/20 transition-colors"
               >
                 Airport Transfers Leicester
               </Link>
               <Link
                 href="/leicester-taxi-company"
-                className="inline-flex items-center justify-center gap-2 bg-[#06A0A6]/10 text-[#0F0D3E] px-6 py-3 rounded-xl font-semibold hover:bg-[#06A0A6]/20 transition-colors"
+                className="inline-flex items-center justify-center gap-2 bg-[#047C82]/10 text-[#0F0D3E] px-6 py-3 rounded-xl font-semibold hover:bg-[#047C82]/20 transition-colors"
               >
                 Leicester Taxi Company
               </Link>
@@ -341,7 +341,7 @@ export default function MatchDayTaxiLeicesterPage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+        <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-6">
               Book Your Match Day Taxi Leicester Today
@@ -357,7 +357,7 @@ export default function MatchDayTaxiLeicesterPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-[#E4E4E4] flex items-center justify-center gap-3">
                   Book Online
                   <Calendar className="h-5 w-5" />
                 </button>
@@ -366,7 +366,7 @@ export default function MatchDayTaxiLeicesterPage() {
                 href={`tel:${MATCH_DAY_PHONE.replace(/\s/g, "")}`}
                 className="w-full sm:w-auto"
               >
-                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
+                <button className="w-full sm:w-auto border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 flex items-center justify-center gap-3">
                   <Phone className="h-5 w-5" />
                   Call {MATCH_DAY_PHONE}
                 </button>

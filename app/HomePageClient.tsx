@@ -83,7 +83,7 @@ export default function HomePageClient() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 About Us
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6 leading-tight">
@@ -94,7 +94,7 @@ export default function HomePageClient() {
               <a href="/about" className="inline-block">
                 <button
                   className={`${
-                    isHalloweenActive ? "halloween-cta-glow" : "bg-[#06A0A6] hover:bg-[#0F0D3E]"
+                    isHalloweenActive ? "halloween-cta-glow" : "bg-[#047C82] hover:bg-[#0F0D3E]"
                   } text-white px-8 py-4 rounded-lg font-semibold  flex items-center gap-3`}
                 >
                   Learn More About Us
@@ -103,7 +103,7 @@ export default function HomePageClient() {
               </a>
             </div>
             <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#06A0A6]/10 to-[#2E3C44]/10 rounded-2xl"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-[#047C82]/10 to-[#2E3C44]/10 rounded-2xl"></div>
               <Image
                 src={siteData.images.trustedTransport}
                 alt="Professional taxi drivers and vehicles representing Aylestone Taxis trusted transport service in Leicester and Midlands"
@@ -120,7 +120,7 @@ export default function HomePageClient() {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="py-16 bg-gray-50 bg-gradient-to-r from-[#06A0A6]/10 to-transparent border-y border-gray-100">
+      <section className="py-16 bg-gray-50 bg-gradient-to-r from-[#047C82]/10 to-transparent border-y border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Trust & Security</h2>
@@ -182,20 +182,20 @@ export default function HomePageClient() {
               <div className="space-y-4 mb-8">
                 {siteData.homepage.forPassengers.features.map((feature, index) => (
                   <div key={index} className="flex items-center gap-3">
-                    <Check className="h-5 w-5 text-[#06A0A6]" />
+                    <Check className="h-5 w-5 text-[#03666B]" />
                     <span className="text-[#2E3C44]">{feature}</span>
                   </div>
                 ))}
               </div>
               <a href="#app-download" className="inline-block">
-                <button className="bg-[#06A0A6] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-lg font-semibold flex items-center gap-3">
+                <button className="bg-[#047C82] hover:bg-[#0F0D3E] text-white px-8 py-4 rounded-lg font-semibold flex items-center gap-3">
                   Download Our App
                   <ArrowRight className="h-5 w-5" />
                 </button>
               </a>
             </div>
             <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#06A0A6]/10 to-[#2E3C44]/10 rounded-2xl"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-[#047C82]/10 to-[#2E3C44]/10 rounded-2xl"></div>
               <Image
                 src="/Professional-in-car.jpg"
                 alt="Passengers enjoying comfortable and professional taxi service with Aylestone Taxis in Leicester"
@@ -222,7 +222,7 @@ export default function HomePageClient() {
           <Link
             href="/drivers"
             className={`${
-              isHalloweenActive ? "halloween-cta-glow" : "bg-[#06A0A6] hover:bg-[#0F0D3E]"
+              isHalloweenActive ? "halloween-cta-glow" : "bg-[#047C82] hover:bg-[#0F0D3E]"
             } inline-flex items-center gap-3 text-white px-8 py-4 rounded-lg font-semibold`}
           >
             Become a driver
@@ -236,7 +236,7 @@ export default function HomePageClient() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-2 lg:order-1 relative">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#06A0A6]/10 to-[#2E3C44]/10 rounded-2xl"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-[#047C82]/10 to-[#2E3C44]/10 rounded-2xl"></div>
               <Image
                 src="/business-leisure.webp"
                 alt="Professional business travel solutions and corporate taxi services by Aylestone Taxis for Leicester businesses"
@@ -256,7 +256,7 @@ export default function HomePageClient() {
               <div className="space-y-4 mb-8">
                 {siteData.homepage.businessTravel.features.map((feature, index) => (
                   <div key={index} className="flex items-center gap-3">
-                    <Check className="h-5 w-5 text-[#06A0A6]" />
+                    <Check className="h-5 w-5 text-[#047C82]" />
                     <span className="text-[#2E3C44]">{feature}</span>
                   </div>
                 ))}
@@ -293,7 +293,7 @@ export default function HomePageClient() {
 
             {/* Right - Content */}
             <div className="order-1 lg:order-2">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
                 Quick Booking
               </div>
               <h2 className="text-4xl md:text-5xl font-bold text-[#2E3C44] mb-6 leading-tight">
@@ -305,7 +305,7 @@ export default function HomePageClient() {
               <div className="space-y-4 mb-8">
                 {siteData.homepage.quickBooking.features.map((feature, index) => (
                   <div key={index} className="flex items-center gap-3">
-                    <Check className="h-5 w-5 text-[#06A0A6]" />
+                    <Check className="h-5 w-5 text-[#047C82]" />
                     <span className="text-[#2E3C44] font-medium">{feature}</span>
                   </div>
                 ))}
@@ -328,7 +328,7 @@ export default function HomePageClient() {
           loading="lazy"
         />
         {/* Gradient Mask - Fades from transparent on right to solid on left */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#06A0A6] via-[#06A0A6]/80 to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#047C82] via-[#047C82]/80 to-transparent"></div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -339,7 +339,7 @@ export default function HomePageClient() {
               </h2>
               <p className="text-xl text-white mb-8 leading-relaxed">{siteData.homepage.executiveFleet.subtitle}</p>
               <a href="/fleet" className="inline-block">
-                <button className="bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold transition-[transform,opacity] duration-200 flex items-center gap-3 hover:bg-[#06A0A6] hover:text-white shadow-lg">
+                <button className="bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold transition-[transform,opacity] duration-200 flex items-center gap-3 hover:bg-[#047C82] hover:text-white shadow-lg">
                   View Executive Fleet
                   <ArrowRight className="h-5 w-5" />
                 </button>
@@ -353,7 +353,7 @@ export default function HomePageClient() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="max-w-4xl mx-auto">
-            <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-6">
               Sustainability
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-[#0F0D3E] mb-6">{siteData.homepage.sustainability.title}</h2>
@@ -387,176 +387,176 @@ export default function HomePageClient() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Link href="/airport-transfers-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Plane className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Plane className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 24/7 Airport Transfers in Leicester
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Reliable airport transfers to all major UK airports. Fixed prices, flight monitoring, and professional service.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/airport-taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Plane className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Plane className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Airport Taxi Leicester
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Compare airports, journey times, and fixed fares — your hub for booking an airport taxi from Leicester to EMA, Birmingham, Heathrow, and more.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Compare &amp; Book
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Car className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Car className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Book a taxi in Leicester: phone, app &amp; WhatsApp
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Our number, WhatsApp and app in one place, plus what to have ready so booking takes under a minute.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 How to book
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/local-taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <MapPin className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <MapPin className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Local Taxi Services Around Aylestone
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Fast, affordable local rides throughout Leicester. Immediate pick-up, competitive prices, and reliable service.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/long-distance-taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Car className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Car className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Long-distance taxi
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 UK-wide journeys with guide prices and fixed agreed fares. Comfortable saloons and MPVs for longer trips.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/corporate-taxi-account-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Briefcase className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Briefcase className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Corporate taxi accounts
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Business travel and staff transport with monthly invoicing, account setup, and dedicated support.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/prom-taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Sparkles className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Sparkles className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Prom taxi Leicester
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Fixed-price prom night transport with group bookings, photo-stop flexibility, and smart vehicles.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/student-taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Users className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Users className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Student taxi Leicester
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 House moves, airport transfers, and group bookings for University of Leicester and DMU students.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/match-day-taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Calendar className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Calendar className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Match day taxi Leicester
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Fixed-price taxis to King Power Stadium and Welford Road with no surge pricing on match days.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/late-night-taxi-leicester" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Clock className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Clock className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Late Night Taxi Leicester
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Fixed fares home from Leicester city centre after a night out — no surge pricing, pre-book or WhatsApp on the night.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
             </Link>
 
             <Link href="/leicester-city-centre-nights-out-taxi" className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-[transform,opacity] group halloween-card">
-              <div className="w-16 h-16 bg-[#06A0A6]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#06A0A6]/30">
-                <Sparkles className="h-8 w-8 text-[#06A0A6]" />
+              <div className="w-16 h-16 bg-[#047C82]/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#047C82]/30">
+                <Sparkles className="h-8 w-8 text-[#03666B]" />
               </div>
-              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#06A0A6]">
+              <h3 className="text-2xl font-bold text-[#0F0D3E] mb-4 group-hover:text-[#03666B]">
                 Club &amp; Night Out Taxis
               </h3>
               <p className="text-[#2E3C44] mb-6">
                 Taxis to the city centre clubs, bars and pubs, with tips on safe pickups and getting home.
               </p>
-              <div className="flex items-center text-[#06A0A6] font-semibold group-hover:gap-2 transition-[transform,opacity]">
+              <div className="flex items-center text-[#03666B] font-semibold group-hover:gap-2 transition-[transform,opacity]">
                 Learn More
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -578,7 +578,7 @@ export default function HomePageClient() {
           {/* Booking */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
             <div className="bg-white rounded-xl p-6 border border-gray-100 halloween-card">
-              <div className="inline-flex items-center px-4 py-2 bg-[#06A0A6]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-4">
+              <div className="inline-flex items-center px-4 py-2 bg-[#047C82]/20 text-[#0F0D3E] rounded-full text-sm font-medium mb-4">
                 {siteData.homepage.seoContent.booking.heading}
               </div>
               <ul className="space-y-2">
@@ -593,7 +593,7 @@ export default function HomePageClient() {
                 <div>WhatsApp: {contactInfo.whatsappDisplay}</div>
                 <div>
                   Book online:{" "}
-                  <a href={contactInfo.booking.online} className="underline text-[#06A0A6]" onClick={onBookNowClick}>
+                  <a href={contactInfo.booking.online} className="underline text-[#047C82]" onClick={onBookNowClick}>
                     Online Booking
                   </a>
                 </div>
@@ -623,7 +623,7 @@ export default function HomePageClient() {
                 <ul className="list-disc ml-5 text-[#2E3C44] space-y-1">
                   {siteData.homepage.seoContent.airports.airportsList.map((a: { name: string; href: string }, idx: number) => (
                     <li key={idx}>
-                      <a href={a.href} className="text-[#06A0A6] underline hover:no-underline">
+                      <a href={a.href} className="inline-block py-0.5 text-[#047C82] underline hover:no-underline">
                         {a.name}
                       </a>
                     </li>
@@ -664,7 +664,7 @@ export default function HomePageClient() {
               <ul className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-2 mt-4">
                 {siteData.homepage.seoContent.areas.links.map((loc: { name: string; href: string }, idx: number) => (
                   <li key={idx}>
-                    <a href={loc.href} className="text-[#06A0A6] hover:text-[#0F0D3E] flex items-center gap-1.5">
+                    <a href={loc.href} className="text-[#047C82] hover:text-[#0F0D3E] flex items-center gap-1.5">
                       <ArrowRight className="h-3 w-3 flex-shrink-0" />
                       <span>{loc.name}</span>
                     </a>
@@ -712,7 +712,7 @@ export default function HomePageClient() {
             ? "bg-gradient-to-r from-[#FF7B00] to-[#111111]"
             : isValentineActive
               ? "bg-gradient-to-r from-[#EF5B6A] to-[#0F0D3E]"
-              : "bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E]"
+              : "bg-gradient-to-r from-[#047C82] to-[#0F0D3E]"
         } text-white`}
       >
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -734,7 +734,7 @@ export default function HomePageClient() {
                     ? "bg-white text-[#FF7B00] hover:bg-[#E4E4E4]"
                     : isValentineActive
                       ? "bg-white text-[#EF5B6A] hover:bg-[#E4E4E4]"
-                      : "bg-white text-[#06A0A6] hover:bg-[#E4E4E4]"
+                      : "bg-white text-[#047C82] hover:bg-[#E4E4E4]"
                 } px-8 py-4 rounded-lg font-semibold  flex items-center gap-3 shadow-lg hover:shadow-xl`}
               >
                 {isHalloweenActive ? "Book Your Ride 🎃" : "Get in touch"}
@@ -744,7 +744,7 @@ export default function HomePageClient() {
             <a href="#app-download" className="inline-block">
               <button
                 className={`border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl ${
-                  isValentineActive ? "hover:text-[#EF5B6A]" : "hover:text-[#06A0A6]"
+                  isValentineActive ? "hover:text-[#EF5B6A]" : "hover:text-[#047C82]"
                 }`}
               >
                 Download our app

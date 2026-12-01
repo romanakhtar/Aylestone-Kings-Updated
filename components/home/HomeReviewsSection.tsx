@@ -57,7 +57,7 @@ export default function HomeReviewsSection() {
                   <div className="max-w-2xl mx-auto">
                     <div className="bg-cyan-500/20 backdrop-blur-md p-6 md:p-8 rounded-2xl shadow-xl border border-cyan-500/30 halloween-card halloween-card-neutral transform transition-transform duration-300 hover:scale-105">
                       <div className="flex justify-center mb-4">
-                        <div className="w-12 h-12 bg-gradient-to-br from-[#06A0A6] to-[#0F0D3E] rounded-full flex items-center justify-center">
+                        <div className="w-12 h-12 bg-gradient-to-br from-[#047C82] to-[#0F0D3E] rounded-full flex items-center justify-center">
                           <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
                           </svg>
@@ -66,7 +66,7 @@ export default function HomeReviewsSection() {
 
                       <div className="flex justify-center gap-1 mb-4">
                         {[...Array(5)].map((_, i) => (
-                          <Star key={i} className="h-5 w-5 fill-[#06A0A6] text-[#06A0A6]" />
+                          <Star key={i} className="h-5 w-5 fill-[#047C82] text-[#03666B]" />
                         ))}
                       </div>
 
@@ -75,8 +75,8 @@ export default function HomeReviewsSection() {
                       </p>
 
                       <div className="flex flex-col items-center text-center">
-                        <div className="w-12 h-12 bg-gradient-to-br from-[#06A0A6]/20 to-[#0F0D3E]/20 rounded-full flex items-center justify-center mb-3">
-                          <span className="text-[#06A0A6] font-bold text-lg">
+                        <div className="w-12 h-12 bg-gradient-to-br from-[#047C82]/20 to-[#0F0D3E]/20 rounded-full flex items-center justify-center mb-3">
+                          <span className="text-[#03666B] font-bold text-lg">
                             {review.author
                               .split(" ")
                               .map((n) => n[0])
@@ -84,7 +84,7 @@ export default function HomeReviewsSection() {
                           </span>
                         </div>
                         <h4 className="font-bold text-[#0F0D3E] text-base">{review.author}</h4>
-                        <p className="text-xs text-[#0F0D3E] bg-[#06A0A6]/20 px-3 py-1 rounded-full">{review.type}</p>
+                        <p className="text-xs text-[#0F0D3E] bg-[#047C82]/20 px-3 py-1 rounded-full">{review.type}</p>
                       </div>
                     </div>
                   </div>
@@ -109,16 +109,23 @@ export default function HomeReviewsSection() {
             <ChevronRight className="w-6 h-6 text-[#0F0D3E]" />
           </button>
 
-          <div className="flex justify-center mt-8 gap-3">
+          {/* Each button is a 24px tap area (WCAG 2.5.8) around the same 12px dot; gap-0 keeps the old 24px dot spacing. */}
+          <div className="flex justify-center mt-8">
             {reviews.map((_, index) => (
               <button
                 key={index}
                 onClick={() => goToSlide(index)}
-                className={`w-3 h-3 rounded-full origin-center transition-transform duration-200 ${
-                  index === currentSlide ? "bg-[#06A0A6] scale-x-[2.67]" : "bg-gray-300 scale-x-100 hover:opacity-80"
-                }`}
+                className="group w-6 h-6 flex items-center justify-center"
                 aria-label={`Go to review ${index + 1}`}
-              />
+                aria-current={index === currentSlide ? "true" : undefined}
+              >
+                <span
+                  aria-hidden="true"
+                  className={`block w-3 h-3 rounded-full origin-center transition-transform duration-200 ${
+                    index === currentSlide ? "bg-[#047C82] scale-x-[2.67]" : "bg-gray-300 scale-x-100 group-hover:opacity-80"
+                  }`}
+                />
+              </button>
             ))}
           </div>
 
@@ -126,7 +133,7 @@ export default function HomeReviewsSection() {
             <button
               onClick={() => setIsAutoPlaying(!isAutoPlaying)}
               className={`px-4 py-2 rounded-full text-sm font-medium ${
-                isAutoPlaying ? "bg-[#06A0A6] text-white" : "bg-gray-200 text-gray-700 hover:opacity-90"
+                isAutoPlaying ? "bg-[#047C82] text-white" : "bg-gray-200 text-gray-700 hover:opacity-90"
               }`}
             >
               {isAutoPlaying ? "Pause" : "Play"} Auto-scroll

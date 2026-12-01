@@ -19,7 +19,7 @@ export function LoadingSpinner({
   }
 
   const colorClasses = {
-    primary: 'text-[#06A0A6]',
+    primary: 'text-[#047C82]',
     secondary: 'text-[#0F0D3E]',
     white: 'text-white'
   }

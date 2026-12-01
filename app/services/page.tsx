@@ -128,7 +128,7 @@ export default function ServicesPage() {
         pageUrl={buildCanonical("/services")}
       />
       {/* Hero Section */}
-      <section className="relative py-32 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#06A0A6]/20 overflow-hidden">
+      <section className="relative py-32 bg-gradient-to-br from-[#0F0D3E] via-[#2E3C44] to-[#047C82]/20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/taxi-bridge-background.jpg"
@@ -138,17 +138,17 @@ export default function ServicesPage() {
             className="object-cover opacity-20"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#06A0A6]/30"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0F0D3E]/90 via-[#0F0D3E]/80 to-[#047C82]/30"></div>
         </div>
         
         {/* Decorative Elements */}
-        <div className="absolute top-0 left-0 w-32 h-32 bg-[#06A0A6]/20 rounded-full blur-3xl"></div>
+        <div className="absolute top-0 left-0 w-32 h-32 bg-[#047C82]/20 rounded-full blur-3xl"></div>
         <div className="absolute bottom-0 right-0 w-40 h-40 bg-[#EF5B6A]/20 rounded-full blur-3xl"></div>
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full text-sm font-medium mb-8 shadow-lg">
-              <Car className="h-4 w-4 text-[#06A0A6] mr-3" />
+              <Car className="h-4 w-4 text-[#047C82] mr-3" />
               Our Services
             </div>
             
@@ -164,15 +164,15 @@ export default function ServicesPage() {
             {/* Trust Indicators */}
             <div className="mt-16 flex flex-wrap justify-center items-center gap-8 text-white/70">
               <div className="flex items-center gap-2">
-                <Shield className="h-5 w-5 text-[#06A0A6]" />
+                <Shield className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">Licensed & Insured</span>
               </div>
               <div className="flex items-center gap-2">
-                <Clock className="h-5 w-5 text-[#06A0A6]" />
+                <Clock className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">24/7 Service</span>
               </div>
               <div className="flex items-center gap-2">
-                <Phone className="h-5 w-5 text-[#06A0A6]" />
+                <Phone className="h-5 w-5 text-[#047C82]" />
                 <span className="text-sm">Fixed Pricing</span>
               </div>
             </div>
@@ -192,8 +192,8 @@ export default function ServicesPage() {
                   key={index}
                   className="bg-white p-8 rounded-2xl border border-gray-200 shadow-lg hover:shadow-xl transition-[transform,opacity] duration-300 hover:-translate-y-1"
                 >
-                  <div className="w-16 h-16 bg-[#06A0A6]/10 rounded-xl flex items-center justify-center mb-6">
-                    <IconComponent className="h-8 w-8 text-[#06A0A6]" />
+                  <div className="w-16 h-16 bg-[#047C82]/10 rounded-xl flex items-center justify-center mb-6">
+                    <IconComponent className="h-8 w-8 text-[#047C82]" />
                   </div>
                   <h2 className="text-2xl font-bold text-[#0F0D3E] mb-4">
                     {service.name}
@@ -207,14 +207,14 @@ export default function ServicesPage() {
                         href={contactInfo.booking.online}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-2 bg-[#06A0A6] text-white px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-[#0F0D3E]"
+                        className="inline-flex items-center justify-center gap-2 bg-[#047C82] text-white px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-[#0F0D3E]"
                       >
                         Book Online
                         <ArrowRight className="h-4 w-4" />
                       </a>
                       <a 
                         href={`tel:${contactInfo.phoneTel}`}
-                        className="inline-flex items-center justify-center gap-2 border-2 border-[#06A0A6] text-[#06A0A6] px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-[#06A0A6] hover:text-white"
+                        className="inline-flex items-center justify-center gap-2 border-2 border-[#047C82] text-[#047C82] px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-[#047C82] hover:text-white"
                       >
                         <Phone className="h-4 w-4" />
                         Call
@@ -238,7 +238,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Additional Links Section */}
-      <section className="py-16 bg-gray-50 bg-gradient-to-r from-[#06A0A6]/10 to-transparent border-y border-gray-100">
+      <section className="py-16 bg-gray-50 bg-gradient-to-r from-[#047C82]/10 to-transparent border-y border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-[#0F0D3E] mb-4">
@@ -254,7 +254,7 @@ export default function ServicesPage() {
               href="/fleet"
               className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg border border-gray-200 transition-[transform,opacity] duration-300 hover:-translate-y-1"
             >
-              <Car className="h-10 w-10 text-[#06A0A6] mb-4" />
+              <Car className="h-10 w-10 text-[#047C82] mb-4" />
               <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">Our Fleet</h3>
               <p className="text-gray-600 text-sm">View our range of vehicles from saloons to MPVs</p>
             </Link>
@@ -263,7 +263,7 @@ export default function ServicesPage() {
               href="/pricing"
               className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg border border-gray-200 transition-[transform,opacity] duration-300 hover:-translate-y-1"
             >
-              <Plane className="h-10 w-10 text-[#06A0A6] mb-4" />
+              <Plane className="h-10 w-10 text-[#047C82] mb-4" />
               <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">Airport Pricing</h3>
               <p className="text-gray-600 text-sm">Fixed prices for airport transfers to all major UK airports</p>
             </Link>
@@ -272,7 +272,7 @@ export default function ServicesPage() {
               href="/corporate-taxi-account-leicester"
               className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg border border-gray-200 transition-[transform,opacity] duration-300 hover:-translate-y-1"
             >
-              <Briefcase className="h-10 w-10 text-[#06A0A6] mb-4" />
+              <Briefcase className="h-10 w-10 text-[#047C82] mb-4" />
               <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">Corporate accounts</h3>
               <p className="text-gray-600 text-sm">Monthly invoicing, staff travel, and B2B taxi accounts in Leicester</p>
             </Link>
@@ -281,7 +281,7 @@ export default function ServicesPage() {
               href="/contact"
               className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg border border-gray-200 transition-[transform,opacity] duration-300 hover:-translate-y-1"
             >
-              <Phone className="h-10 w-10 text-[#06A0A6] mb-4" />
+              <Phone className="h-10 w-10 text-[#047C82] mb-4" />
               <h3 className="text-xl font-bold text-[#0F0D3E] mb-2">Contact Us</h3>
               <p className="text-gray-600 text-sm">Get in touch for bookings, inquiries, or support</p>
             </Link>
@@ -290,7 +290,7 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-[#06A0A6] to-[#0F0D3E] text-white">
+      <section className="py-20 bg-gradient-to-r from-[#047C82] to-[#0F0D3E] text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
             Ready to Book Your Journey?
@@ -305,7 +305,7 @@ export default function ServicesPage() {
               rel="noopener noreferrer"
               className="inline-block"
             >
-              <button className="bg-white text-[#06A0A6] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 flex items-center gap-3 shadow-lg hover:shadow-xl">
+              <button className="bg-white text-[#047C82] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 flex items-center gap-3 shadow-lg hover:shadow-xl">
                 Book Online Now
                 <ArrowRight className="h-5 w-5" />
               </button>
@@ -314,7 +314,7 @@ export default function ServicesPage() {
               href={`tel:${contactInfo.phoneTel}`}
               className="inline-block"
             >
-              <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#06A0A6] transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center gap-3">
+              <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#047C82] transition-[transform,opacity] duration-200 shadow-lg hover:shadow-xl flex items-center gap-3">
                 <Phone className="h-5 w-5" />
                 Call {contactInfo.phone}
               </button>
