@@ -146,9 +146,9 @@ const areaMeta: Record<string, { title: string; description: string }> = {
   },
   // 13. Braunstone
   braunstone: {
-    title: "Taxis in Braunstone — Fixed Fares, Airport Transfers | 24/7",
+    title: "Taxi Braunstone | Braunstone Park & Rowley Fields 24/7",
     description:
-      `Taxi in Braunstone, Leicester: fixed fares, airport transfers, school runs and local journeys. Licensed drivers 24/7 — call ${PHONE_DISPLAY}.`,
+      `Taxi Braunstone for Braunstone Park, Rowley Fields and Braunstone Lane. City centre about £8–10, fixed fares, licensed drivers 24/7. Call ${PHONE_DISPLAY}.`,
   },
   // 14. Thurmaston
   thurmaston: {
@@ -166,7 +166,13 @@ const areaMeta: Record<string, { title: string; description: string }> = {
   birstall: {
     title: "Birstall Taxi | Watermead, Park & Ride and Leicester Runs",
     description:
-      `Birstall taxis for Watermead, the Park & Ride and trips into Leicester, about 20 minutes via the A6. Fixed fares, no surge, 24/7. Call ${PHONE_DISPLAY}.`,
+      `Birstall taxis for Watermead, the Park & Ride and Leicester: city centre about £10–12 via the A6. Fixed fares, no surge, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  // Anstey (new, December 2026)
+  anstey: {
+    title: "Taxi Anstey | Village Taxis & Bradgate Park Runs 24/7",
+    description:
+      `Taxi Anstey: city centre about £10–12, Bradgate Park drop-offs and Glenfield Hospital runs. Fixed fares, licensed drivers 24/7. Call ${PHONE_DISPLAY}.`,
   },
   // 17. Glenfield
   glenfield: {
@@ -182,9 +188,9 @@ const areaMeta: Record<string, { title: string; description: string }> = {
   },
   // 19. Narborough
   narborough: {
-    title: "Taxis in Narborough — Fixed Fares, Airport Transfers | 24/7",
+    title: "Taxi Narborough | Station, Village & Airport Runs 24/7",
     description:
-      `Taxi in Narborough: fixed fares from £8 to the city centre, EMA from £22, station pickups and school runs 24/7. Call ${PHONE_DISPLAY}.`,
+      `Taxi Narborough: city centre about £12–15, East Midlands Airport about £15–18, station pickups 24/7. Fixed fares, licensed drivers. Call ${PHONE_DISPLAY}.`,
   },
   // 20. Enderby
   enderby: {
@@ -354,15 +360,15 @@ const areaMeta: Record<string, { title: string; description: string }> = {
   },
   // 46. Asda Fosse Park
   "asda-fosse-park": {
-    title: "Taxi to Fosse Park & Asda | Fixed Fares 24/7",
+    title: "Asda Fosse Park Taxi | Superstore Pickups & Drop-Offs",
     description:
-      "Book a taxi to Asda Fosse Park Leicester — fixed fares, no surge, quick pickups. Call or book online now.",
+      `Taxi to Asda Fosse Park on Narborough Road South: drop-off, help with your shopping and a fixed-fare ride home, 24/7. Call ${PHONE_DISPLAY}.`,
   },
   // 47. South Wigston Station
   "south-wigston-station": {
     title: "South Wigston Station Taxi | Pre-Book Train Pickups",
     description:
-      `Taxi to or from South Wigston Station. Fixed fares, pickups timed to your train, rides across Wigston & Leicester. Call ${PHONE_DISPLAY} or book online.`,
+      `Taxi from South Wigston station on Kenilworth Road for arrivals, departures and missed connections, 24/7. Fixed fares, call ${PHONE_DISPLAY}.`,
   },
   // 48. Tesco Narborough Road
   "tesco-narborough-road": {
@@ -374,13 +380,79 @@ const areaMeta: Record<string, { title: string; description: string }> = {
   "narborough-station": {
     title: "Narborough Station Taxi | Pre-Book Train Pickups",
     description:
-      `Taxi to or from Narborough Station. Fixed fares, pickups timed to your train, onward rides to Leicester or EMA. Call ${PHONE_DISPLAY} or book online.`,
+      `Taxi from Narborough station at any hour: hourly trains mean a missed connection can be a long wait. Pre-book your pickup, fixed fares. Call ${PHONE_DISPLAY}.`,
   },
   // 50. De Montfort Hall
   "de-montfort-hall": {
-    title: "Taxi to De Montfort Hall | Concerts & Events 24/7",
+    title: "De Montfort Hall Taxi | Concerts & Graduations 24/7",
     description:
-      `Taxi to De Montfort Hall for concerts, graduations and shows. Fixed fares and pre-booked pickups home after the event. Call ${PHONE_DISPLAY} or book online.`,
+      `Taxi to De Montfort Hall on Granville Road for concerts, comedy and graduations. Pre-book your ride home after the show, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  // December 2026: the 17 former noindex pages get their own titles
+  "aldi-aylestone-road": {
+    title: "Aldi Aylestone Road Taxi | Weekly Shop Pickups 24/7",
+    description:
+      `Taxi to and from Aldi, 577 Aylestone Road: drop-offs, help with your shopping and a ride home from the checkout. Fixed fares 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "athena-city-rooms": {
+    title: "Athena Leicester Taxi | Weddings, Parties & Events",
+    description:
+      `Taxis to Athena on Queen Street for weddings, parties, Christmas dos and events. Group cars and pre-booked rides home, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "grove-park": {
+    title: "Grove Park Enderby Taxi | Business Park Travel 24/7",
+    description:
+      `Taxis for Grove Park business park at M1 junction 21: staff commutes, visitor pickups from the station and corporate accounts. Call ${PHONE_DISPLAY}.`,
+  },
+  "haymarket-shopping-centre": {
+    title: "Haymarket Shopping Centre Taxi | Clock Tower Pickups",
+    description:
+      `Taxi to and from the Haymarket Shopping Centre by the Clock Tower: shopping trips, bus station connections and rides home, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "highcross-leicester": {
+    title: "Highcross Leicester Taxi | Shopping, Dining & Cinema",
+    description:
+      `Taxi to Highcross Leicester for shopping, restaurants and the cinema. Drop-offs, pickups with your bags and late rides home, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "iceland-city-centre": {
+    title: "Iceland Leicester City Centre Taxi | Belgrave Gate",
+    description:
+      `Taxi home from Iceland at 12-14 Belgrave Gate in the Haymarket centre. Message us from the checkout, fixed fares 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "king-power-stadium": {
+    title: "King Power Stadium Taxi | Leicester City Matchdays",
+    description:
+      `Taxi to the King Power Stadium on Filbert Way for Leicester City matches and concerts. Pre-book your ride home, group cars, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "king-richard-iii-visitor-centre": {
+    title: "King Richard III Visitor Centre Taxi | St Martins",
+    description:
+      `Taxi to the King Richard III Visitor Centre beside Leicester Cathedral. Station pickups, group bookings and city-centre trips, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "leicester-racecourse": {
+    title: "Leicester Racecourse Taxi | Race Days in Oadby",
+    description:
+      `Taxi to Leicester Racecourse in Oadby for race days and events. Group people carriers and pre-booked rides home after the last race. Call ${PHONE_DISPLAY}.`,
+  },
+  "m-and-s-foodhall-city-centre": {
+    title: "M&S Leicester Taxi | Nearest Food Hall at Fosse Park",
+    description:
+      `The M&S city-centre store closed in 2024; the nearest M&S is at Fosse Park. Taxi there and back with help with your shopping. Call ${PHONE_DISPLAY}.`,
+  },
+  "meridian-business-park": {
+    title: "Meridian Business Park Taxi | M1 J21 Business Travel",
+    description:
+      `Taxis for Meridian Business Park at M1 junction 21: commutes, visitor pickups, airport runs and corporate accounts, 24/7. Call ${PHONE_DISPLAY}.`,
+  },
+  "morningside-arena": {
+    title: "Mattioli Arena Taxi | Leicester Riders & Events",
+    description:
+      `Taxi to the Mattioli Arena (formerly Morningside Arena) on Memory Lane for Leicester Riders games and events. Pre-book rides home. Call ${PHONE_DISPLAY}.`,
+  },
+  "welford-road-stadium": {
+    title: "Welford Road Stadium Taxi | Leicester Tigers Matchdays",
+    description:
+      `Taxi to Mattioli Woods Welford Road for Leicester Tigers matches and events. Pre-book your ride home, group cars, fixed fares. Call ${PHONE_DISPLAY}.`,
   },
 }
 
@@ -402,13 +474,15 @@ const AREA_CUSTOM_H1: Record<string, string> = {
   stoneygate: "Taxis in Stoneygate, Leicester",
   thurmaston: "Taxis in Thurmaston, Leicester",
   highfields: "Taxis in Highfields, Leicester",
-  braunstone: "Taxis in Braunstone, Leicester",
+  braunstone: "Taxi Braunstone — Braunstone Park & Rowley Fields",
+  anstey: "Taxi Anstey — Village Taxis & Bradgate Park",
+  birstall: "Taxi Birstall — Watermead, Park & Ride & the A6",
   evington: "Taxi Evington — Victoria Park & City Centre",
   glenfield: "Taxis in Glenfield, Leicester",
   loughborough: "Taxis in Loughborough, Leicestershire",
   blaby: "Taxi Blaby — Village, Retail Park & Grove Park",
   wigston: "Taxi Wigston — South Wigston & City Runs",
-  narborough: "Taxis in Narborough, Leicestershire",
+  narborough: "Taxi Narborough — Village, Station & Airport Runs",
   enderby: "Taxis in Enderby, Leicestershire",
   "leicester-city-centre": "Taxi Leicester City Centre – Aylestone Taxis",
   hamilton: "Hamilton Taxi Leicester — Taxis in Hamilton",
@@ -450,6 +524,18 @@ const AREA_BLOG_CALLOUTS: Record<
   string,
   { href: string; title: string; teaser: string }
 > = {
+  "fosse-park": {
+    href: "/blog/boxing-day-january-sales-taxi-leicester-fosse-park-highcross",
+    title: "Boxing Day and January sales taxi guide",
+    teaser:
+      "Heading to the sales? Drop-offs, pickups with your bags and booking tips are in our",
+  },
+  "leicester-railway-station": {
+    href: "/blog/taxi-to-leicester-railway-station-arrivals-departures-regular-bookings",
+    title: "Taxi to Leicester Railway Station: arrivals, departures and regular bookings",
+    teaser:
+      "Commuting by train, or catching an early departure? How early to leave, typical fares and standing bookings are in our guide,",
+  },
   "leicester-royal-infirmary": {
     href: "/blog/taxi-to-leicester-royal-infirmary-everything-you-need-to-know",
     title: "Taxi to Leicester Royal Infirmary — Everything You Need to Know",
@@ -702,33 +788,6 @@ const priorityAreaSeoContent: Record<string, PriorityAreaSeoContent> = {
       },
     ],
   },
-  braunstone: {
-    bodyParagraphs: [
-      "Braunstone is a west Leicester neighbourhood with a strong community identity and practical road links that make getting around straightforward. Braunstone Park sits at the heart of the ward, Braunstone Town extends the residential catchment just beyond the city boundary, Fosse Shopping Park is a few minutes away for retail and leisure trips, and Braunstone Gate provides a direct route into the city centre. Aylestone Taxis has served Braunstone since 1995, and most of our bookings here come from two groups: families who need dependable school runs, shopping trips, and weekend outings, and working commuters who rely on a fixed-price taxi to get to shifts, warehouses, and city-centre jobs without the cost or hassle of parking.",
-      "Families in Braunstone use taxis for the everyday journeys that matter — the school run on a wet morning, a Saturday trip to Fosse Shopping Park with bags of shopping, or a lift to a relative's house across Leicester. We arrange standing school-run bookings with consistent pickup times and, where possible, the same DBS-checked driver each day so children and parents know who to expect. All drivers are licensed by Leicester City Council, and our vehicles are clean and comfortable for family travel. Pre-booking a return pickup from Fosse Park after a long shop means you are not wrestling with bags on a bus.",
-      "Working commuters in Braunstone value straightforward pricing above everything else. Many residents travel into Leicester city centre for retail, hospitality, and warehouse shifts, or head south-west towards Narborough and the M69 corridor for logistics and manufacturing work. A standing morning pickup to the city centre or a regular night-shift collection means you are not gambling on bus timetables or paying for city-centre parking. We quote fixed prices on agreed routes, so your weekly commute cost is predictable — no surge pricing, no meter ticking up in traffic once the job is booked.",
-      "Braunstone's west-side position also makes it one of Leicester's better-connected areas for airport travel. East Midlands Airport is typically around 20 minutes via the M1, and Birmingham Airport is around 45 minutes on a clear run — shorter than many other Leicester suburbs because of quick ring-road and motorway access. Pre-book a fixed-fare airport transfer and travel with family and luggage without worrying about the final bill. We cover all major UK airports from Braunstone with flight monitoring available on request.",
-      "Typical journey times from Braunstone: Leicester city centre around 10–12 minutes in normal traffic via Narborough Road or the ring road, East Midlands Airport roughly 20 minutes, and Birmingham Airport around 45 minutes. Example fares for Braunstone to Leicester city centre and Braunstone to East Midlands Airport are shown below — your exact quote is confirmed at booking based on pickup point, vehicle size, and time of travel.",
-      "Braunstone sits close to Narborough, Glen Parva, and Aylestone, and we cover the whole west Leicester area without boundary surcharges. Core services include 24/7 local taxis, school-run standing bookings, shopping trips to Fosse Shopping Park and other retail destinations, airport transfers to all major UK airports, and hospital appointments. For detailed airport route guidance — terminal drop-offs, flight-timing advice, and fixed-fare booking — see our airport transfers service. Whether you are a parent on the school run, a commuter heading to a shift, or a family catching an early flight, Aylestone Taxis gives Braunstone a taxi service built on fixed fares, licensed drivers, and genuine round-the-clock availability.",
-    ],
-    faqs: [
-      {
-        question: "How much is a taxi from Braunstone to Leicester city centre?",
-        answer:
-          "A taxi from Braunstone to Leicester city centre typically starts from £6 depending on your exact pickup and drop-off points. Journey time is around 10–12 minutes in normal traffic via Narborough Road or the ring road. You will receive a fixed quote before you confirm.",
-      },
-      {
-        question: "Do you offer airport transfers from Braunstone?",
-        answer:
-          "Yes. We provide fixed-price airport transfers from Braunstone to East Midlands, Birmingham, Heathrow, and all major UK airports. East Midlands Airport is around 20 minutes and fares start from £25. Pre-book for the best availability, especially for early-morning flights.",
-      },
-      {
-        question: "Can I book a school run taxi from Braunstone?",
-        answer:
-          `Yes. We set up regular school runs from Braunstone with consistent pickup times and, where possible, the same DBS-checked driver each morning. Call ${PHONE_DISPLAY} or book online to arrange a standing school-run booking.`,
-      },
-    ],
-  },
   blaby: {
     bodyParagraphs: [
       "Need a taxi in Blaby for the village, the retail park or Grove Park? Blaby sits south of Leicester on the A426, with Blaby village around the high street and church, the retail park a short hop along the same corridor, and Grove Park used for office and warehouse runs towards Enderby. Blaby taxis are booked for that mix of local streets and the commute into town — not as a generic south Leicester pickup, but as a named village with its own roads and meeting points.",
@@ -758,33 +817,6 @@ const priorityAreaSeoContent: Record<string, PriorityAreaSeoContent> = {
         question: "Do you run airport transfers from Blaby?",
         answer:
           "Yes. East Midlands Airport is around 20 minutes from Blaby on a clear run, and we also cover Birmingham, Heathrow, Gatwick, Stansted, Luton and Manchester. The fare is fixed when you book, and we cover early-morning departures 24/7.",
-      },
-    ],
-  },
-  narborough: {
-    bodyParagraphs: [
-      "Narborough is one of south-west Leicestershire's busiest commuter villages — a growing community where new housing, village character, and strong transport links meet everyday travel needs. Narborough Road runs through the heart of the area connecting residential streets to Leicester and the M69 corridor, Narborough Train Station provides direct rail services to Leicester and Nuneaton, Narborough Park offers green space for families and dog walkers, and Leicester Forest East sits just minutes away for passengers who live or work across the wider south-west fringe. Aylestone Taxis has served this corridor since 1995, and our Narborough passengers are typically commuters who need reliable station connections and families who want dependable school runs and airport days without surge pricing.",
-      "Commuters book us for the journeys that train timetables cannot always cover. Early-morning starts before the first service, late finishes when connections are thin, and door-to-door runs with luggage to Leicester city centre or Leicester Railway Station are all common requests from Narborough. Pre-book with your train arrival time and we will meet you at Narborough Train Station, or call when you step off the platform and we will dispatch the nearest available driver. We quote fixed prices on agreed routes, so your weekly commute cost stays predictable — no app surge on rainy evenings or match days.",
-      "Families in Narborough rely on taxis for school runs, weekend outings, and the practical trips that buses make awkward — the wet-morning dash to school, a lift to after-school clubs in Leicester, or a Saturday visit to Narborough Park followed by shopping in town. We arrange standing school-run bookings with consistent pickup times and, where possible, the same DBS-checked driver each morning so parents and children know who to expect. All drivers are licensed by Leicester City Council, and vehicles are clean and comfortable for family travel.",
-      "Narborough's position close to the M1 and M69 junctions makes it one of the quickest Leicester-area starting points for airport travel. East Midlands Airport is especially convenient — many Narborough passengers reach the terminal in around ten minutes on a clear run, making a pre-booked fixed-fare transfer far simpler than long-stay parking or multiple bus connections. Birmingham Airport is also popular from Narborough, with a typical drive of around 45 minutes via the M69 and M42 when traffic is light.",
-      "Typical journey times from Narborough: Leicester city centre around 15 minutes in normal traffic via Narborough Road and the A5460, East Midlands Airport roughly 10 minutes via the M1 corridor, and Birmingham Airport around 45 minutes on a clear run. Example fares for Narborough to Leicester city centre and Narborough to East Midlands Airport are shown below — your exact quote is confirmed at booking based on pickup point, vehicle size, and time of travel.",
-      "Core services from Narborough include 24/7 availability with no night surcharge, fixed prices confirmed before you travel, DBS-checked licensed drivers, airport transfers to all major UK airports, train station pickups at Narborough Train Station, and school-run standing bookings. Narborough sits close to Blaby, Enderby, and Braunstone, and we cover the whole south Leicestershire area without boundary surcharges. For detailed airport route guidance — terminal drop-offs, flight-timing advice, and fixed-fare booking — see our airport transfers service. Whether you are a commuter catching the first train, a parent on the school run, or a family heading to an early EMA flight, Aylestone Taxis gives Narborough a taxi service built on fixed fares, licensed drivers, and genuine round-the-clock availability.",
-    ],
-    faqs: [
-      {
-        question: "How much is a taxi from Narborough to East Midlands Airport?",
-        answer:
-          "A taxi from Narborough to East Midlands Airport (EMA) typically starts from £22 depending on your exact pickup point and vehicle type. Journey time is around 10 minutes in normal traffic — one of the shortest airport runs from the Leicester area. You will receive a fixed quote before you confirm, with flight monitoring available on request.",
-      },
-      {
-        question: "Do you pick up from Narborough train station?",
-        answer:
-          "Yes. We provide pickups and drop-offs at Narborough Train Station throughout the day and night — especially for early-morning services, late-night arrivals, and connections that do not fit the timetable. Pre-book with your train time or call when you arrive and we will dispatch the nearest available driver.",
-      },
-      {
-        question: "Can I book a regular school run from Narborough?",
-        answer:
-          `Yes. We set up regular school runs from Narborough with consistent pickup times and, where possible, the same DBS-checked driver each morning. Call ${PHONE_DISPLAY} or book online to arrange a standing school-run booking.`,
       },
     ],
   },
@@ -1094,30 +1126,6 @@ const priorityAreaSeoContent: Record<string, PriorityAreaSeoContent> = {
         question: "Can I book a taxi from Thurmaston Shopping Centre?",
         answer:
           `Yes. We regularly pick up and drop off at Thurmaston Shopping Centre and the surrounding retail park — ideal when you have shopping bags or want a pre-booked return after your trip. Call ${PHONE_DISPLAY} or book online.`,
-      },
-    ],
-  },
-  birstall: {
-    bodyParagraphs: [
-      "Birstall is one of the strongest commuter suburbs north of Leicester, known for Watermead, shopping access, and convenient routes onto the A6 corridor. Taxi demand here is constant across local family trips, city commuting, and outbound airport travel. Aylestone Taxis serves Birstall with practical coverage that prioritises reliable pickup times and clear communication, especially during school traffic and peak shopping periods when short delays can quickly multiply.",
-      "A taxi from Birstall to Leicester city centre normally takes about 20 minutes via the A6, with traffic around key junctions occasionally extending this. East Midlands Airport is usually the nearest major airport from Birstall, at around 35 to 40 minutes using A6 and M1 links. Typical fares from Birstall to EMA are approximately GBP 48 to GBP 60, and we confirm pricing before dispatch so there is no confusion at the end of the trip.",
-      "Common destination landmarks include Watermead Country Park and Birstall Park and Ride, both of which generate regular daytime and evening bookings. We also handle frequent pickups around local retail parks and onward journeys to Leicester stations and hospital sites. If a pickup point is busy or unclear, we agree a precise meeting location in advance to keep boarding efficient and reduce waiting time.",
-      "Many Birstall customers combine quick local rides with occasional long-distance journeys, so flexibility is essential. We handle one-way and return bookings, multi-stop family trips, and scheduled weekly runs for work or education. Rather than a generic one-size process, we tailor route and timing guidance to the purpose of your journey, whether that is a routine commute or a time-critical airport departure.",
-      "Aylestone Taxis works well in Birstall because our drivers and dispatch team already manage high volumes on north Leicester approaches. We know where delays tend to build, where pickups are easiest, and how to keep service consistent when traffic conditions shift. Passengers benefit from licensed professionals, straightforward booking support, and a service standard focused on reliability over marketing noise.",
-      "For airport-specific planning, use /airport-transfers-leicester to compare routes and options. To review fare expectations before booking, visit /pricing. This gives Birstall travellers clearer cost and timing visibility before they travel.",
-    ],
-    faqs: [
-      {
-        question: "How quickly can I get from Birstall to Leicester City Centre by taxi?",
-        answer: "Most journeys are around 15 to 25 minutes, depending on A6 traffic and final drop-off location.",
-      },
-      {
-        question: "Do you pick up near Watermead Country Park?",
-        answer: "Yes, we cover pickups around Watermead and surrounding roads throughout the week.",
-      },
-      {
-        question: "Can I book a fixed-time transfer from Birstall to BHX?",
-        answer: "Yes, pre-booked timed transfers are available for Birmingham Airport and other major terminals.",
       },
     ],
   },
@@ -3476,13 +3484,13 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   </p>
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Example journey times from Braunstone</h3>
                   <ul className="list-disc pl-5 text-gray-700 space-y-1 mb-4">
-                    <li>Braunstone → Leicester city centre: around 10–12 minutes in normal traffic</li>
+                    <li>Braunstone → Leicester city centre: around 10–15 minutes in normal traffic</li>
                     <li>Braunstone → East Midlands Airport (EMA): around 20 minutes</li>
                     <li>Braunstone → Birmingham Airport (BHX): around 45 minutes</li>
                   </ul>
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Example fares from Braunstone</h3>
                   <ul className="list-disc pl-5 text-gray-700 space-y-1 mb-4">
-                    <li>Braunstone → Leicester city centre: from £6</li>
+                    <li>Braunstone → Leicester city centre: about £8–10</li>
                     <li>Braunstone → East Midlands Airport: from £25</li>
                   </ul>
                   <p className="text-sm text-gray-600 mb-4">
@@ -3735,7 +3743,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                     Taxis in Narborough — journey times, fares &amp; services
                   </h2>
                   <p className="text-gray-700 mb-4">
-                    Narborough Road, Narborough Train Station, Narborough Park, and neighbouring Leicester Forest East
+                    Narborough station, the village centre, Littlethorpe and the A5460 Narborough Road
                     are all within easy reach — making Narborough popular with commuters and families. We also cover{" "}
                     <Link href="/taxis-in/blaby" className="text-[#047C82] hover:underline underline-offset-2">
                       Blaby
@@ -3744,14 +3752,14 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                   </p>
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Example journey times from Narborough</h3>
                   <ul className="list-disc pl-5 text-gray-700 space-y-1 mb-4">
-                    <li>Narborough → Leicester city centre: around 15 minutes in normal traffic</li>
-                    <li>Narborough → East Midlands Airport (EMA): around 10 minutes</li>
+                    <li>Narborough → Leicester city centre: around 15–20 minutes in normal traffic</li>
+                    <li>Narborough → East Midlands Airport (EMA): around 25 minutes via the M1</li>
                     <li>Narborough → Birmingham Airport (BHX): around 45 minutes</li>
                   </ul>
                   <h3 className="text-xl font-semibold text-gray-900 mb-2">Example fares from Narborough</h3>
                   <ul className="list-disc pl-5 text-gray-700 space-y-1 mb-4">
-                    <li>Narborough → Leicester city centre: from £8</li>
-                    <li>Narborough → East Midlands Airport: from £22</li>
+                    <li>Narborough → Leicester city centre: about £12–15</li>
+                    <li>Narborough → East Midlands Airport: about £15–18</li>
                   </ul>
                   <p className="text-sm text-gray-600 mb-4">
                     Times and fares are approximate and depend on traffic, pickup point, and vehicle type. You will

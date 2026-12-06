@@ -96,7 +96,7 @@ export default function AirportTransfersLeicesterPage() {
         pageUrl={buildCanonical("/airport-transfers-leicester")}
       />
       <FAQSchema faqs={faqs} />
-      <main className="pt-24">
+      <div className="pt-24">
         {/* Hero Section */}
         <section className="py-24 bg-gradient-to-br from-[#047C82]/10 via-white to-[#0F0D3E]/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -188,17 +188,22 @@ export default function AirportTransfersLeicesterPage() {
                 <h3 className="text-xl font-bold text-[#0F0D3E] mb-3">
                   All Major UK Airports Covered
                 </h3>
+                {/* <ul> must not sit inside <p>: the browser splits the paragraph, React's hydration fails
+                    and the page head's JSON-LD was duplicated (Search Console "multiple aggregate ratings"). */}
                 <p className="text-[#2E3C44]">
                   Airport journeys arranged through Aylestone Taxis with licensed drivers covering all major UK airports:
-                  <li> East Midlands Airport</li>
-                  <li> Birmingham Airport</li>
-                  <li> Heathrow Airport</li>
-                  <li> Gatwick Airport</li>
-                  <li> Stansted Airport</li>
-                  <li> Luton Airport</li>
-                  <li> Manchester Airport</li>
-                  Enjoy fixed prices for complete peace of mind when booking
-                  your Leicester airport taxi.
+                </p>
+                <ul className="text-[#2E3C44] list-disc pl-5 my-2 space-y-0.5">
+                  <li>East Midlands Airport</li>
+                  <li>Birmingham Airport</li>
+                  <li>Heathrow Airport</li>
+                  <li>Gatwick Airport</li>
+                  <li>Stansted Airport</li>
+                  <li>Luton Airport</li>
+                  <li>Manchester Airport</li>
+                </ul>
+                <p className="text-[#2E3C44]">
+                  Enjoy fixed prices for complete peace of mind when booking your Leicester airport taxi.
                 </p>
               </div>
 
@@ -535,7 +540,7 @@ export default function AirportTransfersLeicesterPage() {
           </div>
         </section>
 
-      </main>
+      </div>
     </div>
   )
 }

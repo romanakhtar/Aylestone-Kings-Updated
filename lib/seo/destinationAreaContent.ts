@@ -541,7 +541,7 @@ export const destinationAreaContent: Record<string, DestinationAreaContent> = {
   "leicester-railway-station": {
     bodyParagraphs: [
       "Leicester railway station is on London Road (LE2 0QB), at the south-east edge of the city centre. It is served by East Midlands Railway on the Midland Main Line and by CrossCountry, so the journeys we run to and from it range from daily commutes to people arriving in Leicester for the first time with luggage.",
-      "The taxi rank is at the station front on London Road, and there is a short-stay pick-up and drop-off area in the car park with step-free access to the concourse. If you have booked us for a collection, tell us which of those you will be waiting at, and give us your train time — if it is running late, message us and we will adjust.",
+      "The taxi rank at the station front on London Road is for hackney carriages, and private hire cars like ours cannot wait there. We collect pre-booked passengers from the short-stay pick-up and drop-off area in the car park, which has step-free access to the concourse. Give us your train time when you book, and if it is running late, message us and we will adjust.",
       "Pre-booking makes most sense for early-morning departures, late-evening arrivals and anyone travelling with heavy cases, children or a wheelchair. You know the fare before you travel, and you are not relying on the rank having a car at the moment your train gets in.",
       `From the station we run across the city and county — home to Aylestone, Oadby, Wigston and Clarendon Park, out to the business parks, or straight on to the airports. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
     ],
@@ -549,7 +549,7 @@ export const destinationAreaContent: Record<string, DestinationAreaContent> = {
       {
         question: "Where do I meet a pre-booked taxi at Leicester station?",
         answer:
-          "Tell us when you book whether you will be at the front of the station on London Road or the short-stay pick-up area in the car park, which has step-free access. The driver will meet you at the point you choose.",
+          "At the short-stay pick-up and drop-off area in the station car park, which has step-free access. The rank at the front on London Road is for hackney carriages, so private hire cars cannot wait there.",
       },
       {
         question: "My train is delayed — what happens to my booking?",
@@ -1010,6 +1010,391 @@ export const destinationAreaContent: Record<string, DestinationAreaContent> = {
         question: "Can a family travel together to the mosque?",
         answer: "Yes. Tell us how many of you are travelling and we will send an MPV if a saloon would be too small.",
       },
+    ],
+  },
+  /* ------------------------------------------------------------------ */
+  /* December 2026 brief, Block B. Replaces the older template copy for  */
+  /* narborough, braunstone and birstall; anstey is a new page.          */
+  /* Fares are the figures given by the business in the December brief. */
+  /* Facts checked: Narborough (Wikipedia/Blaby DC — 6 miles SW, station  */
+  /* in village centre, hourly to Leicester, M1 east of village, council */
+  /* based there); Braunstone (Leicester City Council park history,      */
+  /* Winstanley House = former Braunstone Hall, Braunstone Park &        */
+  /* Rowley Fields ward); Anstey (Historic England / Charnwood BC        */
+  /* packhorse bridge Grade II*, King William's Bridge 1696, Bradgate    */
+  /* Park); Birstall (Leicestershire Country Parks — Watermead, Birstall */
+  /* Meadows via Meadow Lane).                                           */
+  /* ------------------------------------------------------------------ */
+  narborough: {
+    bodyParagraphs: [
+      "Narborough is a large village about six miles south-west of Leicester, in Blaby district, and Blaby District Council itself is based here. The village sits beside the River Soar with Littlethorpe just to the south and the M1 running along its eastern edge, so a Narborough taxi is as likely to be heading for the motorway as for the city. Most runs into Leicester follow the A5460 Narborough Road past Fosse Park and in through Westcotes, which takes around 15 to 20 minutes in normal traffic.",
+      "Narborough station is right in the middle of the village, on the line between Leicester and Birmingham, with an hourly service and a journey of about ten minutes into Leicester. The train is quick, but it is not always the easy option: early starts before the first service, late returns when the next train is a long wait, or a trip with suitcases and children are when people book a taxi instead. We pick up and drop off at the station at any hour, so give us your train time and we will be there.",
+      "As a guide, a taxi from Narborough to Leicester city centre costs about £12 to £15, depending on the exact street and the time of day. East Midlands Airport is around 25 minutes away via the M1, at about £15 to £18 for a standard car, and Birmingham Airport is roughly 45 minutes via the M69 and M42. Whatever the journey, the fare is fixed and agreed when you book, so it does not change in traffic or late at night.",
+      `We cover Littlethorpe, Enderby, Cosby, Huncote and Blaby on the same service, and regular journeys such as the commute, the school run or a weekly appointment can be held as a standing booking rather than rebooked each time. Every driver is licensed and DBS-checked. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      {
+        question: "How much is a taxi from Narborough to Leicester city centre?",
+        answer:
+          "About £12 to £15, depending on your pickup street and the time of day. The journey usually takes 15 to 20 minutes via the A5460 Narborough Road, and the fare is fixed when you book.",
+      },
+      {
+        question: "How much is a taxi from Narborough to East Midlands Airport?",
+        answer:
+          "About £15 to £18 for a standard car, and around 25 minutes via the M1. Larger vehicles for families or extra luggage are quoted when you book, and the fare is fixed before you travel.",
+      },
+      {
+        question: "Do you pick up from Narborough station?",
+        answer:
+          "Yes, at any time of day or night. Give us your train time when you book, and message us on WhatsApp if your train is running late so we can move the pickup.",
+      },
+      {
+        question: "Do you cover Littlethorpe and Enderby?",
+        answer:
+          "Yes. Littlethorpe, Enderby, Cosby, Huncote and Blaby are all covered on the same service as Narborough.",
+      },
+    ],
+  },
+
+  braunstone: {
+    bodyParagraphs: [
+      "Braunstone is on the western side of Leicester, about three miles from the city centre, and takes in Braunstone Park, Rowley Fields and Braunstone Frith, which together make up the Braunstone Park & Rowley Fields ward. It is a different place from Braunstone Town, the separate town just over the city boundary that includes Thorpe Astley, so when you book it helps to give us your street rather than just \"Braunstone\". If you are on the Braunstone Town side, our Braunstone Town page covers that area.",
+      "Braunstone Lane runs through the middle of the area from the Narborough Road end out towards Leicester Forest East, and Hinckley Road (the A47) runs along the northern edge beside Braunstone Park. Those two roads carry most of our Braunstone journeys: into the city centre in around 10 to 15 minutes in normal traffic, out to Fosse Park for shopping, or west towards the M1 and M69.",
+      "Braunstone Park is one of the city's largest parks, and Winstanley House, the former Braunstone Hall, now a hotel and events venue, stands inside it. Guests travelling to and from weddings, parties and functions there can book a car to the door; tell us which entrance you will use. We also run to homes, schools and shops right across the estate, and to Leicester's hospitals for appointments and visiting.",
+      `As a guide, a taxi from Braunstone to Leicester city centre costs about £8 to £10, depending on the exact street and the time of day, and the fare is fixed when you book. School runs, shift work and regular appointments can be set up as standing bookings, and we run to the airports 24/7. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      {
+        question: "How much is a taxi from Braunstone to Leicester city centre?",
+        answer:
+          "About £8 to £10, depending on your pickup street and the time of day. The journey usually takes 10 to 15 minutes, and the fare is fixed when you book.",
+      },
+      {
+        question: "Is Braunstone the same as Braunstone Town?",
+        answer:
+          "No. Braunstone, around Braunstone Park and Rowley Fields, is part of Leicester; Braunstone Town is a separate town in Blaby district that includes Thorpe Astley. We cover both, so just give us your street when you book.",
+      },
+      {
+        question: "Can you pick up from Winstanley House in Braunstone Park?",
+        answer:
+          "Yes. Tell us the event time and which entrance you will be at, and book the return at the same time if you know when the function ends.",
+      },
+      {
+        question: "Can I set up a regular school run or work pickup from Braunstone?",
+        answer:
+          "Yes. Give us the days and times and we will hold them as a standing booking, so you are not rebooking every week.",
+      },
+    ],
+  },
+
+  anstey: {
+    bodyParagraphs: [
+      "Anstey is a large village in Charnwood, about five miles north-west of Leicester city centre. Rothley Brook and the A46 separate it from the city, and most journeys into Leicester run down Anstey Lane past Beaumont Leys, which usually takes around 15 to 20 minutes in normal traffic. Groby, Glenfield, Cropston and Thurcaston are all close by, so a lot of Anstey journeys are short local hops as well as trips into town.",
+      "The village has some history you can still see. The packhorse bridge on Leicester Road at The Leys is Grade II* listed and once carried the old road from Leicester, and King William's Bridge, built in 1696, is a short walk away off Cropston Road. Both make a good meeting point if a driver is collecting you from a walk.",
+      "Bradgate Park lies just north-west of the village, between Newtown Linford and Cropston, and it is one of the main reasons visitors book a taxi to this side of Leicester. We drop walkers and families at the park and collect them again at the end of the day. The park has more than one entrance, so tell us which gate you will be at.",
+      `As a guide, a taxi from Anstey to Leicester city centre costs about £10 to £12, and the fare is fixed when you book. Glenfield Hospital, Beaumont Leys shopping centre and Leicester railway station are all short runs from the village, and we cover airport transfers 24/7. School runs, shift work and weekly appointments can be held as standing bookings, so you are not rebooking the same journey every week. Every driver is licensed and DBS-checked. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      {
+        question: "How much is a taxi from Anstey to Leicester city centre?",
+        answer:
+          "About £10 to £12, depending on your pickup street and the time of day. The journey usually takes 15 to 20 minutes via Anstey Lane, and the fare is fixed when you book.",
+      },
+      {
+        question: "Can you take us to Bradgate Park and pick us up later?",
+        answer:
+          "Yes. Tell us which entrance you are going to and roughly when you will finish, or message us on WhatsApp when you are ready and we will send the next available car.",
+      },
+      {
+        question: "Can you take me from Anstey to Glenfield Hospital?",
+        answer:
+          "Yes. Glenfield Hospital is a short run from Anstey. Give us the department or entrance when you book so the driver goes to the right door.",
+      },
+      {
+        question: "Do you cover Cropston and Thurcaston as well?",
+        answer: "Yes. Cropston, Thurcaston, Groby and Glenfield are all covered on the same service as Anstey.",
+      },
+    ],
+  },
+
+  birstall: {
+    bodyParagraphs: [
+      "Birstall is a village on the northern edge of Leicester, about four miles from the city centre, between the A6 and the River Soar. Most journeys into town run down the A6 Loughborough Road, which usually takes 15 to 20 minutes in normal traffic and longer at rush hour, while Wanlip Lane heads north towards Wanlip and the A46. Thurmaston, Syston, Rothley and Thurcaston are all close by.",
+      "Watermead Country Park runs along the river on Birstall's eastern side, and Birstall Meadows, a local nature reserve that forms part of Watermead, can be reached from the end of Meadow Lane. Walkers and families often book a drop-off at one end of the park and a pickup from another, so tell us which car park or lane you will be at and the driver will meet you there.",
+      "Birstall Park & Ride on the A6 is a regular pickup and drop-off point, especially for people who park there and need a car for the last part of a journey. From Birstall we also run to Leicester railway station, the city's hospitals and the airports, and East Midlands Airport is the closest of those. Pre-book early flights and you will know the fare before you travel.",
+      `As a guide, a taxi from Birstall to Leicester city centre costs about £10 to £12, depending on the exact street and the time of day, and the fare is fixed when you book. School runs, commutes and weekly appointments can be held as standing bookings. Every driver is licensed and DBS-checked. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      {
+        question: "How much is a taxi from Birstall to Leicester city centre?",
+        answer:
+          "About £10 to £12, depending on your pickup street and the time of day. The journey usually takes 15 to 20 minutes via the A6, and the fare is fixed when you book.",
+      },
+      {
+        question: "Can you pick us up from Watermead Country Park?",
+        answer:
+          "Yes. Tell us which car park or lane you will be at, for example the end of Meadow Lane for Birstall Meadows, and the driver will meet you there.",
+      },
+      {
+        question: "Do you pick up from Birstall Park & Ride?",
+        answer: "Yes. The Park & Ride on the A6 is a regular pickup and drop-off point. Give us a time when you book.",
+      },
+      {
+        question: "Can I book a regular taxi from Birstall?",
+        answer:
+          "Yes. Give us the days and times, whether it is a commute, a school run or a weekly appointment, and we will hold them as a standing booking.",
+      },
+    ],
+  },
+  /* ------------------------------------------------------------------ */
+  /* December 2026: the 17 pages that were noindexed in November get    */
+  /* their own researched copy and go back into the index. Facts        */
+  /* checked against: store/venue listings and food-hygiene records     */
+  /* (Aldi 577 Aylestone Rd LE2 8TD; Asda Narborough Rd South LE3 2LL;  */
+  /* Iceland 12-14 Belgrave Gate LE1 3GP), Wikipedia/Historic England   */
+  /* (Athena = 1938 Odeon, Grade II; De Montfort Hall 1913; Haymarket   */
+  /* 1973; Highcross 2008 from The Shires 1991; King Power 2002, LE2    */
+  /* 7FL; Welford Road 1892, Aylestone Rd LE2 7TR), kriii.com (4A St    */
+  /* Martins LE1 5DB, opened 2014), leicesterarena.co.uk (12 Memory     */
+  /* Lane LE1 3UL), Leicester Racecourse (Leicester Rd, Oadby LE2 4AL), */
+  /* CrossCountry/EMR (South Wigston: Kenilworth Rd LE18 4XU), M&S      */
+  /* city store closure Aug 2024 (BBC/ITV). No fares or journey times.  */
+  /* ------------------------------------------------------------------ */
+  "aldi-aylestone-road": {
+    bodyParagraphs: [
+      "The Aldi on Aylestone Road is at number 577 (Adelaide Works, LE2 8TD), on the main road out of the city towards Aylestone village. It is close to our own office further along Aylestone Road, so it is one of the quickest supermarket pickups we do.",
+      "A weekly shop is the usual reason to book. Aldi's car park is busy at peak times and a full trolley does not go far on a bus, so many customers book a drop-off, shop at their own pace, and message us from the checkout for the ride home.",
+      "Tell us roughly how many bags you expect. A saloon is fine for a normal shop; for a big stock-up or something bulky from the middle aisle, ask for an estate or a people carrier. Drivers help with loading at both ends.",
+      `We cover the whole of Aylestone, Knighton, Clarendon Park, Saffron Lane and Eyres Monsell around the store. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where is the Aldi on Aylestone Road?", answer: "At 577 Aylestone Road, Leicester LE2 8TD, on the main road between the city and Aylestone village." },
+      { question: "Can I message you from the checkout for my ride home?", answer: "Yes. WhatsApp us when you are at the till and we will send the next available car, or book a set return time when you book the drop-off." },
+      { question: "Will a taxi take a big weekly shop?", answer: "Yes. Tell us how much you are buying and we will send an estate or people carrier if a saloon would be tight." },
+    ],
+  },
+
+  "asda-fosse-park": {
+    bodyParagraphs: [
+      "The Asda superstore at Fosse Park is on Narborough Road South (LE3 2LL), near the junction with Fosse Park Avenue, on the edge of the Fosse Shopping Park site beside junction 21 of the M1. It is a separate stop from the main run of shops at Fosse Park, so tell us it is Asda you want rather than just \"Fosse Park\".",
+      "Big shops are the main reason to book. Asda has its own large car park, but on weekends and in the run-up to Christmas the roads around Fosse Park slow right down, and a drop-off saves the queue in and out.",
+      "For the ride home, book a set time or message us from the checkout. Give the driver the entrance you will come out of, and if you have a lot of bags or anything bulky, ask for an estate or a people carrier when you book.",
+      `We pick up across Braunstone Town, Thorpe Astley, Enderby, Narborough and the west of the city. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Is Asda Fosse Park the same pickup as Fosse Shopping Park?", answer: "It is on the same site but has its own car park and entrance on Narborough Road South. Tell us it is Asda so the driver comes to the right place." },
+      { question: "Can you take my shopping home from Asda Fosse Park?", answer: "Yes. Drivers help load and unload, and we can send a larger car for a big shop." },
+      { question: "Do you pick up from Asda late in the evening?", answer: "Yes. We run 24 hours a day, so a late shop is covered like any other." },
+    ],
+  },
+
+  "athena-city-rooms": {
+    bodyParagraphs: [
+      "Athena is on Queen Street in Leicester's Cultural Quarter, in the former Odeon cinema that opened in 1938. The building is Grade II listed, and since its restoration in the 2000s it has been a venue for weddings, parties, conferences, Christmas parties and live events.",
+      "Most of our Athena bookings are for events, which means a lot of people arriving at the same time and leaving at the same time. Book the ride home when you book the ride there, and give us the finish time on your ticket or invitation.",
+      "For larger groups, a people carrier or a couple of cars keeps everyone together. Agree a pickup point a short walk from the main doors so the driver can stop safely when the event lets out.",
+      `Curve and the rest of the Cultural Quarter are a few minutes' walk away, and we cover pickups across the city centre and every part of Leicester. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      { question: "Where is Athena in Leicester?", answer: "On Queen Street in the Cultural Quarter, in the former Odeon cinema building, a few minutes' walk from Curve." },
+      { question: "Can you take a wedding or party group to Athena?", answer: "Yes. Tell us how many guests are travelling and we will send a people carrier or several cars so the group arrives together." },
+      { question: "Can I book my ride home from an event at Athena?", answer: "Yes, and on busy nights we recommend it. Give us the finish time when you book, or message us on WhatsApp when you are ready to leave." },
+    ],
+  },
+
+  "de-montfort-hall": {
+    bodyParagraphs: [
+      "De Montfort Hall is on Granville Road, right beside Victoria Park, and has been Leicester's main concert hall since it opened in 1913. It is Grade II listed, holds around 2,200 people and hosts concerts, comedy, pantomime and university graduations.",
+      "A sold-out show means 2,000-plus people leaving in the same few minutes, and Granville Road and the roads around Victoria Park fill up quickly. Book your ride home when you book the ride there, and agree a pickup point a short walk from the front entrance.",
+      "Graduation days are some of our busiest at the hall. Families often travel in a group with grandparents, so ask for a people carrier if you need one, and allow extra time for photos in Victoria Park afterwards.",
+      `The University of Leicester, Clarendon Park, Stoneygate and the city centre are all close by. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where should I meet my taxi after a show at De Montfort Hall?", answer: "Agree a point a short walk from the front entrance on Granville Road when you book. It is easier for the driver than the main doors when the hall empties." },
+      { question: "Can you take our family to a graduation at De Montfort Hall?", answer: "Yes. Tell us how many are travelling and we will send a people carrier if needed. Book the return for after the ceremony and photos." },
+      { question: "Do you pick up late after concerts?", answer: "Yes. We run 24 hours a day, so a late finish is no problem." },
+    ],
+  },
+
+  "grove-park": {
+    bodyParagraphs: [
+      "Grove Park is a business park at junction 21 of the M1, in Enderby, next to Fosse Retail Park, the Grove Farm Triangle and Meridian Business Park. It is a mix of offices and units, including serviced offices on Penman Way, with most addresses under LE19 1SA or LE19 1SY.",
+      "Our Grove Park work is mostly commuting and business travel: staff getting to work from across Leicester, visitors arriving from Leicester railway station, and people heading to East Midlands or Birmingham Airport for meetings. Give us the building name and unit number, because the park has several roads.",
+      "Regular journeys can be set up as standing bookings, and businesses can put staff and visitor travel on a corporate account with monthly invoicing and a reference for each journey.",
+      `We also pick up from the shops at Fosse Park and the Grove Triangle on the same trip. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      { question: "Where is Grove Park?", answer: "At junction 21 of the M1 in Enderby, beside Fosse Retail Park, the Grove Farm Triangle and Meridian Business Park." },
+      { question: "Can my company book taxis for staff at Grove Park on account?", answer: "Yes. A corporate account puts staff and visitor journeys on one monthly invoice, with a booking reference for each trip." },
+      { question: "Can you collect a visitor from Leicester station for a meeting at Grove Park?", answer: "Yes. Give us the train time and the building name and the driver will take them straight to the door." },
+    ],
+  },
+
+  "haymarket-shopping-centre": {
+    bodyParagraphs: [
+      "The Haymarket Shopping Centre sits right beside the Clock Tower in the middle of Leicester. It opened in 1973, one of the first shopping centres of its kind in the country, and Leicester City Council bought it in 2021. The main bus station, Haymarket Bus Station on Charles Street, is just behind it.",
+      "Because it is at the busiest point in the city centre, pickups right outside are not always practical. Tell us which entrance you will use, Humberstone Gate or the Clock Tower side, or agree a nearby street where the driver can stop.",
+      "People book us here for shopping trips with bags, for getting home after a day in town, and for onward trips from the bus station to parts of Leicester the buses do not reach easily.",
+      `Highcross, the Lanes and the rest of the city centre are a short walk away, and we cover every part of Leicester from here. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      { question: "Where can a taxi pick me up at the Haymarket Shopping Centre?", answer: "Tell us which entrance you will be at, Humberstone Gate or the Clock Tower side, or agree a nearby street when you book." },
+      { question: "Is the Haymarket Shopping Centre near the bus station?", answer: "Yes. Haymarket Bus Station is on Charles Street, just behind the centre." },
+      { question: "Can you take my shopping home from the city centre?", answer: "Yes. Drivers help with bags, and we can send a larger car if you need one." },
+    ],
+  },
+
+  "highcross-leicester": {
+    bodyParagraphs: [
+      "Highcross is Leicester's largest shopping centre, off High Street in the city centre. It began as The Shires in 1991 and reopened as Highcross in September 2008 after a major extension, with more than 120 shops, restaurants and a cinema.",
+      "With car parks busy on weekends and during the sales, a taxi drop-off is often the quickest way in. When you are ready to leave, tell us which entrance you will use, or agree a side street nearby where the driver can stop.",
+      "Evenings are busy too: people come for the restaurants and the cinema, then need a lift home. Book the return when you book the drop-off, or message us on WhatsApp when you are ready to go.",
+      `The Haymarket, the Lanes and the Cultural Quarter are all a short walk away, and we cover every part of Leicester. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where does a taxi pick up at Highcross?", answer: "Tell us which entrance you will be at when you book, or agree a nearby side street that is easier for the driver to reach." },
+      { question: "Can you collect me after a film or a meal at Highcross?", answer: "Yes. Book the return when you book the drop-off, or message us on WhatsApp when you are ready to leave." },
+      { question: "Do you run on sale days and over Christmas?", answer: "Yes. We run 24 hours a day, every day. On the busiest days, pre-booking is the best way to make sure of a car." },
+    ],
+  },
+
+  "iceland-city-centre": {
+    bodyParagraphs: [
+      "The Iceland store in the city centre is at 12-14 Belgrave Gate (LE1 3GP), inside the Haymarket Shopping Centre and close to Haymarket Bus Station.",
+      "Frozen food does not wait well on a bus, so a lot of Iceland customers book a taxi for the ride home, especially after a big shop. Message us from the checkout and we will send the next available car, or book a set time.",
+      "Because the store is inside the shopping centre, tell us which entrance you will come out of, Belgrave Gate or the centre's other entrances, so the driver meets you in the right place.",
+      `We cover Belgrave, Highfields, St Matthews and the rest of the city from here. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where is Iceland in Leicester city centre?", answer: "At 12-14 Belgrave Gate, LE1 3GP, inside the Haymarket Shopping Centre." },
+      { question: "Can I book a taxi home with my frozen shopping?", answer: "Yes. Message us from the checkout and we will send the next available car, or book a set return time." },
+      { question: "Where should the driver meet me?", answer: "Tell us which entrance of the Haymarket centre you will come out of, so the driver comes straight to you." },
+    ],
+  },
+
+  "king-power-stadium": {
+    bodyParagraphs: [
+      "The King Power Stadium on Filbert Way (LE2 7FL) has been home to Leicester City since it opened in 2002, when it was called the Walkers Stadium. It holds around 32,000 people and sits in the Freemen's Wharf area just off Aylestone Road, the same road as our office.",
+      "On matchdays the roads around the ground are packed before kick-off and again at the final whistle, and access near the stadium can be restricted. Pre-book, and agree a pickup point a short walk away from the crowds rather than right outside.",
+      "For the ride home, book a time a little after the final whistle, or message us on WhatsApp when you are on your way out. Groups can share a people carrier and split the fare.",
+      `Concerts and events at the stadium work the same way. We cover every part of Leicester and Leicestershire. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where should I meet my taxi after a match at the King Power Stadium?", answer: "Agree a point a short walk from the ground when you book. It is quicker than waiting right outside while the crowds leave." },
+      { question: "Can a group share a taxi to the King Power Stadium?", answer: "Yes. A people carrier takes up to eight, and you can split one fixed fare." },
+      { question: "Do you run taxis for concerts at the King Power Stadium?", answer: "Yes. Book the return when you book the drop-off, or message us on WhatsApp when the event ends." },
+    ],
+  },
+
+  "king-richard-iii-visitor-centre": {
+    bodyParagraphs: [
+      "The King Richard III Visitor Centre is at 4A St Martins (LE1 5DB), next to Leicester Cathedral, on the site of the medieval Greyfriars friary where Richard III's remains were found in 2012. It opened in July 2014 and tells the story of his life, death and rediscovery.",
+      "Most visitors combine the centre with the Cathedral, where Richard III was reburied in 2015, and the old streets around St Martins and the Guildhall. The streets right outside are narrow, so we usually drop off and collect at a nearby point a short walk away.",
+      "It is a popular trip for visiting family, school groups and tourists arriving by train. We can meet you at Leicester railway station, take you to the centre, and collect you afterwards for the next stop or the journey home.",
+      `Jewry Wall, the Cathedral, the Guildhall and the Lanes are all within walking distance. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where is the King Richard III Visitor Centre?", answer: "At 4A St Martins, Leicester LE1 5DB, next to Leicester Cathedral in the city centre." },
+      { question: "Can you take us from Leicester station to the visitor centre?", answer: "Yes. Give us your train time and we will meet you at the station and drop you as close to the centre as the streets allow." },
+      { question: "Can a school or tour group book transport?", answer: "Yes. Tell us how many are travelling and we will send people carriers or several cars." },
+    ],
+  },
+
+  "leicester-racecourse": {
+    bodyParagraphs: [
+      "Leicester Racecourse is on Leicester Road in Oadby (LE2 4AL), about three miles south of the city centre. It holds both flat and jump racing through the year, and its conference suites are used for events, exhibitions and parties.",
+      "Race days are when a pre-booked taxi matters most. Everyone leaves after the last race, the car parks empty at once and the main road outside gets busy. Book your ride home when you book the ride there, and agree a pickup point with the driver.",
+      "Many racegoers travel in groups and like to have a drink, so a people carrier with one fixed fare is a simple way to get everyone there and back. For evening events and parties, give us the finish time on your invitation.",
+      `Oadby, Wigston, Stoneygate and Knighton are all close by. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where is Leicester Racecourse?", answer: "On Leicester Road, Oadby, Leicester LE2 4AL, about three miles south of the city centre." },
+      { question: "Can a group book a taxi to the races?", answer: "Yes. A people carrier takes up to eight, with one fixed fare for the group." },
+      { question: "Can you collect us after the last race?", answer: "Yes. Book the return when you book the drop-off, or message us on WhatsApp when you are ready to leave." },
+    ],
+  },
+
+  "m-and-s-foodhall-city-centre": {
+    bodyParagraphs: [
+      "Looking for M&S in Leicester city centre? The Marks & Spencer store on Gallowtree Gate, including its food hall, closed in August 2024. The nearest M&S is now at Fosse Shopping Park, where M&S has been expanding its store to include a larger food hall.",
+      "If you used to shop at the city-centre food hall, a taxi to Fosse Park is the simplest replacement, especially without a car. Tell us it is M&S at Fosse Park when you book, so the driver drops you at the right store rather than the middle of the park.",
+      "For the ride home, book a set time or message us from the checkout, and tell us if you will have a lot of bags. Drivers help with loading at both ends.",
+      `We pick up from every part of Leicester for the trip to Fosse Park and back. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Is there still an M&S in Leicester city centre?", answer: "No. The Gallowtree Gate store, including its food hall, closed in August 2024. The nearest M&S is at Fosse Shopping Park." },
+      { question: "Can you take me to M&S at Fosse Park and back?", answer: "Yes. Tell us it is M&S when you book, and book a return time or message us from the checkout." },
+      { question: "Can you help with my shopping bags?", answer: "Yes. Drivers help with loading and unloading, and we can send a larger car for a big shop." },
+    ],
+  },
+
+  "meridian-business-park": {
+    bodyParagraphs: [
+      "Meridian Business Park sits beside junction 21 of the M1, about three miles south-west of Leicester city centre, with Fosse Park and the M69 close by. It is home to large office headquarters and serviced offices, with addresses on Meridian East, Meridian South and Meridian West under LE19 postcodes.",
+      "Most of our Meridian work is business travel: staff commuting from across Leicester, visitors arriving at Leicester railway station, and trips to East Midlands and Birmingham airports. Give us the building name, for example Meridian East or 1 Meridian South, because the park has several roads.",
+      "Companies can put staff and visitor travel on a corporate account, with one monthly invoice and a reference for each journey. Regular commutes can be set up as standing bookings.",
+      `Grove Park, Fosse Park and Braunstone Town are all next door. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Where is Meridian Business Park?", answer: "Beside junction 21 of the M1, about three miles south-west of Leicester city centre, next to Fosse Park and Grove Park." },
+      { question: "Can my company book taxis for Meridian Business Park on account?", answer: "Yes. A corporate account puts staff and visitor journeys on one monthly invoice, with a booking reference for each trip." },
+      { question: "Can you take staff from Meridian to the airport?", answer: "Yes. We run to East Midlands, Birmingham and the London airports 24/7, with the fare agreed before you travel." },
+    ],
+  },
+
+  "morningside-arena": {
+    bodyParagraphs: [
+      "The arena that opened as Morningside Arena is now called the Mattioli Arena. It is at 12 Memory Lane (LE1 3UL), north of the city centre, and is home to the Leicester Riders basketball team as well as concerts, sport and other events. Access is via Memory Lane.",
+      "Riders games and concerts mean a big crowd leaving at once, so book your ride home when you book the ride there. Agree a pickup point a short walk from the entrance where the driver can stop safely.",
+      "Groups of friends and families often share a people carrier with one fixed fare. For junior sport and training sessions, regular pickups can be set up as standing bookings.",
+      `We cover Belgrave, the city centre and every part of Leicester from the arena. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp, and the fare is fixed before you travel.`,
+    ],
+    faqs: [
+      { question: "Is Morningside Arena the same as the Mattioli Arena?", answer: "Yes. The arena that opened as Morningside Arena has been renamed the Mattioli Arena. It is at 12 Memory Lane, Leicester LE1 3UL." },
+      { question: "Can you collect us after a Leicester Riders game?", answer: "Yes. Book the return when you book the drop-off, or message us on WhatsApp when the game finishes." },
+      { question: "Can you take a group to an event at the arena?", answer: "Yes. A people carrier takes up to eight, with one fixed fare for the group." },
+    ],
+  },
+
+  "narborough-station": {
+    bodyParagraphs: [
+      "Narborough station is right in the middle of Narborough village, on the line between Leicester and Birmingham, with an hourly service and a journey of about ten minutes into Leicester. A level crossing beside the station links the two halves of the village.",
+      "With one train an hour, missing a connection or arriving late can mean a long wait. We meet trains at any time of day or night, so give us your train time when you book, and message us on WhatsApp if it is running late.",
+      "We also take people to the station for early departures, which is useful before the first buses and when you are travelling with luggage. Tell us your train time, not just your pickup time, and we will help you leave enough margin.",
+      `From the station we run to Littlethorpe, Enderby, Cosby, Huncote and the rest of south Leicestershire. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      { question: "Can you meet my train at Narborough station?", answer: "Yes, at any hour. Give us your train time when you book and message us if it is delayed." },
+      { question: "How often do trains run from Narborough?", answer: "There is usually an hourly service, so a pre-booked taxi helps if you miss a connection or arrive late." },
+      { question: "Can you take me to Narborough station for an early train?", answer: "Yes. Tell us your train time and we will plan the pickup so you arrive with time to spare." },
+    ],
+  },
+
+  "south-wigston-station": {
+    bodyParagraphs: [
+      "South Wigston station is on Kenilworth Road (LE18 4XU), about four miles south of Leicester, on the line between Birmingham and Leicester. It is served by CrossCountry trains and managed by East Midlands Railway, and not every train on the line stops here, so check your times.",
+      "Because services are limited, a pre-booked taxi is useful when a connection is missed or a train arrives late. Give us your train time when you book, and message us on WhatsApp if it is running late.",
+      "We also take people to the station for departures and run from it to the rest of Wigston, Glen Parva, Blaby, Countesthorpe and Oadby. Blaby Road Park is a short walk away if you need a clear meeting point.",
+      `For journeys into Leicester city centre or on to the airports, we can collect you straight from the platform exit. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      { question: "Where is South Wigston station?", answer: "On Kenilworth Road, Wigston LE18 4XU, about four miles south of Leicester city centre." },
+      { question: "Do all trains stop at South Wigston?", answer: "No. Not every train between Birmingham and Leicester stops here, so check your times, and pre-book a taxi if you might miss a connection." },
+      { question: "Can you collect me from South Wigston station late at night?", answer: "Yes. We run 24 hours a day. Give us your train time and message us if it is delayed." },
+    ],
+  },
+
+  "welford-road-stadium": {
+    bodyParagraphs: [
+      "Welford Road, now known as Mattioli Woods Welford Road, has been home to Leicester Tigers since it opened in 1892. Despite the name, its address is Aylestone Road (LE2 7TR), the same road as our office further south, and it holds around 25,800 people.",
+      "On matchdays the area around the ground is busy before kick-off and after the final whistle, especially with Leicester City's stadium just down the road. Pre-book, and agree a pickup point a short walk away rather than right outside the gates.",
+      "For the ride home, book a time a little after full time, or message us on WhatsApp when you are on your way out. Groups can share a people carrier and split one fixed fare.",
+      `The stadium also hosts conferences and events on non-match days. We cover every part of Leicester and Leicestershire. Book online, call ${PHONE_DISPLAY} or message us on WhatsApp.`,
+    ],
+    faqs: [
+      { question: "Where is Welford Road stadium?", answer: "On Aylestone Road, Leicester LE2 7TR, despite the Welford Road name. It is home to Leicester Tigers." },
+      { question: "Where should I meet my taxi after a Tigers game?", answer: "Agree a point a short walk from the ground when you book. It is quicker than waiting outside the gates while the crowd leaves." },
+      { question: "Can a group share a taxi to the rugby?", answer: "Yes. A people carrier takes up to eight, with one fixed fare for the group." },
     ],
   },
 }
