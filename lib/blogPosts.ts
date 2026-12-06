@@ -10,6 +10,242 @@ import { GOOGLE_RATING, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_DISPLAY, BOOKING_URL 
  */
 export const blogPosts = [
       {
+        id: "boxing-day-january-sales-taxi-leicester-fosse-park-highcross",
+        title: "Boxing Day & January Sales in Leicester — Taxi Guide for Fosse Park & Highcross",
+        metaTitle: "Boxing Day Sales Taxi Leicester | Fosse Park & Highcross",
+        metaDescription:
+          "Heading to the Boxing Day or January sales at Fosse Park or Highcross? Skip the parking queues with a drop-off and a pickup for your bags, at a fixed fare.",
+        excerpt:
+          "Boxing Day and the January sales bring some of the busiest shopping days of the year to Fosse Park, Highcross and the city centre. How a taxi saves the parking queue, where to meet your driver with your bags, and booking a return pickup.",
+        faqs: [
+          {
+            question: "Can you drop me at Fosse Park and pick me up later?",
+            answer:
+              "Yes. Book a drop-off and tell us roughly when you will finish, or message us on WhatsApp when you are ready and we will send the next available car. Tell us which store or end of the park you will be at.",
+          },
+          {
+            question: "Do you run taxis on Boxing Day?",
+            answer:
+              "Yes. We run 24 hours a day, every day, including Boxing Day and New Year's Day. Buses often run a reduced holiday timetable, so pre-booking is the safest way to be sure of a car.",
+          },
+          {
+            question: "Will my shopping fit in the car?",
+            answer:
+              "Tell us when you book if you expect a lot of bags or anything bulky, and we will send an estate or a people carrier instead of a saloon. Drivers help with loading at both ends.",
+          },
+          {
+            question: "How much does a taxi to the sales cost?",
+            answer:
+              "It depends on where you are coming from and the time of day. We give you a fixed fare when you book, and that is what you pay, however busy the roads are.",
+          },
+        ],
+        content: `
+          <p>Boxing Day and the first weeks of January are some of the busiest shopping days of the year in Leicester. Fosse Park, Highcross and the city centre fill up early, car parks queue back onto the roads, and finding a space can take longer than the shopping. A <strong>taxi to the Boxing Day sales in Leicester</strong> takes the parking out of the day: you are dropped at the door, you shop, and you are collected with your bags. This guide covers the main shopping destinations, how to plan your pickup, and how to book.</p>
+
+          <h2>Why take a taxi to the sales?</h2>
+          <ul>
+            <li><strong>No parking queue.</strong> On the busiest days, car parks at the big shopping centres can be full by mid-morning. A drop-off skips the queue entirely.</li>
+            <li><strong>Your bags come home with you.</strong> No carrying shopping to a bus stop or a car park at the far end of the site.</li>
+            <li><strong>Buses run reduced timetables.</strong> Over Christmas and New Year many bus services run less often, or not at all on some days. Check before you rely on one.</li>
+            <li><strong>A fixed fare.</strong> We agree the fare when you book, so a busy road does not change what you pay.</li>
+          </ul>
+
+          <h2>Fosse Park</h2>
+          <p>Fosse Shopping Park sits right next to junction 21 of the M1, on the west side of Leicester beside Braunstone Town and Enderby, and it is one of the busiest out-of-town shopping centres in the country. On sale days the roads around it slow right down, which is exactly when a drop-off makes sense. Tell us which store or which end of the park you are heading to, because a pin in the middle of a large car park wastes time for everyone. For more on getting to and from the park, see our <a href="/taxis-in/fosse-park">Fosse Park taxi page</a>.</p>
+
+          <h2>Highcross and the city centre</h2>
+          <p>Highcross, off High Street in the city centre, is the other big draw on Boxing Day, along with the <a href="/taxis-in/haymarket-shopping-centre">Haymarket Shopping Centre</a> by the Clock Tower and the shops around Gallowtree Gate and the Lanes. City-centre car parks are busy on sale days, so a drop-off near the entrance you want is often the quickest way in. When you are ready to go home, a side street a short walk from the main doors is usually easier to reach than the busiest junctions. Our <a href="/taxis-in/highcross-leicester">Highcross taxi page</a> has more pickup tips.</p>
+
+          <h2>Planning your pickup</h2>
+          <ol>
+            <li><strong>Book your drop-off,</strong> and give us a rough finish time if you know it.</li>
+            <li><strong>Or message us when you are ready.</strong> If your shopping has no fixed end, WhatsApp us from the checkout and we will send the next available car.</li>
+            <li><strong>Tell us about the bags.</strong> If you are buying something bulky, ask for an estate or a people carrier when you book.</li>
+            <li><strong>Agree a meeting point.</strong> Name the store, entrance or street, so the driver comes straight to you.</li>
+          </ol>
+
+          <h2>We run every day over the holidays</h2>
+          <p>We operate 24 hours a day, every day, including Boxing Day and New Year's Day, with licensed, DBS-checked drivers. If you are also heading out to celebrate, our <a href="/blog/new-years-eve-taxi-leicester-2026">New Year's Eve taxi guide</a> explains why that night needs booking well ahead. For shorter everyday trips around the city, see our <a href="/local-taxi-leicester">local taxi Leicester</a> service.</p>
+
+          <h2>How to book</h2>
+          <p>Call <strong>${PHONE_DISPLAY}</strong>, message us on WhatsApp at <strong>${WHATSAPP_DISPLAY}</strong>, or book online. Your fare is confirmed before you travel.</p>
+
+          <p style="text-align:center; margin-top:2rem;">
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20to%20the%20sales%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+          </p>
+        `,
+        date: "2026-12-04",
+        author: "Aylestone Taxis Team",
+        category: "Travel Tips",
+        // Site's own Fosse Park photo, cropped to 16:9 for this post
+        image: "/Blog-Boxing-Day-January-Sales-Taxi-Leicester-Fosse-Park.webp",
+      },
+      {
+        id: "new-years-eve-taxi-leicester-2026",
+        title: "New Year's Eve Taxi Leicester 2026 — Pre-Book Before Midnight Surge Hits",
+        metaTitle: "New Year's Eve Taxi Leicester 2026 | Pre-Book Now",
+        metaDescription:
+          "Pre-book your New Year's Eve taxi in Leicester. A fixed fare agreed when you book, pickups from city centre venues and house parties, 24/7.",
+        excerpt:
+          "New Year's Eve is the hardest night of the year to get a taxi in Leicester. How app surge pricing works on the night, why a fixed fare helps, how far ahead to book, and pickup tips for Club Republic, MOSH, Cosy Club and parties across the city.",
+        faqs: [
+          {
+            question: "How far in advance should I book a New Year's Eve taxi in Leicester?",
+            answer:
+              "We recommend booking at least two weeks ahead. New Year's Eve is the busiest night of the year for taxis, larger cars go first, and the times just after midnight fill up quickest. Book your ride home at the same time as your ride out.",
+          },
+          {
+            question: "Will my fare go up on the night?",
+            answer:
+              "No. We agree a fixed fare when you book, and that is what you pay on the night, however busy the city gets. App-based rides can surge when demand peaks after midnight; a pre-booked fixed fare does not change.",
+          },
+          {
+            question: "Can you pick us up after midnight?",
+            answer:
+              "Yes. We run 24 hours a day, so pickups at 12:30, 2am or later are normal bookings. Tell us the time when you book, or message us on WhatsApp as soon as your plans are set.",
+          },
+          {
+            question: "Can you take a group to a New Year's Eve party?",
+            answer:
+              "Yes. A saloon takes up to four passengers, and we can send a people carrier for up to eight or book more than one car so your group arrives and leaves together. Tell us the headcount when you book.",
+          },
+          {
+            question: "What if our plans change on the night?",
+            answer:
+              `Message us on WhatsApp at ${WHATSAPP_DISPLAY} as soon as you know. We will move the pickup where we can. On New Year's Eve the earlier you tell us, the easier it is to fit a new time in.`,
+          },
+        ],
+        content: `
+          <p>Every year the same thing happens. Midnight comes, the countdown finishes, and within the next hour thousands of people across Leicester try to get home at exactly the same time. If you want a <strong>New Year's Eve taxi in Leicester</strong> without standing in the cold watching prices climb on an app, the answer is simple: book it now. This guide explains why New Year's Eve is the hardest night of the year to find a car, how fixed fares compare with surge pricing, how far ahead to book, and how to make the pickup easy wherever you are celebrating.</p>
+
+          <h2>Why New Year's Eve is the hardest night to get a taxi</h2>
+          <p>On a normal Saturday, people leave venues over several hours. On New Year's Eve, almost everyone wants to move at once: straight after midnight, and again when the clubs close. Restaurants, bars, clubs and house parties all empty into the same short window, and every taxi firm and app driver in the city is busy at the same moment.</p>
+          <p>Local firms take pre-bookings for New Year's Eve weeks in advance, so by the evening itself most cars are already spoken for. Anyone who has not booked is left relying on the cars that are still free, and on the night that is very few.</p>
+
+          <h2>Fixed fares vs midnight surge pricing</h2>
+          <p>App-based rides use surge pricing: when demand jumps, so does the price, and New Year's Eve is when demand jumps the most. You often do not know what you will pay until you request the ride, and by then you are standing outside the venue at half past midnight.</p>
+          <p>When you pre-book a <strong>NYE taxi Leicester</strong> journey with us, we agree a fixed fare when you book. That is the price you pay on the night, however busy the city gets and however late the pickup. No meter, no surge, and no surprise when you get home.</p>
+
+          <h2>How far in advance should you book?</h2>
+          <p>We recommend booking <strong>at least two weeks before New Year's Eve</strong>. The earliest bookings get the pickup times people want most, the ones just after midnight, and larger vehicles for groups are the first to go.</p>
+          <ul>
+            <li><strong>Book both directions together.</strong> Your ride out is easy to find; your ride home is the hard part. Book them at the same time.</li>
+            <li><strong>Pick a realistic time.</strong> If you will want to see midnight in and say your goodbyes, a pickup at 12:30 or 1am is more realistic than 12:05.</li>
+            <li><strong>Agree a meeting point.</strong> Venue doors get crowded after midnight. A side street or landmark nearby is easier for you and the driver.</li>
+          </ul>
+
+          <h2>Popular New Year's Eve nights out in Leicester</h2>
+          <p>Wherever you are celebrating, we can take you there and bring you home. A few of the places people head to on New Year's Eve:</p>
+          <ul>
+            <li><strong>Club Republic</strong> is running its Groovin' NYE night from 7pm until 5am, so if you are staying for the full night, book a pickup for the early hours.</li>
+            <li><strong>MOSH</strong> and the bars around the city centre: agree a pickup point a short walk from the main door, where the driver can stop safely.</li>
+            <li><strong>Cosy Club</strong> has a New Year's Eve party for anyone who wants a dinner-and-drinks night rather than a club.</li>
+            <li><strong>House parties</strong> across Oadby, Wigston, Aylestone and the rest of the city are where a lot of the night's journeys start and finish, and they need a pre-booked car just as much.</li>
+          </ul>
+          <p>Event times can change, so check the venue's own page before you book your pickup time. For more on getting home from the city centre at night, see our <a href="/late-night-taxi-leicester">late night taxi Leicester</a> service and our guide to <a href="/leicester-city-centre-nights-out-taxi">nights out in Leicester city centre</a>.</p>
+
+          <h2>Getting home safely</h2>
+          <p>Only ever get into a private hire car you have booked. Check the car and driver details we send you before you get in, and never accept a ride from someone who pulls up and offers one. Keep your phone charged and tell a friend what time your taxi is due. Every Aylestone Taxis driver is licensed and DBS-checked.</p>
+
+          <h2>Planning a Christmas party too?</h2>
+          <p>If your work Christmas party is still to come, the same rules apply: book early, agree the fare, and sort the ride home before the night. Our <a href="/blog/corporate-christmas-party-taxi-leicester">corporate Christmas party taxi guide</a> covers group bookings and corporate accounts.</p>
+
+          <h2>How to book your New Year's Eve taxi</h2>
+          <ol>
+            <li><strong>WhatsApp</strong>: message <strong>${WHATSAPP_DISPLAY}</strong> with your pickup, destination, time and number of passengers.</li>
+            <li><strong>Phone</strong>: call <strong>${PHONE_DISPLAY}</strong>, 24 hours a day.</li>
+            <li><strong>Online</strong>: book through our website and get your fixed fare before you travel.</li>
+          </ol>
+          <p>Book now, and New Year's Eve is one less thing to worry about.</p>
+
+          <p style="text-align:center; margin-top:2rem;">
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20New%20Year%27s%20Eve%20taxi%20in%20Leicester" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+          </p>
+        `,
+        date: "2026-11-22",
+        author: "Aylestone Taxis Team",
+        category: "Travel Tips",
+        // Clock Tower photo (site's own) at night with fireworks and title, made for this post
+        image: "/Blog-New-Years-Eve-Taxi-Leicester-2026.webp",
+      },
+      {
+        id: "taxi-to-leicester-railway-station-arrivals-departures-regular-bookings",
+        title: "Taxi to Leicester Railway Station — Arrivals, Departures & Regular Bookings",
+        metaTitle: "Taxi to Leicester Train Station | Arrivals & Commuters",
+        metaDescription:
+          "Taxi to and from Leicester railway station: where to meet your driver, how early to leave for a train, typical fares and regular commuter bookings, 24/7.",
+        excerpt:
+          "A practical guide to taxis at Leicester railway station: where to meet your driver when you arrive, how early to leave for a departure, typical fares from the city centre, Wigston and Oadby, and setting up a regular commuter booking.",
+        faqs: [
+          {
+            question: "How much is a taxi to Leicester railway station?",
+            answer:
+              "As a guide, about £5 to £8 from the city centre, about £12 from Wigston and about £15 from Oadby. The exact fare depends on your pickup street and the time of day, and it is fixed when you book.",
+          },
+          {
+            question: "Where do I meet my taxi at Leicester station?",
+            answer:
+              "At the short-stay pick-up and drop-off area in the station car park, which has step-free access to the concourse. The rank at the front on London Road is for hackney carriages, and private hire cars like ours cannot wait there. Give us your train time when you book.",
+          },
+          {
+            question: "How early should I leave for my train?",
+            answer:
+              "Plan to arrive about 15 to 20 minutes before your train leaves, or longer if you have heavy luggage or an advance ticket for a specific train. London Road can be slow at rush hour, so allow extra time on weekday mornings and evenings.",
+          },
+          {
+            question: "Can I book a regular taxi to the station for my commute?",
+            answer:
+              "Yes. Give us your days and train times and we will hold them as a standing booking. Businesses can put staff journeys on a corporate account with monthly invoicing.",
+          },
+          {
+            question: "What happens if my train arrives late at night?",
+            answer:
+              "We run 24 hours a day, so late arrivals are covered. Give us your train details when you book and message us on WhatsApp if it is delayed, and we will move the pickup.",
+          },
+        ],
+        content: `
+          <p>Leicester railway station is one of the busiest pickup and drop-off points in the city. Commuters catch early trains to London, students arrive with a term's worth of luggage, and late trains bring people home long after the buses have slowed down. This guide covers everything you need for a <strong>taxi to Leicester train station</strong> or a pickup when you arrive: where to meet your driver, how early to leave for a departure, what it typically costs, and how to set up a regular booking if you travel by train every week.</p>
+
+          <h2>Where to meet your driver when you arrive</h2>
+          <p>Leicester station is on London Road (LE2 0QB), at the south-east edge of the city centre, and is served by East Midlands Railway and CrossCountry. We meet pre-booked passengers at the <strong>short-stay pick-up and drop-off area in the station car park</strong>, which has step-free access to the concourse, so it is easy with heavy cases, a pushchair or a wheelchair.</p>
+          <p>The taxi rank at the front of the station on London Road is for hackney carriages (the cars you can hail), and private hire cars like ours are not allowed to wait there, so please head to the car park pick-up area rather than the front entrance. Give us your train time when you book. If your train is running late, message us and we will move the pickup. For more on the station itself, see our <a href="/taxis-in/leicester-railway-station">Leicester railway station taxi page</a>.</p>
+
+          <h2>Getting to the station for a departure</h2>
+          <p>Aim to arrive about <strong>15 to 20 minutes before your train</strong>. Give yourself longer if you have an advance ticket that is only valid on one train, if you are travelling with luggage or children, or if it is your first time through the station. London Road and the inner ring road can be slow at rush hour, so allow extra time on weekday mornings and evenings. When you book, tell us your train time, not just your pickup time, and we will help you choose a sensible pickup.</p>
+
+          <h2>What a taxi to Leicester station costs</h2>
+          <p>As a guide, typical fares to the station are:</p>
+          <ul>
+            <li><strong>Leicester city centre to the station:</strong> about £5 to £8</li>
+            <li><strong>Wigston to the station:</strong> about £12</li>
+            <li><strong>Oadby to the station:</strong> about £15</li>
+          </ul>
+          <p>Your exact fare depends on the pickup street and the time of day, and it is fixed when you book. There is no meter and no surge pricing, so an early train or a late arrival costs what you were quoted. Coming from somewhere else in Leicester? Our <a href="/taxis-in/leicester-city-centre">Leicester city centre taxi page</a> and area pages cover the rest of the city.</p>
+
+          <h2>Regular bookings for commuters</h2>
+          <p>If you take the train to work, a standing booking saves you arranging the same journey every day. Give us your days and train times and we will hold the slot: the same pickup each morning, and a collection from the station in the evening if you need one. When your plans change, a quick WhatsApp message is enough.</p>
+          <p>If your employer covers travel, a <a href="/corporate-taxi-account-leicester">corporate taxi account</a> puts staff journeys on one monthly invoice, with booking references for each trip.</p>
+
+          <h2>Trains arrive late, and so do we</h2>
+          <p>The last trains of the evening often arrive when buses are thin and the taxi rank is quiet. We run 24 hours a day, every day, so a late arrival is a normal booking. Pre-book your pickup and you will have a car waiting rather than hoping one is free when you step off the train. We also run on from the station to East Midlands, Birmingham and the London airports.</p>
+
+          <h2>How to book</h2>
+          <p>Call <strong>${PHONE_DISPLAY}</strong>, message us on WhatsApp at <strong>${WHATSAPP_DISPLAY}</strong>, or book online. Every driver is licensed and DBS-checked, and your fare is confirmed before you travel.</p>
+
+          <p style="text-align:center; margin-top:2rem;">
+            <a href="https://wa.me/447535855786?text=Hi!%20I%20need%20a%20taxi%20to%20Leicester%20railway%20station" target="_blank" rel="noopener noreferrer" style="display:inline-block; background:#0A7D3E; color:#fff; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-right:1rem; margin-bottom:0.75rem;">WhatsApp ${WHATSAPP_DISPLAY}</a>
+            <a href="tel:${PHONE_TEL}" style="display:inline-block; border:2px solid #047C82; color:#047C82; padding:0.875rem 2rem; border-radius:0.5rem; font-weight:600; text-decoration:none;">Call ${PHONE_DISPLAY}</a>
+          </p>
+        `,
+        date: "2026-11-29",
+        author: "Aylestone Taxis Team",
+        category: "Travel Tips",
+        // Site's own station photo, cropped so the forecourt "No private hire vehicles" sign is not the focus
+        image: "/Blog-Taxi-To-Leicester-Railway-Station.webp",
+      },
+      {
         id: "taxi-leicester-to-luton-airport-fixed-price-no-surge",
         title: "Taxi from Leicester to Luton Airport — Fixed Price, No Surge",
         metaTitle: "Leicester to Luton Airport Taxi | Fixed Price, No Surge",
@@ -259,6 +495,8 @@ export const blogPosts = [
             <li><strong>Book the return early</strong> — the journey home is the one that fails when left to chance; outward legs are usually easier to rearrange.</li>
           </ul>
           <p>If the evening runs on past midnight, our <a href="/late-night-taxi-leicester">late night taxi Leicester</a> service covers the same fixed-fare approach for city-centre and suburban drop-offs through the early hours.</p>
+
+          <p>Celebrating New Year as well? See our <a href="/blog/new-years-eve-taxi-leicester-2026">New Year&#39;s Eve taxi Leicester guide</a> and book that night early too.</p>
 
           <h2>How to book your corporate Christmas party taxi</h2>
           <p>You can arrange a <strong>corporate christmas party taxi Leicester</strong> booking three ways:</p>

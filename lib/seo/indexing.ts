@@ -25,22 +25,6 @@
  * lib/seo/destinationAreaContent.ts instead (as done for glenfield-hospital,
  * leicester-railway-station, nuffield-health-leicester-hospital and national-space-centre).
  */
-export const NOINDEX_AREA_SLUGS: ReadonlySet<string> = new Set([
-  "king-power-stadium",
-  "welford-road-stadium",
-  "leicester-racecourse",
-  "morningside-arena",
-  "de-montfort-hall",
-  "highcross-leicester",
-  "haymarket-shopping-centre",
-  "king-richard-iii-visitor-centre",
-  "athena-city-rooms",
-  "iceland-city-centre",
-  "m-and-s-foodhall-city-centre",
-  "asda-fosse-park",
-  "aldi-aylestone-road",
-  "grove-park",
-  "meridian-business-park",
-  "narborough-station",
-  "south-wigston-station",
-])
+// December 2026: all 17 former entries now have their own researched copy (lib/seo/destinationAreaContent.ts)
+// and are indexed again. Keep the mechanism: add a slug here only if a page genuinely duplicates another.
+export const NOINDEX_AREA_SLUGS: ReadonlySet<string> = new Set<string>([])

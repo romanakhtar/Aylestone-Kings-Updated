@@ -824,6 +824,7 @@ export const siteData = {
           { name: "Taxis in Syston", href: "/taxis-in/syston" },
           { name: "Taxis in Birstall", href: "/taxis-in/birstall" },
           { name: "Taxis in Groby", href: "/taxis-in/groby" },
+          { name: "Taxis in Anstey", href: "/taxis-in/anstey" },
         ],
       },
       {
@@ -1278,6 +1279,8 @@ export const nearbyAreasBySlug: Record<string, string[]> = {
     "oadby",
     "broughton-astley",
   ],
+  // Added Dec 2026 (new page)
+  anstey: ["groby", "glenfield", "beaumont-leys", "birstall", "thurcaston", "rothley"],
   // Added Nov 2026 with the rewritten area pages (geographic neighbours, indexable pages only).
   whetstone: ["blaby", "cosby", "countesthorpe", "enderby", "narborough", "glen-parva"],
   kibworth: ["market-harborough", "oadby", "wigston", "south-wigston", "evington", "stoneygate"],

@@ -18,6 +18,7 @@ import { buildCanonical } from "@/lib/seo/canonical"
 import { OG_IMAGE, OG_IMAGE_URL } from "@/lib/seo/openGraph"
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd"
 import SeasonalPromoSections from "./SeasonalPromoSections"
+import NewYearsEvePromo from "./NewYearsEvePromo"
 import { finalizeMetadata } from "@/lib/seo/pageMetadata"
 import RelatedGuides from "@/components/RelatedGuides"
 
@@ -157,6 +158,7 @@ export default function LateNightTaxiLeicesterPage() {
 
         {/* Seasonal promos: Christmas (1 Nov–27 Dec) or Halloween (Oct from day 2) — client date window */}
         <SeasonalPromoSections />
+        <NewYearsEvePromo />
 
         {/* Fixed Fares */}
         <section className="py-20 bg-white">
@@ -451,7 +453,7 @@ export default function LateNightTaxiLeicesterPage() {
             </div>
           </div>
         </section>
-        <RelatedGuides slugs={["late-night-taxi-leicester-how-to-get-home-safely-friday-night","corporate-christmas-party-taxi-leicester"]} extra={[{"href":"/halloween-taxi-leicester","title":"Halloween taxi Leicester: pre-book your night out"}]} />
+        <RelatedGuides slugs={["new-years-eve-taxi-leicester-2026","late-night-taxi-leicester-how-to-get-home-safely-friday-night","corporate-christmas-party-taxi-leicester"]} extra={[{"href":"/halloween-taxi-leicester","title":"Halloween taxi Leicester: pre-book your night out"}]} />
       </main>
     </div>
   )

@@ -263,8 +263,30 @@ export default function AirportTaxiLeicesterPage() {
           </div>
         </section>
 
+        {/* January bookings (December 2026 brief, A.3). Seasonal wording: review or remove in February 2027. */}
+        <section className="py-12 bg-white" aria-labelledby="january-airport-bookings">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="rounded-xl border-l-4 border-[#047C82] bg-[#047C82]/5 p-6">
+              <h2 id="january-airport-bookings" className="text-2xl font-bold text-[#0F0D3E] mb-3">
+                January airport bookings
+              </h2>
+              <p className="text-[#2E3C44] leading-relaxed">
+                January is one of our busiest months for airport runs. People fly home after Christmas and New Year,
+                and many head straight off on winter breaks, with the Canary Islands, Dubai and ski trips among the
+                most popular. East Midlands, Heathrow, Gatwick and Birmingham all see high demand in the first two weeks
+                of the month, and early-morning flights fill up first. Pre-book now to guarantee your driver, and check
+                the fixed fare for your airport in the{" "}
+                <a href="#airport-fares" className="text-[#047C82] font-semibold underline underline-offset-2">
+                  airport fare table below
+                </a>{" "}
+                before you book.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Journey overview table */}
-        <section className="py-16 bg-[#F4F5F7]">
+        <section id="airport-fares" className="py-16 bg-[#F4F5F7] scroll-mt-24">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-[#0F0D3E] mb-3 text-center">
               Leicester airport taxi — journey times &amp; guide fares
