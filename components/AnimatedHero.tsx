@@ -252,7 +252,7 @@ export default function AnimatedHero() {
                     <span className="text-[#FF8A3D]">Airport Transfers</span>
                   </>
                 )
-                : "Aylestone Taxis — Leicester Cabs & Airport Transfers"}
+                : "Taxi Leicester — Local Cabs & Airport Transfers 24/7"}
             </h1>
 
             {/* Description */}

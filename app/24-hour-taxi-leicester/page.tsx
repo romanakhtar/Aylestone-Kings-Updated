@@ -52,7 +52,9 @@ export default function TwentyFourHourTaxiLeicesterPage() {
                 24 Hour Taxi Leicester — Early Mornings to Overnight
               </h1>
               <p className="text-xl text-[#2E3C44] max-w-4xl mx-auto mb-12 leading-relaxed">
-                We run every hour of every day, including Christmas Day and bank holidays. That
+                We run every hour of every day, including{" "}
+                <Link href="/christmas-taxi-leicester" className="text-[#047C82] font-semibold underline underline-offset-2">Christmas Day</Link>{" "}
+                and bank holidays. That
                 means 4am airport runs, shift changes at the hospitals, and the journey home long
                 after the last bus — all at a fare agreed before you set off, exactly as with any{" "}
                 <Link href="/taxi-leicester" className="text-[#047C82] font-semibold underline underline-offset-2">booking by phone, app or WhatsApp</Link>. Heading out for the evening? Our{" "}

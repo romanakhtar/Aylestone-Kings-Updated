@@ -3,11 +3,12 @@ import Image from "next/image"
 import Link from "next/link"
 import { Check, ArrowRight, Star, MapPin, Clock, Shield, ShieldCheck, BadgeCheck, Users, Car, Plane } from "@/lib/icons"
 import { Briefcase, Calendar, Sparkles } from "lucide-react"
-import { siteData, contactInfo, PHONE_DISPLAY } from "@/lib/data"
+import { siteData, contactInfo, PHONE_DISPLAY, GOOGLE_RATING } from "@/lib/data"
 import { onBookNowClick } from "@/lib/analytics"
 import dynamic from "next/dynamic"
 import AnimatedHero from "@/components/AnimatedHero"
 import HomeReviewsSection from "@/components/home/HomeReviewsSection"
+import ChristmasBookingStrip from "@/components/home/ChristmasBookingStrip"
 import { homeFaqs } from "@/components/home/homeFaqs"
 import { useHalloweenTheme } from "@/components/HalloweenThemeProvider"
 import { useValentineTheme } from "@/components/ValentineThemeProvider"
@@ -39,7 +40,7 @@ export default function HomePageClient() {
               <span className="w-4 flex shrink-0 justify-center sm:w-auto">
                 <Star className="h-3 w-3 sm:h-3.5 sm:w-3.5 shrink-0 fill-amber-400 text-amber-400" aria-hidden />
               </span>
-              4.7 Stars on Google
+              {GOOGLE_RATING.value} Stars on Google
             </span>
             <span className="text-white/50 shrink-0 px-0.5 sm:px-1 hidden sm:inline" aria-hidden="true">
               ·
@@ -74,6 +75,9 @@ export default function HomePageClient() {
 
       {/* Hero Section */}
       <AnimatedHero />
+
+      {/* Christmas & New Year booking strip (hides itself outside Nov–Dec) */}
+      <ChristmasBookingStrip />
 
       {/* Fare Estimator */}
       <FareEstimator />

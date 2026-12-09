@@ -65,7 +65,7 @@ export const blogPosts = [
           </ol>
 
           <h2>We run every day over the holidays</h2>
-          <p>We operate 24 hours a day, every day, including Boxing Day and New Year's Day, with licensed, DBS-checked drivers. If you are also heading out to celebrate, our <a href="/blog/new-years-eve-taxi-leicester-2026">New Year's Eve taxi guide</a> explains why that night needs booking well ahead. For shorter everyday trips around the city, see our <a href="/local-taxi-leicester">local taxi Leicester</a> service.</p>
+          <p>We operate 24 hours a day, every day, including <a href="/christmas-taxi-leicester">Christmas Day</a>, Boxing Day and New Year's Day, with licensed, DBS-checked drivers. If you are also heading out to celebrate, our <a href="/blog/new-years-eve-taxi-leicester-2026">New Year's Eve taxi guide</a> explains why that night needs booking well ahead. For shorter everyday trips around the city, see our <a href="/local-taxi-leicester">local taxi Leicester</a> service.</p>
 
           <h2>How to book</h2>
           <p>Call <strong>${PHONE_DISPLAY}</strong>, message us on WhatsApp at <strong>${WHATSAPP_DISPLAY}</strong>, or book online. Your fare is confirmed before you travel.</p>
@@ -496,6 +496,7 @@ export const blogPosts = [
           </ul>
           <p>If the evening runs on past midnight, our <a href="/late-night-taxi-leicester">late night taxi Leicester</a> service covers the same fixed-fare approach for city-centre and suburban drop-offs through the early hours.</p>
 
+          <p>Need taxis for the rest of the holidays too, including Christmas Eve, Christmas Day and flights home? Our <a href="/christmas-taxi-leicester">Christmas taxi Leicester</a> page lists the dates that book up first.</p>
           <p>Celebrating New Year as well? See our <a href="/blog/new-years-eve-taxi-leicester-2026">New Year&#39;s Eve taxi Leicester guide</a> and book that night early too.</p>
 
           <h2>How to book your corporate Christmas party taxi</h2>

@@ -25,9 +25,9 @@ export const BOOKING_URL = "https://aylestonekings.webbooker.icabbi.com/"
 /**
  * Google Business Profile rating — update monthly from the live profile.
  * Feeds the AggregateRating schema AND every visible mention, so they always match.
- * Last updated: 20 Nov 2026 (4.7 from 199 reviews).
+ * Last updated: 8 Dec 2026 (4.8 from 206 reviews).
  */
-export const GOOGLE_RATING = { value: 4.7, count: 199 } as const
+export const GOOGLE_RATING = { value: 4.8, count: 206 } as const
 
 /**
  * London City Airport (LCY) standard fares, confirmed by the business owner (Nov 2026).
