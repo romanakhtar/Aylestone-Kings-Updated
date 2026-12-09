@@ -331,7 +331,11 @@ export default function CorporateTaxiAccountLeicesterPage() {
                 >
                   corporate Christmas party taxi in Leicester
                 </Link>{" "}
-                — fixed fares, group vehicles, and practical tips for getting staff home safely.
+                — fixed fares, group vehicles, and practical tips for getting staff home safely. Key December dates are on our{" "}
+                <Link href="/christmas-taxi-leicester" className="text-[#03666B] font-semibold hover:underline">
+                  Christmas taxi Leicester
+                </Link>{" "}
+                page.
               </p>
             </div>
           </div>

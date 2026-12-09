@@ -68,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   urls.push(createUrl('/late-night-taxi-leicester', 0.85, 'monthly'))
   // The Halloween page is now the single Halloween URL (the old blog post 301s here).
   urls.push(createUrl('/halloween-taxi-leicester', 0.6, 'monthly'))
+  urls.push(createUrl('/christmas-taxi-leicester', 0.8, 'weekly'))
   urls.push(createUrl('/match-day-taxi-leicester', 0.85, 'monthly'))
   urls.push(createUrl('/wheelchair-accessible-taxi-leicester', 0.85, 'monthly'))
   urls.push(createUrl('/taxi-to-birmingham-airport', 0.9, 'weekly'))
